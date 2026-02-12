@@ -1,4 +1,4 @@
-# Week X Meeting
+# Week 8 Meeting
 
 **Date:** 06/04/2026 
 **Time:** 21:00 

@@ -1,4 +1,4 @@
-# Week X Meeting
+# Week 3 Meeting
 
 **Date:** 02/03/2026 
 **Time:** 21:00 

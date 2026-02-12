@@ -29,8 +29,8 @@
 
 ### Ahmet Baha Bayrakçıoğlu
 
-- Completed the personal Wiki page including About Me, Technical Skills, and Contact sections. Content finalized and reviewed. [#3](https://github.com/bounswe/bounswe2026group10/issues/3)
-- CONTRIBUTION_2 [#11](https://github.com/bounswe/bounswe2026group10/issues/11)
+- Completed the personal Wiki page including About Me, Technical Skills, and Contact sections. [#3](https://github.com/bounswe/bounswe2026group10/issues/3)
+- Completed the lab reports sidebar with 14 weeks [#11](https://github.com/bounswe/bounswe2026group10/issues/11)
 - CONTRIBUTION_3 [#16](https://github.com/bounswe/bounswe2026group10/issues/16)
 
 ### Yüksel Ege Boyacı

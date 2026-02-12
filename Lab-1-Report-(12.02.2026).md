@@ -39,9 +39,9 @@
 - CONTRIBUTION_2 [#13](https://github.com/bounswe/bounswe2026group10/issues/13)
 
 ### Furkan Çoban
-- CONTRIBUTION_1 [#1](https://github.com/bounswe/bounswe2026group10/issues/1)
-- CONTRIBUTION_2 [#2](https://github.com/bounswe/bounswe2026group10/issues/2)
-- CONTRIBUTION_3 [#14](https://github.com/bounswe/bounswe2026group10/issues/14)
+- Implemented Wiki page structure and collapsible team sidebar navigation [#1](https://github.com/bounswe/bounswe2026group10/issues/1)
+- Completed the personal Wiki page including About Me, Technical skills and Contact sections [#2](https://github.com/bounswe/bounswe2026group10/issues/2)
+- Refined and updated the Wiki Home Page [#14](https://github.com/bounswe/bounswe2026group10/issues/14)
 
 ### Baran Korkmaz
 - CONTRIBUTION_1 [#4](https://github.com/bounswe/bounswe2026group10/issues/4)

@@ -51,9 +51,9 @@
 
 
 ### Hikmet Can Köseoğlu
-- CONTRIBUTION_1 [#5](https://github.com/bounswe/bounswe2026group10/issues/5)
-- CONTRIBUTION_2 [#10](https://github.com/bounswe/bounswe2026group10/issues/10)
-- CONTRIBUTION_3 [#12](https://github.com/bounswe/bounswe2026group10/issues/12)
+- Completed the personal Wiki page including About Me, Technical Skills, and Contact sections. [#5](https://github.com/bounswe/bounswe2026group10/issues/5)
+- Created a Kanban board for tracking progress and supporting managing the project [#12](https://github.com/bounswe/bounswe2026group10/issues/12)
+- Created a management label for management related tasks [#10](https://github.com/bounswe/bounswe2026group10/issues/10)
 
 ### Yunus Yücesoy
 - Week 1 Meeting page reviewed, organized, and finalized according to the agreed template. [#15](https://github.com/bounswe/bounswe2026group10/issues/15)

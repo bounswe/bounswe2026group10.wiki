@@ -18,20 +18,21 @@
 </details>
 
 ## Weekly Meetings
-- [[Week 1 Meeting]]
-- [[Week 2 Meeting]]
-- [[Week 3 Meeting]]
-- [[Week 4 Meeting]]
-- [[Week 5 Meeting]]
-- [[Week 6 Meeting]]
-- [[Week 7 Meeting]]
-- [[Week 8 Meeting]]
-- [[Week 9 Meeting]]
-- [[Week 10 Meeting]]
-- [[Week 11 Meeting]]
-- [[Week 12 Meeting]]
-- [[Week 13 Meeting]]
-- [[Week 14 Meeting]]
+- [[Weekly Meeting 1 (11.02.2026)]]
+- [[Weekly Meeting 2 (16.02.2026)]]
+- [[Weekly Meeting 3 (23.02.2026)]]
+- [[Weekly Meeting 4 (02.03.2026)]]
+- [[Weekly Meeting 5 (09.03.2026)]]
+- [[Weekly Meeting 6 (16.03.2026)]]
+- [[Weekly Meeting 7 (23.03.2026)]]
+- [[Weekly Meeting 8 (30.02.2026)]]
+- [[Weekly Meeting 9 (06.04.2026)]]
+- [[Weekly Meeting 10 (13.04.2026)]]
+- [[Weekly Meeting 11 (20.04.2026)]]
+- [[Weekly Meeting 12 (27.04.2026)]]
+- [[Weekly Meeting 13 (04.05.2026)]]
+- [[Weekly Meeting 14 (11.05.2026)]]
+
 
 
 ## Lab Reports

@@ -51,6 +51,8 @@
 
 
 ### Hikmet Can Köseoğlu
+- Added requirement elicitation questions to the wiki page [#20](https://github.com/bounswe/bounswe2026group10/issues/20)
+- Opened a wiki page for functional and non-functional requirements [#18](https://github.com/bounswe/bounswe2026group10/issues/18)
 - Completed the personal Wiki page including About Me, Technical Skills, and Contact sections. [#5](https://github.com/bounswe/bounswe2026group10/issues/5)
 - Created a Kanban board for tracking progress and supporting managing the project [#12](https://github.com/bounswe/bounswe2026group10/issues/12)
 - Created a management label for management related tasks [#10](https://github.com/bounswe/bounswe2026group10/issues/10)

@@ -32,3 +32,11 @@
 - [[Week 12 Meeting]]
 - [[Week 13 Meeting]]
 - [[Week 14 Meeting]]
+
+
+## Lab Reports
+- [[Lab 1 Report (12.02.2026)]]
+- [[Lab 2 Report]]
+- [[Lab 3 Report]]
+- [[Lab 4 Report]]
+- [[Lab 5 Report]]

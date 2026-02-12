@@ -1,4 +1,4 @@
-# Week X Meeting
+# Week 6 Meeting
 
 **Date:** 23/03/2026 
 **Time:** 21:00 

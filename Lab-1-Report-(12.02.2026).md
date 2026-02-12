@@ -35,8 +35,9 @@
 
 ### Yüksel Ege Boyacı
 
-- CONTRIBUTION_1 [#7](https://github.com/bounswe/bounswe2026group10/issues/7)
-- CONTRIBUTION_2 [#13](https://github.com/bounswe/bounswe2026group10/issues/13)
+-  Completed the personal Wiki page including About Me, Technical Skills, and Contact sections. [#7](https://github.com/bounswe/bounswe2026group10/issues/7)
+- Created the Lab Report Template within the Report Page [#13](https://github.com/bounswe/bounswe2026group10/issues/13)
+- Filled out Elicitation Questions Wiki Page with some Draft Questions [#20](https://github.com/bounswe/bounswe2026group10/issues/20)
 
 ### Furkan Çoban
 - Implemented Wiki page structure and collapsible team sidebar navigation [#1](https://github.com/bounswe/bounswe2026group10/issues/1)

@@ -20,7 +20,8 @@
 
 **Weekly Meeting Date:** Monday, 21:00
 
-**Link to Requirements Wiki Page:** [Insert Link]
+**Link to Elicitation Questions Page:**  [Click Here](https://github.com/bounswe/bounswe2026group10/wiki/Elicitation-Questions-%E2%80%90-Roots-&-Recipes)
+
 
 ## Individual Contributions
 

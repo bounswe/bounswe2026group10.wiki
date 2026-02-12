@@ -44,8 +44,10 @@
 - Refined and updated the Wiki Home Page [#14](https://github.com/bounswe/bounswe2026group10/issues/14)
 
 ### Baran Korkmaz
-- CONTRIBUTION_1 [#4](https://github.com/bounswe/bounswe2026group10/issues/4)
-- CONTRIBUTION_2 [#9](https://github.com/bounswe/bounswe2026group10/issues/9)
+- Populated and formatted personal Wiki profile page with required technical and contact information [#4](https://github.com/bounswe/bounswe2026group10/issues/4)
+- Designed and implemented a non-collapsible Weekly Meetings section in the wiki sidebar [#9](https://github.com/bounswe/bounswe2026group10/issues/9)
+- Created and structured the Elicitation Questions wiki page in accordance with lab requirements [#17](https://github.com/bounswe/bounswe2026group10/issues/17)
+
 
 ### Hikmet Can Köseoğlu
 - CONTRIBUTION_1 [#5](https://github.com/bounswe/bounswe2026group10/issues/5)

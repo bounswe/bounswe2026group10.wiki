@@ -20,39 +20,35 @@
 
 **Weekly Meeting Date:** Monday, 21:00
 
-**Link to Elicitation Questions Page:**  [Click Here](https://github.com/bounswe/bounswe2026group10/wiki/Elicitation-Questions-%E2%80%90-Roots-&-Recipes)
-
+**Link to Requirements Wiki Page:** [Insert Link]
 
 ## Individual Contributions
 
 ### Ahmet Baha Bayrakçıoğlu
 
-- [CONTRIBUTION_1 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_2 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_3 [#ISSUE_NUMBER](ISSUE_URL)]
+- [CONTRIBUTION_1 [#3](https://github.com/bounswe/bounswe2026group10/issues/3)]
+- [CONTRIBUTION_2 [#11](https://github.com/bounswe/bounswe2026group10/issues/11)]
+- [CONTRIBUTION_3 [#16](https://github.com/bounswe/bounswe2026group10/issues/16)]
 
 ### Yüksel Ege Boyacı
 
-- [CONTRIBUTION_1 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_2 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_3 [#ISSUE_NUMBER](ISSUE_URL)]
+- [CONTRIBUTION_1 [#7](https://github.com/bounswe/bounswe2026group10/issues/7)]
+- [CONTRIBUTION_2 [#13](https://github.com/bounswe/bounswe2026group10/issues/13)]
 
 ### Furkan Çoban
-- [CONTRIBUTION_1 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_2 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_3 [#ISSUE_NUMBER](ISSUE_URL)]
+- CONTRIBUTION_1 [#1](https://github.com/bounswe/bounswe2026group10/issues/1)
+- CONTRIBUTION_2 [#2](https://github.com/bounswe/bounswe2026group10/issues/2)
+- CONTRIBUTION_3 [#14](https://github.com/bounswe/bounswe2026group10/issues/14)
 
 ### Baran Korkmaz
-- [CONTRIBUTION_1 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_2 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_3 [#ISSUE_NUMBER](ISSUE_URL)]
+- CONTRIBUTION_1 [#4](https://github.com/bounswe/bounswe2026group10/issues/4)
+- CONTRIBUTION_2 [#9](https://github.com/bounswe/bounswe2026group10/issues/9)
 
 ### Hikmet Can Köseoğlu
-- [CONTRIBUTION_1 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_2 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_3 [#ISSUE_NUMBER](ISSUE_URL)]
+- CONTRIBUTION_1 [#5](https://github.com/bounswe/bounswe2026group10/issues/5)
+- CONTRIBUTION_2 [#10](https://github.com/bounswe/bounswe2026group10/issues/10)
+- CONTRIBUTION_3 [#12](https://github.com/bounswe/bounswe2026group10/issues/12)
 
 ### Yunus Yücesoy
-- [CONTRIBUTION_1 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_2 [#ISSUE_NUMBER](ISSUE_URL)]
-- [CONTRIBUTION_3 [#ISSUE_NUMBER](ISSUE_URL)]
+- CONTRIBUTION_1 [#8](https://github.com/bounswe/bounswe2026group10/issues/8)
+- CONTRIBUTION_2 [#15](https://github.com/bounswe/bounswe2026group10/issues/15)

@@ -56,5 +56,5 @@
 - CONTRIBUTION_3 [#12](https://github.com/bounswe/bounswe2026group10/issues/12)
 
 ### Yunus Yücesoy
-- Week 1 Meeting page reviewed, organized, and finalized according to the agreed template. [#8](https://github.com/bounswe/bounswe2026group10/issues/8)
-- Personal Wiki page completed with About Me, technical skills, and contact information. [#15](https://github.com/bounswe/bounswe2026group10/issues/15)
+- Week 1 Meeting page reviewed, organized, and finalized according to the agreed template. [#15](https://github.com/bounswe/bounswe2026group10/issues/15)
+- Personal Wiki page completed with About Me, technical skills, and contact information. [#8](https://github.com/bounswe/bounswe2026group10/issues/8)

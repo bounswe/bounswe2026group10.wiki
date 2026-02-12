@@ -1,5 +1,5 @@
 # 🍲 Cross-Generational Recipe & Food Heritage Platform  
-### BOUN-CmpE 354 
+### BOUN-CmpE 354 Project
 
 ---
 

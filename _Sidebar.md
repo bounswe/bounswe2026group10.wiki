@@ -19,7 +19,7 @@
 
 ## Weekly Meetings
 
-- [[Week 1 Meeting]]
+- [[Week 1 Meeting 12.02.2026]]
 - [[Week 2 Meeting]]
 - [[Week 3 Meeting]]
 - [[Week 4 Meeting]]

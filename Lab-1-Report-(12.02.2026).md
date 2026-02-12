@@ -26,14 +26,14 @@
 
 ### Ahmet Baha Bayrakçıoğlu
 
-- [CONTRIBUTION_1 [#3](https://github.com/bounswe/bounswe2026group10/issues/3)]
-- [CONTRIBUTION_2 [#11](https://github.com/bounswe/bounswe2026group10/issues/11)]
-- [CONTRIBUTION_3 [#16](https://github.com/bounswe/bounswe2026group10/issues/16)]
+- Completed the personal Wiki page including About Me, Technical Skills, and Contact sections. Content finalized and reviewed. [#3](https://github.com/bounswe/bounswe2026group10/issues/3)
+- CONTRIBUTION_2 [#11](https://github.com/bounswe/bounswe2026group10/issues/11)
+- CONTRIBUTION_3 [#16](https://github.com/bounswe/bounswe2026group10/issues/16)
 
 ### Yüksel Ege Boyacı
 
-- [CONTRIBUTION_1 [#7](https://github.com/bounswe/bounswe2026group10/issues/7)]
-- [CONTRIBUTION_2 [#13](https://github.com/bounswe/bounswe2026group10/issues/13)]
+- CONTRIBUTION_1 [#7](https://github.com/bounswe/bounswe2026group10/issues/7)
+- CONTRIBUTION_2 [#13](https://github.com/bounswe/bounswe2026group10/issues/13)
 
 ### Furkan Çoban
 - CONTRIBUTION_1 [#1](https://github.com/bounswe/bounswe2026group10/issues/1)

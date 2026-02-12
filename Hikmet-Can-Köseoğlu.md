@@ -45,6 +45,13 @@ I am in love with the powder (we, the skiers love to call snow powder)
 
 ---
 
+## 🛠️ Technical Skills
+
+- **Frontend** — ReactJS
+- **Backend** — Node.js
+
+---
+
 ## 🔬 Research Interests
 
 - **Agentic AI** — working on developing reliable and safe agents

@@ -1,4 +1,4 @@
-# Week X Meeting
+# Week 7 Meeting
 
 **Date:** 30/03/2026 
 **Time:** 21:00 

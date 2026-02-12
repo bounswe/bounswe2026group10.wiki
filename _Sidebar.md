@@ -18,7 +18,6 @@
 </details>
 
 ## Weekly Meetings
-
 - [[Week 1 Meeting]]
 - [[Week 2 Meeting]]
 - [[Week 3 Meeting]]
@@ -32,3 +31,4 @@
 - [[Week 11 Meeting]]
 - [[Week 12 Meeting]]
 - [[Week 13 Meeting]]
+- [[Week 14 Meeting]]

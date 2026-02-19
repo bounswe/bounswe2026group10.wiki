@@ -30,11 +30,11 @@ Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/boun
 - Reviewed and validated Scenario 3 [#37](https://github.com/bounswe/bounswe2026group10/issues/37). Checked the scenario for consistency with the updated requirements, verified that all user actions are supported by existing requirements, identified any logical gaps or missing system behaviors, and ensured the flow is clear and readable.
 
 ### Baran Korkmaz
--Updated the Requirements Wiki Page for Scenario 3 [#25](https://github.com/bounswe/bounswe2026group10/issues/25). Refined and expanded the requirements based on Scenario 3. Added missing capabilities (region filtering, allergen exclusion, rating, serving adjustment, substitution, video support) and ensured consistency with proper “The system shall…” format. Wiki page updated.
+- Updated the Requirements Wiki Page for Scenario 3 [#25](https://github.com/bounswe/bounswe2026group10/issues/25). Refined and expanded the requirements based on Scenario 3. Added missing capabilities (region filtering, allergen exclusion, rating, serving adjustment, substitution, video support) and ensured consistency with proper “The system shall…” format. Wiki page updated.
 
--Created Mockups for Scenario 3 [#27](https://github.com/bounswe/bounswe2026group10/issues/27). Designed simple Draw.io mockups to visualize the main user flow (region selection, filtered recipe list, recipe detail, serving adjustment, video & story view). Files exported and uploaded to the wiki.
+- Created Mockups for Scenario 3 [#27](https://github.com/bounswe/bounswe2026group10/issues/27). Designed simple Draw.io mockups to visualize the main user flow (region selection, filtered recipe list, recipe detail, serving adjustment, video & story view). Files exported and uploaded to the wiki.
 
--Reviewed Scenario 1 (Elder woman uploading a recipe) for consistency and completeness [#38](https://github.com/bounswe/bounswe2026group10/issues/38). Verified that all user actions are supported by existing requirements and ensured there are no logical gaps in the flow. Confirmed alignment between the scenario and the updated requirements.
+- Reviewed Scenario 1 (Elder woman uploading a recipe) for consistency and completeness [#38](https://github.com/bounswe/bounswe2026group10/issues/38). Verified that all user actions are supported by existing requirements and ensured there are no logical gaps in the flow. Confirmed alignment between the scenario and the updated requirements.
 
 
 ### Ökkeş Berkay Acer

@@ -27,9 +27,14 @@ Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/boun
 
 - Created Mockups for Scenario 2 [#29](https://github.com/bounswe/bounswe2026group10/issues/29). Designed and prepared mockups to visualize the system interface for Scenario 2. These mockups aim to provide a clearer understanding of the user interface structure and interaction flow, helping the team better interpret and validate the requirements.
 
+- Reviewed and validated Scenario 3 [#37](https://github.com/bounswe/bounswe2026group10/issues/37). Checked the scenario for consistency with the updated requirements, verified that all user actions are supported by existing requirements, identified any logical gaps or missing system behaviors, and ensured the flow is clear and readable.
+
 ### Baran Korkmaz
 
-
+### Ökkeş Berkay Acer
+- Created Scenario 2 wiki page including user profile, goals, pre-conditions, scenario flow, criteria and mock-ups. [#30](https://github.com/bounswe/bounswe2026group10/issues/30). Built the full scenario wiki page for Scenario 2, structuring the user profile, goals, pre-conditions, step-by-step scenario flow, criteria references and mock-up screens to clearly communicate the interaction between the user and the system.
+- Updated the Requirements Wiki Page for Scenario 2 [#26](https://github.com/bounswe/bounswe2026group10/issues/26). Added missing requirements derived from the scenario flow, introduced a new Feedback & Rating section, and applied section-based enumeration across all functional and non-functional requirements to improve consistency and traceability.
+- Reviewed and validated Scenario 3 [#37](https://github.com/bounswe/bounswe2026group10/issues/37). Checked the scenario for consistency with the updated requirements, verified that all user actions are supported by existing requirements, identified any logical gaps or missing system behaviors, and ensured the flow is clear and readable. 
 
 ### Hikmet Can Köseoğlu
 

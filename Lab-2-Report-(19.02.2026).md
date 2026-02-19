@@ -21,9 +21,9 @@ Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/boun
 
 
 ### Furkan Çoban
-- Updated the Requirements Wiki Page for Scenario 2 (#26). Revised and improved the requirements wiki page to ensure clarity, structure, and completeness. I reorganized sections where necessary and refined the descriptions to make the requirements more understandable and consistent with the project scope.
+- Updated the Requirements Wiki Page for Scenario 2 [#26](https://github.com/bounswe/bounswe2026group10/issues/26). Revised and improved the requirements wiki page to ensure clarity, structure, and completeness. I reorganized sections where necessary and refined the descriptions to make the requirements more understandable and consistent with the project scope.
 
-- Created Mockups for Scenario 2 (#29). Designed and prepared mockups to visualize the system interface for Scenario 2. These mockups aim to provide a clearer understanding of the user interface structure and interaction flow, helping the team better interpret and validate the requirements.
+- Created Mockups for Scenario 2 [#29](https://github.com/bounswe/bounswe2026group10/issues/29). Designed and prepared mockups to visualize the system interface for Scenario 2. These mockups aim to provide a clearer understanding of the user interface structure and interaction flow, helping the team better interpret and validate the requirements.
 
 ### Baran Korkmaz
 

@@ -39,11 +39,13 @@ This project aims to explore ways to digitally preserve this knowledge and make 
 
 ---
 
-## Scenarios
-- [[Scenario 1]]
-- [[Scenario 2]]
-- [[Scenario 3]]
+## 📖 Scenarios
 
+[Scenario 1](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-1)
+
+[Scenario 2](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-2)
+
+[Scenario 3](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-3)
 ---
 
 ## 👥 Team Members

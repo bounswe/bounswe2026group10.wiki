@@ -60,44 +60,38 @@
 ---
 
 ## Criteria
-> *(To be updated)*
-
-Functional Requirements
-
-User Requirements
-
-User shall be able to view dishes from different regions by specifying a **region**.
-
-User shall be able to filter dishes based on allergen information
-
-User shall be able to view variants of a dishes after selecting a dish
-
-User shall be able to view recipes from community members after selecting a recipe
-
-User shall be able to specify the desired serving size
-
-User shall be able to view ingredients along with their quantities after selecting a recipe.
-
-User shall be able to specify lacking ingredients for a recipe
-
-User shall be able to view tools required for a dish
-
-User shall be able to view steps for a recipe
-
-User shall be able to watch a video that explains the recipe and timestamped by steps
-
-User shall be able to read the story of the recipe
 
 
-System Requirements
+## Functional Requirements
 
-System should prioritize community recipes based on their ratings
+### User Requirements
 
-System shall normalize ingredient quantities based on recipe serving and desired user serving
+* User shall be able to view dishes from different regions by specifying a **region**.
+* User shall be able to filter dishes based on allergen information.
+* User shall be able to view variants of a dishes after selecting a dish.
+* User shall be able to view recipes from community members after selecting a recipe.
+* User shall be able to specify the desired serving size.
+* User shall be able to view ingredients along with their quantities after selecting a recipe.
+* User shall be able to specify lacking ingredients for a recipe.
+* User shall be able to view tools required for a dish.
+* User shall be able to view steps for a recipe.
+* User shall be able to watch a video that explains the recipe and timestamped by steps.
+* User shall be able to read the story of the recipe.
 
-System shall suggest substitutes for ingredients for a recipe
+---
 
-Non-Functional Requirements
+### System Requirements
+
+* System should prioritize community recipes based on their ratings.
+* System shall normalize ingredient quantities based on recipe serving and desired user serving.
+* System shall suggest substitutes for ingredients for a recipe.
+
+---
+
+### Non-Functional Requirements
+
+*(To be defined)*
+
 
 ---
 

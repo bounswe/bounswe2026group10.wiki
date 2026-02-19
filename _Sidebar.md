@@ -54,3 +54,8 @@
 - [[Lab 12 Report (30.04.2026)]]
 - [[Lab 13 Report (07.05.2026)]]
 - [[Lab 14 Report (14.05.2026)]]
+
+## Scenarios
+- [[Scenario 1]]
+- [[Scenario 2]]
+- [[Scenario 3 (Erasmus Student Trying Turkish Food)]]

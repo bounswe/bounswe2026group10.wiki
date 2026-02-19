@@ -46,6 +46,7 @@ This project aims to explore ways to digitally preserve this knowledge and make 
 [Scenario 2](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-2)
 
 [Scenario 3](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-3)
+
 ---
 
 ## 👥 Team Members

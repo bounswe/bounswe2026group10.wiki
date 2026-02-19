@@ -13,6 +13,8 @@ Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/boun
 ## Individual Contributions
 
 ### Ahmet Baha Bayrakçıoğlu
+- Created the Lab 2's report template. [#31](https://github.com/bounswe/bounswe2026group10/issues/31)
+- Created the Scenario 3 and wrote the goals, pre-conditions etc. [#28](https://github.com/bounswe/bounswe2026group10/issues/28)
 
 
 ### Yüksel Ege Boyacı

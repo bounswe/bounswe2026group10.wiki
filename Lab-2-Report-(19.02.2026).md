@@ -6,7 +6,7 @@
 
 •⁠  ⁠Scenario 2: [\[Click Here\]](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-2)
 
-•⁠  ⁠Scenario 3: [\[Click Here\]](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-3-%28Erasmus-Student-Trying-Turkish-Food%29)
+•⁠  ⁠Scenario 3: [\[Click Here\]](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-3)
 
 Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/bounswe2026group10/wiki/Requirements)
 

@@ -60,6 +60,8 @@
 ---
 
 ## Criteria
+> *(To be updated)*
+
 
 - **1.1 – User Management:** The system shall allow users to register and log in. The system shall support Cook and Learner roles.
 - **2.1 – Recipe Management:** The system shall allow users to view recipes.

@@ -33,6 +33,10 @@ Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/boun
 
 ### Hikmet Can Köseoğlu
 
+- I created the story of Scenario 3, displaying many of the project features. Extracted the related requirements from the scenario. [#28](https://github.com/bounswe/bounswe2026group10/issues/28)
+
+- I have provided some requirements to be updated and will later update some more requirements because of time constraints. (some requirements existing in the scenario are not yet present in Requirements page) [#25](https://github.com/bounswe/bounswe2026group10/issues/25)
+
 
 ### Yunus Yücesoy
 - Created the scenario document for the Scenario 1 Wiki Page. [#32](https://github.com/bounswe/bounswe2026group10/issues/32)

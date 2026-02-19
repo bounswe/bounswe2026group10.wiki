@@ -58,4 +58,4 @@
 ## Scenarios
 - [[Scenario 1]]
 - [[Scenario 2]]
-- [[Scenario 3 (Erasmus Student Trying Turkish Food)]]
+- [[Scenario 3]]

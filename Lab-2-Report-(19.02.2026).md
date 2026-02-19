@@ -18,7 +18,9 @@ Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/boun
 
 
 ### Yüksel Ege Boyacı
-
+- Created the scenario document for the Scenario 1 Wiki Page. [#32](https://github.com/bounswe/bounswe2026group10/issues/32)
+- Created Mockups for Scenario 1. [#33](https://github.com/bounswe/bounswe2026group10/issues/33)
+- Updated the Requirements Wiki Page for Scenario 1. [#35](https://github.com/bounswe/bounswe2026group10/issues/35)
 
 ### Furkan Çoban
 - Updated the Requirements Wiki Page for Scenario 2 [#26](https://github.com/bounswe/bounswe2026group10/issues/26). Revised and improved the requirements wiki page to ensure clarity, structure, and completeness. I reorganized sections where necessary and refined the descriptions to make the requirements more understandable and consistent with the project scope.
@@ -33,4 +35,6 @@ Link to Requirements Wiki Page: [\[Click Here\]](https://github.com/bounswe/boun
 
 
 ### Yunus Yücesoy
-
+- Created the scenario document for the Scenario 1 Wiki Page. [#32](https://github.com/bounswe/bounswe2026group10/issues/32)
+- Created Mockups for Scenario 1. [#33](https://github.com/bounswe/bounswe2026group10/issues/33)
+- Updated the Requirements Wiki Page for Scenario 1. [#35](https://github.com/bounswe/bounswe2026group10/issues/35)

@@ -1,4 +1,4 @@
-# Erasmus Learner — Discovering Turkish Cuisine
+# Erasmus Learner Discovers Turkish Cuisine
 
 ## User Profile
 

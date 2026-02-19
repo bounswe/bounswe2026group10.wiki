@@ -62,15 +62,42 @@
 ## Criteria
 > *(To be updated)*
 
+Functional Requirements
 
-- **1.1 – User Management:** The system shall allow users to register and log in. The system shall support Cook and Learner roles.
-- **2.1 – Recipe Management:** The system shall allow users to view recipes.
-- **2.2 – Recipe Management:** The system shall parse free-text recipes into a structured format (ingredient list, steps, serving size).
-- **3.2 – Recipe Normalization:** The system shall convert measurement units automatically (adjusting quantities based on serving size changes).
-- **4.1 – Ingredient Ontology & Substitution:** The system shall maintain ingredient relationships (allergen tagging for mushroom filtering).
-- **4.2 – Ingredient Ontology & Substitution:** The system shall suggest ingredient substitutions (black pepper as a substitute for cumin).
-- **5.1 – Recommendation System:** The system shall recommend recipes based on filters such as region and allergen restrictions.
-- **NFR 2.1 – Usability:** The system shall provide a simple and accessible interface (allergen filter, serving size control, step-by-step video).
+User Requirements
+
+User shall be able to view dishes from different regions by specifying a **region**.
+
+User shall be able to filter dishes based on allergen information
+
+User shall be able to view variants of a dishes after selecting a dish
+
+User shall be able to view recipes from community members after selecting a recipe
+
+User shall be able to specify the desired serving size
+
+User shall be able to view ingredients along with their quantities after selecting a recipe.
+
+User shall be able to specify lacking ingredients for a recipe
+
+User shall be able to view tools required for a dish
+
+User shall be able to view steps for a recipe
+
+User shall be able to watch a video that explains the recipe and timestamped by steps
+
+User shall be able to read the story of the recipe
+
+
+System Requirements
+
+System should prioritize community recipes based on their ratings
+
+System shall normalize ingredient quantities based on recipe serving and desired user serving
+
+System shall suggest substitutes for ingredients for a recipe
+
+Non-Functional Requirements
 
 ---
 

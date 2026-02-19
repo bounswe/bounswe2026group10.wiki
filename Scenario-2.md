@@ -15,6 +15,7 @@
     </td>
   </tr>
 </table>
+
 ## Goals
 * Wants to try a different version of a green bean dish after coming home from work
 * Finds the recipe and sorts the alternatives by most liked

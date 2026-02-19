@@ -103,12 +103,14 @@ Non-Functional Requirements
 
 ## Mock-up
 
-<img width="853" height="533" alt="1" src="https://github.com/user-attachments/assets/1e079ec9-73eb-47b6-a427-d0d45ce10c24" />
-<img width="853" height="533" alt="2" src="https://github.com/user-attachments/assets/e3b6a503-c821-4850-8e94-27798e5acb29" />
-<img width="853" height="533" alt="4" src="https://github.com/user-attachments/assets/ac9669bb-be41-4c85-84af-2d04aa3e69d5" />
-<img width="853" height="533" alt="3" src="https://github.com/user-attachments/assets/0c4e8b26-8eae-439d-a0cc-4cc1d60d0e07" />
-<img width="853" height="533" alt="5" src="https://github.com/user-attachments/assets/3f3d7985-e0ee-460f-908e-a15fd378ace9" />
 
+
+
+<img width="801" height="501" alt="1" src="https://github.com/user-attachments/assets/1226a856-a0da-490b-99c6-ca285ff1d502" />
+<img width="801" height="501" alt="2" src="https://github.com/user-attachments/assets/1bbcc852-8202-4c48-aff4-57ccc79ec597" />
+<img width="801" height="501" alt="3" src="https://github.com/user-attachments/assets/00354270-81ff-4c3d-86f4-e9a3b0360de5" />
+<img width="801" height="501" alt="4" src="https://github.com/user-attachments/assets/695cde06-9a0c-4dbb-8718-8acad80cec23" />
+<img width="801" height="501" alt="5" src="https://github.com/user-attachments/assets/4fd3b545-00db-4637-a086-d6ec188787d9" />
 
 
 

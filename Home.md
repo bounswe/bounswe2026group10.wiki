@@ -39,6 +39,13 @@ This project aims to explore ways to digitally preserve this knowledge and make 
 
 ---
 
+## Scenarios
+- [[Scenario 1]]
+- [[Scenario 2]]
+- [[Scenario 3]]
+
+---
+
 ## 👥 Team Members
 
 | Name | Email |

@@ -85,7 +85,7 @@ Hikmet Can Köseoğlu
 
 ## Furkan:
 
-### Emre Gökgoz (FitYemek)
+### Emre Gökgöz (FitYemek)
 **Who he is & how we can benefit from him:**  
 Emre Gökgoz is the founder of FitYemek, a platform focused on healthy and practical recipes designed for everyday users. He is also a graduate of Boğaziçi University. Through FitYemek, he has experience structuring recipes in a clear, accessible way and engaging with a large community of home cooks. His insights can help us understand how users interact with digital recipe platforms and how recipes and their stories can be presented in a usable and engaging format.
 

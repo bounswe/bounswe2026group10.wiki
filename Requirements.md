@@ -27,6 +27,7 @@
   * 1.2.1.4 Video Explanation
   * 1.2.1.5 Story
 
+* 1.2.2 The system shall display alternative recipe versions belonging to the same dish variety.
 
 ### 1.3 Recipe Creation
 * 1.3.1 The user shall be able to create a recipe if user's role permits it.
@@ -37,11 +38,11 @@
   * 1.4.1.2 Ingredients
   * 1.4.1.3 Region
 * 1.4.2 The user shall be able to filter dishes based on allergen information 
-  
+* 1.4.3 The user shall be able to filter dishes based on available ingredients.  
 
 ### 1.5 Recipe Interaction
 * 1.5.1 The user shall be able to rate a recipe
-
+* 1.5.2 The user shall be able to submit written feedback (comments) for a recipe.
 ## 2. System Requirements
 
 ### 2.1 Profiles

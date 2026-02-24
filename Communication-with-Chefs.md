@@ -40,3 +40,44 @@ Vaktinizi ayırdığınız için şimdiden teşekkür ederim.
 
 Saygılarımla,
 Ahmet Baha Bayrakçıoğlu
+
+## Hikmet:
+### Fatih Tutak
+**Who he is & how we can benefit from him:**
+
+Fatih Tutak is Turkey's most internationally recognized chef, holding the country's only two Michelin stars at his Istanbul restaurant TURK. He builds his menus around stories and history, so we have a lot to hear from him.
+
+**Mail:**
+
+Merhaba,
+
+Ben Hikmet Can Köseoğlu, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Okuldaki  ekibimizle “culinary heritage”  konseptli, yemeklerin tarihi, kültürel ve bireysel hikayelerine odaklanan bir platform üzerine çalışıyoruz.
+
+Sizin de Türk ve Osmanlı mutfağı üzerine olan çalışma ve yorumlarınızı göz önünde bulundurarak bu platform için çok önemli bir şef olduğunuzu düşünüyoruz.
+
+Ekip olarak sizle tanışmayı ve platformumuzda paylaşmak üzere sizden tarihi ve kültürel olarak önemli gördüğünüz bir veya birkaç yemeğin tarifi ve hikayesini dinlemeyi çok isteriz.
+
+Vaktiniz için teşekkür ederim.
+
+Saygılarımla,
+
+Hikmet Can Köseoğlu
+
+### Nadir Güllü
+**Who he is & how we can benefit from him:**
+
+He holds one of the most famous baklava restaurant in Turkey which is very famous internationally. He is the 5th generation successor of the original baklava master hence we have a lot to hear from him about the origin of baklava
+
+**Mail:**
+
+Merhaba,
+
+Ben Hikmet Can Köseoğlu, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Okuldaki  ekibimizle “culinary heritage”  konseptli, yemeklerin tarihi, kültürel ve bireysel hikayelerine odaklanan bir platform üzerine çalışıyoruz.
+
+“Baklava” denince akla gelen dünyadaki en önemli ustalardan biri olarak sizin bu platform için çok önemli biri olduğunuzu düşünüyoruz.
+
+Baklava gibi mutfağımızda çok önemli ve köklü bir yere sahip olan tatlının platformumuz için olmazsa olmaz olduğunu düşünüyoruz. Ekip olarak sizle tanışmayı ve baklavanın tarihi ve kökeni hakkında bir şeyler dinlemeyi çok isteriz. 
+
+Saygılarımla,
+
+Hikmet Can Köseoğlu

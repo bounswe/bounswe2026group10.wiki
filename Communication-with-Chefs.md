@@ -81,3 +81,46 @@ Baklava gibi mutfağımızda çok önemli ve köklü bir yere sahip olan tatlın
 Saygılarımla,
 
 Hikmet Can Köseoğlu
+
+
+## Furkan:
+
+### Emre Gökgoz (FitYemek)
+**Who he is & how we can benefit from him:**  
+Emre Gökgoz is the founder of FitYemek, a platform focused on healthy and practical recipes designed for everyday users. He is also a graduate of Boğaziçi University. Through FitYemek, he has experience structuring recipes in a clear, accessible way and engaging with a large community of home cooks. His insights can help us understand how users interact with digital recipe platforms and how recipes and their stories can be presented in a usable and engaging format.
+
+**Mail:**
+
+Merhaba Emre Bey,
+
+Ben Furkan Çoban, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersi kapsamında ekibimizle birlikte, yemek tariflerini yalnızca malzemeler ve adımlarla değil, aynı zamanda tariflerin kültürel ve kişisel hikayeleriyle birlikte sunmayı amaçlayan bir platform üzerine çalışıyoruz.
+
+FitYemek’in tarifleri anlaşılır ve erişilebilir şekilde sunma yaklaşımının ve sizin bu alandaki deneyiminizin, ders projemiz için çok değerli bir bakış açısı sağlayacağını düşünüyoruz.
+
+Mümkün olursa, projeyle ilgili birkaç kısa soru sormak ve görüşlerinizi almak isteriz.
+
+Vaktiniz için teşekkür ederim.
+
+Saygılarımla,  
+Furkan Çoban  
+
+---
+
+### Sahrap Soysal
+**Who she is & how we can benefit from her:**  
+Sahrap Soysal is a Turkish chef, TV presenter, and cookbook author known for her work on traditional and regional Turkish cuisine. She focuses on preserving authentic recipes and sharing their cultural and historical background. Her experience and perspective can help us understand how traditional recipes and their stories can be documented and presented effectively in our platform.
+
+**Mail:**
+
+Merhaba Sahrap Hanım,
+
+Ben Furkan Çoban, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersi kapsamında ekibimizle birlikte, geleneksel yemek tariflerini ve bu tariflerin kültürel ve kişisel hikayelerini dijital ortamda korumayı amaçlayan bir platform üzerine çalışıyoruz.
+
+Türk mutfağının geleneksel tariflerini ve hikayelerini aktarma konusundaki çalışmalarınızın, ders projemiz için çok değerli bir bakış açısı sağlayacağını düşünüyoruz.
+
+Mümkün olursa, projeyle ilgili birkaç kısa soru sormak ve görüşlerinizi almak isteriz.
+
+Vaktiniz için teşekkür ederim.
+
+Saygılarımla,  
+Furkan Çoban  

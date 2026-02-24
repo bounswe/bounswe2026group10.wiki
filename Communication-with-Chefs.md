@@ -124,3 +124,47 @@ Vaktiniz için teşekkür ederim.
 
 Saygılarımla,  
 Furkan Çoban  
+
+
+## Yunus:
+
+### Refika Birgül  
+**Who she is & how we can benefit from her:**  
+Refika Birgül is a Turkish chef, entrepreneur, and digital content producer known for her platform *Refika’nın Mutfağı*. She focuses on making traditional Turkish recipes accessible while preserving their cultural depth and storytelling aspects. Her experience in translating informal, experience-based cooking knowledge into structured and understandable formats could provide valuable insights for our recipe parsing, normalization, and storytelling features.
+
+**Mail:**
+
+Merhaba Refika Hanım,
+
+Ben Yunus Yücesoy, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersimiz kapsamında arkadaşlarımla birlikte, yemek tariflerini yalnızca malzeme ve yapım adımlarıyla değil; aynı zamanda tariflerin kültürel arka planı, kişisel hikâyeleri ve teknik detaylarıyla birlikte sunmayı amaçlayan bir platform geliştiriyoruz.
+
+Sizin geleneksel tarifleri genç kuşaklara aktarma biçiminizin ve dijital içerik üretimindeki deneyiminizin projemiz için çok değerli bir bakış açısı sağlayacağını düşünüyoruz.
+
+Projeyle ilgili fikirlerinizi almak ve geliştirebileceğimiz yönleri öğrenmek bizim için çok kıymetli olur. Uygun olduğunuz bir zamanda kısa bir görüşme yapma imkânımız olur mu?
+
+Vaktinizi ayırdığınız için şimdiden çok teşekkür ederim.
+
+Saygılarımla,  
+Yunus Yücesoy  
+
+
+---
+
+### Musa Dağdeviren  
+**Who he is & how we can benefit from him:**  
+Musa Dağdeviren is a renowned Turkish chef and culinary researcher known for his work in documenting and preserving Anatolian cuisine. His deep knowledge of regional dishes and traditional cooking methods makes him an important authority in culinary heritage. His perspective would help us understand how to archive and structure traditional recipes without losing their historical and cultural context.
+
+**Mail:**
+
+Merhaba Musa Bey,
+
+Ben Yunus Yücesoy, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersimiz kapsamında arkadaşlarımla birlikte, geleneksel yemek tariflerini ve bu tariflerin kültürel hikâyelerini dijital ortamda korumayı amaçlayan bir platform üzerine çalışıyoruz.
+
+Anadolu mutfağının belgelenmesi ve korunması konusundaki çalışmalarınızın projemiz için çok değerli bir rehber olacağını düşünüyoruz.
+
+Projeyle ilgili görüşlerinizi almak ve sizden birkaç kısa soru sormak bizim için büyük bir fırsat olur. Uygun olduğunuz bir zamanda kısa bir görüşme yapma imkânımız olur mu?
+
+Vaktiniz için çok teşekkür ederim.
+
+Saygılarımla,  
+Yunus Yücesoy  

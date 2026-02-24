@@ -64,9 +64,37 @@
 * 2.5.2 The system shall always sort community recipes based on their rating while listing them.
 
 See [Requirements](https://github.com/bounswe/bounswe2026group10/wiki/Requirements).
-
 ## Mock-up
 
-| Screen 1 – Home Page | Screen 2 – Search Results | Screen 3 – Alternatives | Screen 4 – Recipe Detail | Screen 5 – Feedback |
-|---|---|---|---|---|
-| <img src="https://github.com/user-attachments/assets/7cd1f754-77db-4fbd-913d-9f65de8871dd" width="150"/> | <img src="https://github.com/user-attachments/assets/a2569ab0-c658-4c53-9e06-401f66ddcb7c" width="150"/> | <img src="https://github.com/user-attachments/assets/cbee5756-a90e-4abc-abf9-4ddbcc0497e3" width="150"/> | <img src="https://github.com/user-attachments/assets/27030ee7-0389-463f-911b-d4c9bae2bada" width="150"/> | <img src="https://github.com/user-attachments/assets/250a3912-7a9a-440f-821d-0f0d1dbf3ebb" width="150"/> |
+<table>
+<tr>
+<td align="center">
+Screen 1 – Home Page<br>
+<img src="https://github.com/user-attachments/assets/7cd1f754-77db-4fbd-913d-9f65de8871dd" width="200" height="400"/>
+</td>
+
+<td align="center">
+Screen 2 – Search Results<br>
+<img src="https://github.com/user-attachments/assets/a2569ab0-c658-4c53-9e06-401f66ddcb7c" width="200" height="400"/>
+</td>
+
+<td align="center">
+Screen 3 – Alternatives<br>
+<img src="https://github.com/user-attachments/assets/cbee5756-a90e-4abc-abf9-4ddbcc0497e3" width="200" height="400"/>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+Screen 4 – Recipe Detail<br>
+<img src="https://github.com/user-attachments/assets/27030ee7-0389-463f-911b-d4c9bae2bada" width="200" height="400"/>
+</td>
+
+<td align="center">
+Screen 5 – Feedback<br>
+<img src="https://github.com/user-attachments/assets/250a3912-7a9a-440f-821d-0f0d1dbf3ebb" width="200" height="400"/>
+</td>
+
+<td></td>
+</tr>
+</table>

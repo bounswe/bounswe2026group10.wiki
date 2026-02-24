@@ -7,7 +7,7 @@
     <td><img src="https://github.com/user-attachments/assets/1593fca1-434d-4e2b-8a91-beb0ad8b044b" width="180"/></td>
     <td>
       <strong> Ayşe Yılmaz</strong><br>
-      Female / ~30 years old<br>
+      Female / 30 years old<br>
       Office professional living alone in the city<br>
       Moderate cooking experience, comfortable with traditional dishes<br>
       Interested in exploring new recipe variations<br>

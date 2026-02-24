@@ -30,7 +30,7 @@
 * Available ingredients can be entered manually during filtering
 
 ## Scenario
-* User opens the platform after coming home from work, their session is active and they are already logged in
+* User opens the platform after coming home from work, her session is active and she is already logged in
 * She types "green beans" into the search bar
 * The system displays the classic green bean recipe as the main result, with an "Alternatives" icon on the recipe card
 * She clicks the Alternatives icon and the system navigates to a dedicated alternatives page listing different versions contributed by grandmothers and home cooks from various regions

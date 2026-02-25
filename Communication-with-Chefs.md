@@ -222,4 +222,40 @@ Baran Korkmaz
 
 ---
 
+## Yüksel Ege Boyacı
 
+### Vedat Başaran
+**Who he is & how we can benefit from him:**  
+Vedat Başaran, Türkiye’nin tanınmış şeflerinden biridir. Osmanlı ve Türk mutfağı üzerine geniş deneyime sahip olup, hem geleneksel hem modern tarifler üzerine çalışmaları vardır. MasterChef Türkiye’de konuk şef olarak görünmesi, medyada ve sosyal platformlarda mutfak kültürü üzerine etkili bir bakış açısı kazandırmaktadır. Projemiz için onun tecrübesi, yemeklerin teknik ve kültürel bağlamını doğru şekilde aktarabilmek açısından değerli olacaktır.
+
+**Mail:**
+
+Merhaba Vedat Bey,
+
+Ben Yüksel Ege Boyacı, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersimiz kapsamında arkadaşlarımla birlikte, geleneksel yemek tariflerini yalnızca malzemeler ve adımlarla değil, aynı zamanda kültürel ve kişisel hikayeleriyle birlikte sunmayı amaçlayan bir platform üzerinde çalışıyoruz.
+
+Sizin Osmanlı ve Türk mutfağı üzerine tecrübelerinizin, platformumuz için çok değerli bir rehber olacağını düşünüyoruz. Mümkün olursa projeyle ilgili birkaç kısa soru sormak ve fikirlerinizi almak isteriz.
+
+Vaktiniz için şimdiden teşekkür ederim.
+
+Saygılarımla,  
+Yüksel Ege Boyacı
+
+### Nevin Halıcı
+**Who she is & how we can benefit from her:**  
+Nevin Halıcı, Türk mutfağı ve yemek kültürü üzerine akademik ve kültürel çalışmalarıyla tanınan bir yazardır. Geleneksel tariflerin tarihsel ve kültürel bağlamını araştırmış, birçok kitap ve yayınla Türk mutfağını uluslararası platformlara taşımıştır. Projemiz için onun bakış açısı, tariflerin kültürel derinliğini ve doğru tarihsel bağlamını aktarmamız açısından kritik olacaktır.
+
+**Mail:**
+
+Merhaba Nevin Hanım,
+
+Ben Yüksel Ege Boyacı, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersimiz kapsamında arkadaşlarımla birlikte, geleneksel yemek tariflerini yalnızca malzemeler ve adımlarla değil, aynı zamanda kültürel ve kişisel hikayeleriyle birlikte sunmayı amaçlayan bir platform üzerinde çalışıyoruz.
+
+Sizin yemek kültürü ve tarihine dair çalışmalarınızın, platformumuz için çok değerli bir rehber olacağını düşünüyoruz. Mümkün olursa projeyle ilgili birkaç kısa soru sormak ve fikirlerinizi almak isteriz.
+
+Vaktiniz için şimdiden teşekkür ederim.
+
+Saygılarımla,  
+Yüksel Ege Boyacı
+
+---

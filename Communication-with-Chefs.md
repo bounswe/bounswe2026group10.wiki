@@ -222,7 +222,7 @@ Baran Korkmaz
 
 ---
 
-## Yüksel Ege Boyacı
+## Yüksel Ege
 
 ### Vedat Başaran
 **Who he is & how we can benefit from him:**  

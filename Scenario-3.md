@@ -61,69 +61,62 @@
 
 ## Criteria
 
-
 ---
 
 ### Functional Requirements
 
 #### 1. User Management
 
-* 1.1.1 The system shall allow users to register and log in.
-* 1.1.2 The system shall support Cook and Learner roles.
-* 1.1.3 The system shall maintain the user's authenticated session so that a previously registered user can access all features without re-logging in.
+* 1.1.1 The user shall be able to register and log in.
+* 1.1.2 The user shall be able to access all features without re-logging in once authenticated.
+* 1.1.3 The system shall support Learner, Cook, and Expert roles with role-based permissions.
 
 ---
 
-#### 2. Recipe Management
+#### 2. Recipe Viewing & Interaction
 
-* 2.1.1 The system shall allow users to create and view recipes.
-* 2.1.2 The system shall parse free-text recipes into structured format.
-* 2.1.3 The system shall display the primary recipe result with an "Alternatives" icon that navigates the user to a dedicated alternatives page.
-* 2.1.4 The system shall display alternative recipe versions on a separate page, each showing contributor name, region, rating, and a video thumbnail.
-* 2.1.5 The system shall display full recipe details including an ingredient list with measurements, step-by-step cooking instructions, and serving size.
-* 2.1.6 The system shall provide a video demonstration with technique annotations for each recipe.
-* 2.1.7 The system shall display a contributor story alongside each recipe, providing cultural and personal context from the recipe's source.
-* 2.1.8 The user shall be able to specify the desired serving size for a selected recipe.
-* 2.1.9 The system shall automatically recalculate and update ingredient quantities proportionally when the serving size is changed.
-* 2.1.10 The system shall display required cooking tools for a selected recipe.
+* 2.1.1 The user shall be able to view a recipe including ingredients, tools, steps, video explanation, and story.
+* 2.1.2 The system shall support technique annotations within recipe videos.
+* 2.1.3 The system shall display alternative recipe versions belonging to the same dish variety.
+* 2.1.4 The user shall be able to sort alternative recipes based on rating, recency, or region.
+* 2.1.5 The user shall be able to specify a desired serving size for a selected recipe.
+* 2.1.6 The system shall normalize ingredient quantities based on recipe serving and desired user serving.
+* 2.1.7 The system shall dynamically update ingredient quantities when the serving size is changed.
 
 ---
 
-#### 3. Recipe Normalization
+#### 3. Recipe Normalization & Parsing
 
-* 3.1.1 The system shall normalize informal cooking expressions.
-* 3.1.2 The system shall convert measurement units automatically.
+* 3.1.1 The system shall convert informal expressions in recipes to formal expressions based on user region and profile.
+* 3.1.2 The system shall convert measurement units used in ingredients based on user region.
+* 3.1.3 The system shall be able to parse free-form text and voice recordings into a formatted recipe.
 
 ---
 
 #### 4. Ingredient Ontology & Substitution
 
-* 4.1.1 The system shall maintain ingredient relationships.
-* 4.1.2 The system shall suggest ingredient substitutions.
+* 4.1.1 The system shall hold ingredient relations based on ingredient ontology.
+* 4.1.2 The system shall suggest substitutes for an ingredient.
 * 4.1.3 The user shall be able to view suggested substitutions for a selected ingredient.
 * 4.1.4 The user shall be able to select a suggested substitute, and the system shall update the ingredient list accordingly.
 
 ---
 
-#### 5. Recommendation & Discovery System
+#### 5. Search, Filtering & Discovery
 
-* 5.1.1 The system shall recommend recipes based on available ingredients.
-* 5.1.2 The system shall suggest similar and complementary dishes.
-* 5.1.3 The user shall be able to search for recipes by dish name or ingredient keyword.
-* 5.1.4 The user shall be able to sort alternative recipes by community rating (most liked), newest, or regional origin.
-* 5.1.5 The user shall be able to filter alternative recipes based on ingredients they currently have available.
-* 5.1.6 The system shall dynamically update the displayed recipe list in real time as the user applies or removes ingredient filters.
-* 5.1.7 The user shall be able to filter recipes by cuisine region.
-* 5.1.8 The user shall be able to filter recipes based on allergen information.
-* 5.1.9 The system shall exclude recipes containing user-specified allergens from displayed results.
+* 5.1.1 The user shall be able to search dishes by name, ingredients, or region.
+* 5.1.2 The user shall be able to filter dishes based on allergen information.
+* 5.1.3 The user shall be able to filter dishes based on available ingredients.
+* 5.1.4 The system shall dynamically update the displayed dish list as filters are applied or removed.
+* 5.1.5 The system shall exclude dishes containing user-specified allergens from displayed results.
+* 5.1.6 The system shall always sort community recipes based on their rating while listing them.
 
 ---
 
 #### 6. Feedback & Rating
 
-* 6.1.1 The user shall be able to submit a star rating and written comment as feedback after cooking a recipe.
-* 6.1.2 The system shall update the recipe's community rating upon receiving new user feedback.
-* 6.1.3 The system shall prioritize and display community recipes based on their average rating.
+* 6.1.1 The user shall be able to rate a recipe.
+* 6.1.2 The user shall be able to submit written feedback for a recipe.
 
 ---
 
@@ -139,15 +132,12 @@
 #### 2. Usability
 
 * 2.1.1 The system shall provide a simple and accessible interface.
-* 2.1.2 The system shall provide clear visual indicators for allergens and substitutions.
-* 2.1.3 The system shall support step-by-step video navigation with synchronized timestamps.
 
 ---
 
 #### 3. Scalability
 
 * 3.1.1 The system shall support future growth in users and data.
-* 3.1.2 The system shall support the addition of new cuisine regions, allergens, and ingredient relationships without architectural changes.
 
 
 ---

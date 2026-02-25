@@ -168,3 +168,58 @@ Vaktiniz için çok teşekkür ederim.
 
 Saygılarımla,  
 Yunus Yücesoy  
+
+
+Tabii 👇 Aşağıya tamamen **Markdown formatında**, direkt GitHub wiki’ye koyabileceğin şekilde veriyorum:
+
+---
+
+## Baran:
+
+### Büşra Kasnak
+
+**Who she is & how we can benefit from her:**
+Büşra Kasnak is a former MasterChef Turkey contestant and a chef specializing in Kayseri cuisine. She currently runs a restaurant in Maslak focusing on traditional dishes such as Kayseri yağlaması and other regional specialties. Her hands-on experience in professionalizing traditional home recipes and presenting them in a modern restaurant setting could help us understand how to structure regional recipes while preserving authenticity and technique.
+
+**Mail:**
+
+Merhaba Büşra Şef,
+
+Ben Baran Korkmaz, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersimiz kapsamında arkadaşlarımla birlikte, geleneksel yemek tariflerini yalnızca malzeme ve yapım adımlarıyla değil; aynı zamanda teknik detayları ve kültürel arka planlarıyla birlikte dijital ortamda korumayı amaçlayan bir platform geliştiriyoruz.
+
+Kayseri mutfağını modern bir restoran ortamında temsil etme deneyiminizin ve geleneksel tarifleri profesyonel mutfak sistemine uyarlama sürecinizin projemiz için çok değerli bir bakış açısı sağlayacağını düşünüyoruz.
+
+Uygun olduğunuz bir zamanda kısa bir görüşme yaparak fikirlerinizi alma şansımız olur mu?
+
+Şimdiden zaman ayırdığınız için çok teşekkür ederim.
+
+Saygılarımla,
+
+Baran Korkmaz
+
+---
+
+### Ferhat Bora
+
+**Who he is & how we can benefit from him:**
+Ferhat Bora is a chef and digital food content creator known for recreating and sharing recipes (including Yemek.com content) while emphasizing culinary technique and craftsmanship. His focus on “işçilik” (craft and technique) aligns closely with our project’s goal of not only listing ingredients but also capturing cooking techniques and practical know-how. His perspective could help us better represent technique-based knowledge in a structured digital format.
+
+**Mail:**
+
+Merhaba Ferhat Şef,
+
+Ben Baran Korkmaz, Boğaziçi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Bu dönem CMPE354 dersimiz kapsamında arkadaşlarımla birlikte, geleneksel tarifleri ve mutfaktaki teknik bilgiyi dijital ortamda daha sistemli ve anlaşılır şekilde sunmayı amaçlayan bir platform üzerinde çalışıyoruz.
+
+Sizin tariflerde özellikle vurguladığınız işçilik ve teknik detayların, projemizde tarifleri sadece yazılı adımlar değil aynı zamanda teknik bilgi içeren bir yapıya dönüştürme hedefimizle çok örtüştüğünü düşünüyoruz.
+
+Uygun olduğunuz bir zamanda kısa bir görüşme yaparak fikirlerinizi almak bizim için çok kıymetli olur.
+
+Şimdiden teşekkür ederim.
+
+Saygılarımla,
+
+Baran Korkmaz
+
+---
+
+

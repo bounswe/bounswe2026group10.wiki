@@ -43,5 +43,6 @@
 
 
 ### Yunus Yücesoy
-- 
-- 
+- Created the use-case diagram for Scenario 2 [#51](https://github.com/bounswe/bounswe2026group10/issues/51). Extracted the main actor (Ayşe Yılmaz – Learner), use cases, and relationships from the scenario. Identified the primary use cases covering user management, dish search & filtering, recipe viewing, and recipe interaction. Constructed a digital Use-Case diagram using PlantUML representing the main flow clearly with include and extend relationships.
+
+- Updated the Use-Case Scenario 2 wiki page [#52](https://github.com/bounswe/bounswe2026group10/issues/52). Revised the page to align with the finalized use-case diagram, added the completed diagram, and structured the content to clearly present the main actor, use cases, and their relationships. Ensured consistency with the scenario flow and project documentation. 

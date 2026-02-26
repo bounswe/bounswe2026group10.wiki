@@ -259,3 +259,45 @@ Saygılarımla,
 Yüksel Ege Boyacı
 
 ---
+## Berkay:
+
+### Arda Türkmen
+**Who he is & how we can benefit from him:**  
+Arda Türkmen, modern ve erişilebilir Türk mutfağı yaklaşımıyla tanınan bir şef, restoran işletmecisi, televizyon programcısı ve yemek kitabı yazarıdır. Profesyonel mutfak deneyimini dijital medya ve içerik üretimiyle birleştirmektedir. Yemekleri hikâyeleştirme biçimi, tarifleri yapılandırma yaklaşımı ve geniş kitlelerle kurduğu iletişim, yemek ve anlatıyı bir araya getirmeyi hedefleyen platformumuz için değerli bir bakış açısı sağlayabilir.
+
+**Mail:**
+
+Merhaba Arda Bey,
+
+Ben Berkay, Boğaziçi Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Arkadaşlarımla birlikte yemekleri yalnızca tarif olarak değil, aynı zamanda hikâyeleri ve kültürel arka planlarıyla birlikte sunmayı amaçlayan bir proje geliştiriyoruz.
+
+Amacımız, yemeklerin arkasındaki insanları, anıları ve ilham kaynaklarını da görünür kılan dijital bir platform oluşturmak. Sizin hem mutfak deneyiminiz hem de yemekleri anlatma biçiminizin projemiz için çok değerli bir bakış açısı sağlayacağını düşünüyoruz.
+
+Uygun olduğunuz bir zamanda 20–30 dakikalık kısa bir görüşme yaparak fikirlerinizi alma şansımız olur mu?
+
+Vaktinizi ayırdığınız için şimdiden çok teşekkür ederim.
+
+Saygılarımla,  
+Berkay  
+
+
+---
+
+### Somer Sivrioğlu
+**Who he is & how we can benefit from him:**  
+Somer Sivrioğlu, Türk mutfağını uluslararası alanda temsil eden ve geleneksel Anadolu yemeklerini modern yorumlarla sunan bir şef ve restoran işletmecisidir. Küresel ölçekte edindiği deneyim sayesinde, Türk mutfağının kültürel kimliğinin farklı coğrafyalarda nasıl konumlandırılabileceğine dair önemli bir perspektif sunmaktadır. Bu bakış açısı, yemeklerin kültürel hikâyelerinin dijital ortamda aktarımı konusunda projemize değerli katkılar sağlayabilir.
+
+**Mail:**
+
+Merhaba Somer Bey,
+
+Ben Berkay, Boğaziçi Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Arkadaşlarımla birlikte yemekleri kültürel geçmişi ve hikâyeleriyle birlikte ele alan bir proje üzerinde çalışıyoruz.
+
+Özellikle Türk mutfağının uluslararası alandaki yolculuğu ve yemeklerin kimlik oluşturmadaki rolü bizim için çok ilham verici. Bu kapsamda deneyimlerinizi ve bakış açınızı dinleyebilmek adına sizinle kısa bir görüşme yapma fırsatı bulabilirsek çok memnun oluruz.
+
+Uygun olduğunuz bir zamanda 20–30 dakikalık bir sohbet bizim için çok kıymetli olacaktır.
+
+Değerli vaktiniz için teşekkür ederim.
+
+Saygılarımla,  
+Berkay

@@ -37,9 +37,7 @@
 
 ### Hikmet Can Köseoğlu
 
-- 
-
-- 
+- Participated in the creation of Use-Case Diagram for Scenario 1 [#45](https://github.com/bounswe/bounswe2026group10/issues/45). Updated the diagram basedn on TA feedback.
 
 
 ### Yunus Yücesoy

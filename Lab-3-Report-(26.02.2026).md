@@ -12,8 +12,9 @@
 
 ### Ahmet Baha Bayrakçıoğlu
 - Created Lab 3 Report's Template [#47](https://github.com/bounswe/bounswe2026group10/issues/47)
-- 
-
+- Created Use-Case Diagrams based on Scenario 1 with teammates [#45](https://github.com/bounswe/bounswe2026group10/issues/45)
+- Added the links of the use case scenarios to the report [#50](https://github.com/bounswe/bounswe2026group10/issues/50)
+- Filled my part in the Lab report 3 [#53](https://github.com/bounswe/bounswe2026group10/issues/53)
 
 ### Yüksel Ege Boyacı
 - 

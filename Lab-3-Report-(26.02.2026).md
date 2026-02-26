@@ -22,7 +22,7 @@
 ### Furkan Çoban
 - Created the use-case diagram for Scenario 3 [#46](https://github.com/bounswe/bounswe2026group10/issues/46). Extracted the main actor, use cases, and relationships from the scenario and prepared the diagram to represent the main flow clearly.
 
-- 
+- Updated the Use-Case Scenario 3 wiki page [#49](https://github.com/bounswe/bounswe2026group10/issues/49). Revised the page to align with the finalized use-case diagram, added the completed diagram, and restructured the content to clearly present the main actor, use cases, and their relationships. Improved readability and ensured consistency with the overall scenario flow and project documentation.
 
 ### Baran Korkmaz
 - 
@@ -34,7 +34,8 @@
 ### Ökkeş Berkay Acer
 - Created the use-case diagram for Scenario 3 [#46](https://github.com/bounswe/bounswe2026group10/issues/46). Extracted the main actor, use cases, and relationships from the scenario and prepared the diagram to represent the main flow clearly.
 
--
+- Updated the Use-Case Scenario 3 wiki page [#49](https://github.com/bounswe/bounswe2026group10/issues/49). Revised the page to align with the finalized use-case diagram, added the completed diagram, and restructured the content to clearly present the main actor, use cases, and their relationships. Improved readability and ensured consistency with the overall scenario flow and project documentation.
+
 
 ### Hikmet Can Köseoğlu
 

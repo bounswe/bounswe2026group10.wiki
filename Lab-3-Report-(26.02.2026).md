@@ -20,7 +20,7 @@
 - 
 
 ### Furkan Çoban
-- 
+- Created the use-case diagram for Scenario 3 [#46](https://github.com/bounswe/bounswe2026group10/issues/46). Extracted the main actor, use cases, and relationships from the scenario and prepared the diagram to represent the main flow clearly.
 
 - 
 
@@ -32,7 +32,7 @@
 
 
 ### Ökkeş Berkay Acer
-- 
+- Created the use-case diagram for Scenario 3 [#46](https://github.com/bounswe/bounswe2026group10/issues/46). Extracted the main actor, use cases, and relationships from the scenario and prepared the diagram to represent the main flow clearly.
 
 -
 

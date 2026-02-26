@@ -17,8 +17,9 @@
 - Filled my part in the Lab report 3 [#53](https://github.com/bounswe/bounswe2026group10/issues/53)
 
 ### Yüksel Ege Boyacı
-- 
-- 
+- Contributed to the use-case diagram for Scenario 2 [#51](https://github.com/bounswe/bounswe2026group10/issues/51). Analyzed the scenario to identify the actor, use cases, and their relationships. Mapped out the interactions between Ayşe Yılmaz (Learner) and the platform across four functional areas: user management, dish search & filtering, recipe viewing, and recipe interaction. The diagram was built digitally using PlantUML with proper include and extend stereotypes.
+
+- Contributed to updating the Use-Case Scenario 2 wiki page [#52](https://github.com/bounswe/bounswe2026group10/issues/52). Reviewed and improved the wiki page to accurately reflect the finalized diagram. Ensured that the actor, use cases, and relationships are clearly documented, and that the page structure is consistent with the other scenario wiki pages in the project.
 
 ### Furkan Çoban
 - Created the use-case diagram for Scenario 3 [#46](https://github.com/bounswe/bounswe2026group10/issues/46). Extracted the main actor, use cases, and relationships from the scenario and prepared the diagram to represent the main flow clearly.

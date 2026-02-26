@@ -25,11 +25,8 @@
 - Updated the Use-Case Scenario 3 wiki page [#49](https://github.com/bounswe/bounswe2026group10/issues/49). Revised the page to align with the finalized use-case diagram, added the completed diagram, and restructured the content to clearly present the main actor, use cases, and their relationships. Improved readability and ensured consistency with the overall scenario flow and project documentation.
 
 ### Baran Korkmaz
-- 
-
-
-- 
-
+- Modified the Wiki Sidebar for Use-Case Diagrams [#48](https://github.com/bounswe/bounswe2026group10/issues/48). Updated the sidebar structure of the wiki to include the Use-Case diagrams section. Ensured that the diagrams are properly linked and accessible directly from the sidebar. Verified that the diagrams can be viewed without navigation issues.
+- Created Use-Case Diagram for Scenario 1 [#45](https://github.com/bounswe/bounswe2026group10/issues/45). Extracted the main entities and their relationships from Scenario 1 (Elder woman uploading a recipe). Identified the primary actor and related system interactions, then constructed a Use-Case diagram representing the main flow. The final diagram was prepared digitally and uploaded to the repository.
 
 ### Ökkeş Berkay Acer
 - Created the use-case diagram for Scenario 3 [#46](https://github.com/bounswe/bounswe2026group10/issues/46). Extracted the main actor, use cases, and relationships from the scenario and prepared the diagram to represent the main flow clearly.

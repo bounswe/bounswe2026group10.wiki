@@ -61,6 +61,6 @@
 - [[Scenario 3]]
 
 ## Use-Case Diagrams
-- [[Scenario 1]]
-- [[Scenario 2]]
-- [[Scenario 3]]
+- [[Use-Case Scenario 1]]
+- [[Use-Case Scenario 2]]
+- [[Use-Case Scenario 3]]

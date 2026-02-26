@@ -59,3 +59,8 @@
 - [[Scenario 1]]
 - [[Scenario 2]]
 - [[Scenario 3]]
+
+## Use-Case Diagrams
+- [[Scenario 1]]
+- [[Scenario 2]]
+- [[Scenario 3]]

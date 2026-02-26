@@ -1,4 +1,4 @@
-# Lab 2 Report
+# Lab 3 Report
 
 ## Wiki Pages for Use Case Diagrams
 
@@ -11,7 +11,7 @@
 ## Individual Contributions
 
 ### Ahmet Baha Bayrakçıoğlu
-- 
+- Created Lab 3 Report's Template [#47](https://github.com/bounswe/bounswe2026group10/issues/47)
 - 
 
 

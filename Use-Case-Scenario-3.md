@@ -1,2 +1,3 @@
 
-<img width="788" height="1043" alt="hans_muller_usecase (2)" src="https://github.com/user-attachments/assets/31b6de67-d923-477c-857a-f4baf8256172" />
+
+<img width="799" height="1043" alt="image" src="https://github.com/user-attachments/assets/6f356b5e-493e-41d4-80d8-92a3c938f4b4" />

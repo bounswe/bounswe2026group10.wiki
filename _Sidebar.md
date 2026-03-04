@@ -65,3 +65,6 @@
 - [[Use-Case Scenario 2]]
 - [[Use-Case Scenario 3]]
 - [[Use Case Diagram (Final)]]
+
+## Class Diagram
+ - [[Class-Diagram]]

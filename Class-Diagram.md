@@ -8,7 +8,7 @@ This page presents the elementary class diagram for the **Cross-Generational Rec
 
 ## Class Diagram
 
-<img width="1470" height="620" alt="Class_Diagram" src="https://github.com/user-attachments/assets/af77c9d0-a5b6-4962-bfff-ee437c790f07" />
+<img width="1470" alt="Class_Diagram" src="https://github.com/user-attachments/assets/af77c9d0-a5b6-4962-bfff-ee437c790f07" />
 
 ---
 

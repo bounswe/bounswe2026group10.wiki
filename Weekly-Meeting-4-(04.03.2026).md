@@ -42,6 +42,18 @@
 - The diagram will present the **elementary classes with their basic attributes and methods**.
 - PaintUML will be used as the diagram generation tool.
 
+Async Decisions:
+
+05.03.2026
+
+The following subdivisions are active until MVP milestone:
+
+Frontend + Mobile: 
+Yunus Yücesoy, Yüksel Ege Boyacı, Hikmet Can Köseoğlu, Ökkeş Berkay Acer
+
+Backend + Database:
+Baran Korkmaz, Furkan Çoban, Ahmet Baha Bayrakçıoğlu
+
 ---
 
 ## Action Items

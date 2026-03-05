@@ -42,6 +42,9 @@
 ### 1.3 Recipe Creation
 
 * 1.3.1 The user shall be able to create a recipe if user's role permits it.
+* 1.3.2 The user shall be able to attach media files (images and videos) to a recipe.
+* 1.3.3 The system shall allow users to save a recipe as a draft before publishing.
+* 1.3.4 The user shall be able to publish a completed recipe to the public database.
 
 ---
 
@@ -55,6 +58,7 @@
 * 1.4.3 The user shall be able to filter dishes based on available ingredients.
 * 1.4.4 The system shall dynamically update displayed dishes as filters are applied or removed.
 * 1.4.5 The system shall exclude dishes containing user-specified allergens from results.
+* 1.4.6 The system shall allow recipes to be tagged with dietary and allergen information.
 
 ---
 
@@ -84,6 +88,8 @@
 * 2.2.2 The system shall convert measurement units used in ingredients in recipes based on user's region.
 * 2.2.3 The system shall normalize ingredient quantities based on recipe serving and desired user serving.
 * 2.2.4 The system shall dynamically update ingredient quantities when the user changes the desired serving size.
+* 2.2.5 The system shall support multilingual representation of recipes.
+* 2.2.6 The system shall provide automated translation of recipe content between supported languages.
 
 ---
 

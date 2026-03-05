@@ -36,3 +36,7 @@
 
 
 ### Yunus Yücesoy
+
+- Refined the Class Diagram by identifying and adding missing classes required for the system design [#60](https://github.com/bounswe/bounswe2026group10/issues/60). Reviewed the existing diagram and contributed to improving its consistency with the system requirements and overall architecture.
+
+- Started working on a Sequence Diagram for a selected use-case [#64](https://github.com/bounswe/bounswe2026group10/issues/64). Began modeling the interactions between the user and system components and outlining the sequence of operations that occur during the execution of the use-case. The diagram structure will be finalized in the next iteration.

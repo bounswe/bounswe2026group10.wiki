@@ -19,7 +19,9 @@
 
 
 ### Baran Korkmaz
+Started working on a Sequence Diagram for the selected use-case [#59](https://github.com/bounswe/bounswe2026group10/issues/59). Began designing the sequence diagram and identifying the interactions between system components. The diagram structure has been drafted, but the work is still in progress and will be completed in the next iteration.
 
+Refined the Class Diagram by identifying missing classes [#60](https://github.com/bounswe/bounswe2026group10/issues/60). Determined additional classes required to fully match the system requirements, especially controller classes responsible for handling system logic. Updated the class diagram page accordingly.
 
 ### Hikmet Can Köseoğlu
 

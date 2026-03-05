@@ -20,6 +20,9 @@
 
 
 ### Yüksel Ege Boyacı
+- Contributed to the refinement of the system architecture diagrams [#60](https://www.google.com/search?q=https://github.com/bounswe/bounswe2026group10/issues/60). Transitioned the class diagram away from PlantUML by making manual adjustments and structural changes according to specific directives from the team. Ensured the updated visuals accurately reflect our current design consensus and requirements.
+
+- Started working on a Sequence Diagram for the selected use-case [#69](https://www.google.com/search?q=https://github.com/bounswe/bounswe2026group10/issues/69). Began designing the sequence diagram and identifying the key interactions and data flow between system components. The foundational structure has been drafted, but the work is still in progress and will be completed in the next iteration.
 
 
 ### Furkan Çoban

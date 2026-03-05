@@ -23,5 +23,9 @@
 
 ### Hikmet Can Köseoğlu
 
+Created the issue [#60](https://github.com/bounswe/bounswe2026group10/issues/60) for refining the class diagram based on the discussion in the lab sessions to cover more requirements and make the classes fit to the expected implementation.
+
+Created the issue [#63](https://github.com/bounswe/bounswe2026group10/issues/63) for creating a sequence diagram based on Use Case 1
+
 
 ### Yunus Yücesoy

@@ -14,6 +14,8 @@
 
 
 ### Ahmet Baha Bayrakçıoğlu
+- Refined the class diagram by adding missing controller/logic classes and updated the class diagram wiki page [#60](https://github.com/bounswe/bounswe2026group10/issues/60).
+- Created the task for the Use-Case 3 sequence diagram and started drafting the interaction flow [#61](https://github.com/bounswe/bounswe2026group10/issues/61).
 
 
 ### Yüksel Ege Boyacı

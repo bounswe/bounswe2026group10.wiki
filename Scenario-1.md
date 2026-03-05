@@ -94,12 +94,21 @@ The user clicks **"Publish to Archive"** to save the recipe to the public herita
 
 # Criteria
 
-- **1.1:** The system shall parse free-text web inputs into structured ingredients and procedural steps.  
-- **1.2:** The system shall provide automatic measurement unit conversion (Metric / Imperial / Traditional).  
-- **1.3:** The system shall support multilingual recipe representation and automated translation.  
-- **1.4:** The system shall allow filtering and tagging by dietary requirements (Halal, Allergenic).  
-- **1.5:** The system shall suggest ingredient substitutions based on a culinary ontology.  
+- **2.4.1.1:** The system shall parse free-text web inputs into structured ingredients and procedural steps.
 
+- **2.2.2:** The system shall provide automatic measurement unit conversion based on the user's region.
+
+- **2.2.5 / FR-2.2.6:** The system shall support multilingual recipe representation and automated translation.
+
+- **1.4.6:** The system shall allow tagging recipes with dietary and allergen information.
+
+- **2.3.2:** The system shall suggest ingredient substitutions based on a culinary ontology.
+
+- **1.3.2:** The system shall allow attaching media files (images and videos) to recipes.
+
+- **1.3.3:** The system shall allow saving a recipe as a draft before publishing.
+
+- **1.3.4:** The system shall allow publishing recipes to the public archive.
 ---
 
 # Mock-up Descriptions

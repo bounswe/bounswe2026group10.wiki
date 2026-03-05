@@ -8,6 +8,10 @@
 
 ### Ökkeş Berkay Acer
 
+- Contributed to the creation of the Class Diagram wiki page [#58](https://github.com/bounswe/bounswe2026group10/issues/58). Prepared and organized the wiki page dedicated to the class diagram of the system. Ensured that the diagram is properly documented, clearly accessible from the project wiki, and consistent with the overall documentation structure of the repository.
+
+- Created a Sequence Diagram based on Use-Case Scenario 2 [#62](https://github.com/bounswe/bounswe2026group10/issues/62). Analyzed the interactions defined in Scenario 2 and modeled the communication between the user and system components. The sequence diagram was designed to clearly represent the order of operations and message exchanges during the recipe search and interaction flow.
+
 
 ### Ahmet Baha Bayrakçıoğlu
 
@@ -16,8 +20,7 @@
 
 
 ### Furkan Çoban
-- Refined the class diagram by adding missing controller/logic classes and updated the class diagram wiki page [#60](https://github.com/bounswe/bounswe2026group10/issues/60).
-- Created the task for the Use-Case 2 sequence diagram and started drafting the interaction flow [#66](https://github.com/bounswe/bounswe2026group10/issues/66).
+
 
 ### Baran Korkmaz
 Started working on a Sequence Diagram for the selected use-case [#59](https://github.com/bounswe/bounswe2026group10/issues/59). Began designing the sequence diagram and identifying the interactions between system components. The diagram structure has been drafted, but the work is still in progress and will be completed in the next iteration.

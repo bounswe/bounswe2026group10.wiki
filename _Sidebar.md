@@ -68,3 +68,6 @@
 
 ## Class Diagram
  - [[Class-Diagram]]
+
+## Sequence Diagrams
+ - [[Sequence Diagram - Furkan Çoban]]

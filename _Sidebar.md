@@ -73,3 +73,4 @@
  - [[Sequence Diagram - Furkan Çoban]]
  - [[Sequence Diagram - Baran Korkmaz]]
  - [[Sequence Diagram - Ahmet Baha Bayrakçıoğlu]]
+ - [[All Sequence Diagrams]]

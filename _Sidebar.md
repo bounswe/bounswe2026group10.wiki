@@ -74,4 +74,5 @@
  - [[Sequence Diagram - Baran Korkmaz]]
  - [[Sequence Diagram - Ahmet Baha Bayrakçıoğlu]]
  - [[Sequence Diagram - Yunus Yücesoy]]
+ - [[Sequence Diagram - Hikmet Can Köseoğlu]]
  - [[All Sequence Diagrams]]

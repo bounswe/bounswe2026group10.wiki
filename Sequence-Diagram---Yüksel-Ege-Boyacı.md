@@ -1,7 +1,13 @@
 Scenario 3 - Class Diagram
-<img width="2163" height="4096" alt="Scenario_3_Sequence_Diagram" src="https://github.com/user-attachments/assets/dd326b93-71d1-48d0-bb15-6eab01635851" />
+<img width="2163" alt="Scenario_3_Sequence_Diagram" src="https://github.com/user-attachments/assets/dd326b93-71d1-48d0-bb15-6eab01635851" />
 
-Plant UML Source Code:
+
+## PlantUML Source Code
+
+<details>
+<summary>Click to expand PlantUML code</summary>
+
+```plantuml
 ```
 @startuml Scenario_3_Sequence_Diagram
 title Scenario 3: Erasmus Learner Discovers Turkish Cuisine\nHans Müller (Learner)
@@ -209,3 +215,5 @@ end note
 
 @enduml
 ```
+
+</details>

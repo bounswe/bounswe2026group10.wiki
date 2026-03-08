@@ -75,4 +75,5 @@
  - [[Sequence Diagram - Ahmet Baha Bayrakçıoğlu]]
  - [[Sequence Diagram - Yunus Yücesoy]]
  - [[Sequence Diagram - Hikmet Can Köseoğlu]]
+ - [[Sequence Diagram - Yüksel Ege Boyacı]]
  - [[All Sequence Diagrams]]

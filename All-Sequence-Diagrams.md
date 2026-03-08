@@ -13,5 +13,5 @@ Please note that the error handling is not included in the diagram
 <img width="1392" alt="Scenario2_Sequence" src="https://github.com/user-attachments/assets/f1932702-1b18-4a80-adc7-8dcba0d13361" />
 
 ## Yüksel Ege Boyacı | Scenarios 3 Sequence Diagram:
-<img width="435" alt="sc3_seq" src="https://github.com/user-attachments/assets/409b2f66-72c7-4a0b-8863-61b00c0084c5" />
+<img width="2163" alt="Scenario_3_Sequence_Diagram" src="https://github.com/user-attachments/assets/1badce5f-d40e-46fc-8ddd-00701312c2b3" />
 

@@ -1,5 +1,7 @@
 ## Sequence Diagram
 
+This is a sequence diagram for the scenario 3:
+
 <img width="1238" height="3494" alt="sequence" src="https://github.com/user-attachments/assets/ef356a18-a49d-4f99-b54f-90b817cba5ce" />
 
 

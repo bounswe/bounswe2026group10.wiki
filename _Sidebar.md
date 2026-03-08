@@ -70,6 +70,7 @@
  - [[Class-Diagram]]
 
 ## Sequence Diagrams
+ - [[Sequence Diagram - Ökkeş Berkay Acer]]
  - [[Sequence Diagram - Furkan Çoban]]
  - [[Sequence Diagram - Baran Korkmaz]]
  - [[Sequence Diagram - Ahmet Baha Bayrakçıoğlu]]

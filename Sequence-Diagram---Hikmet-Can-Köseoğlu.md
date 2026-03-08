@@ -5,7 +5,7 @@
 
 ## Sequence Diagram
 
-Sequence Diagram for Use Case Scenario 1:
+Sequence Diagram for Scenario 1:
 
 <img width="1026" height="753" alt="sequence_diagram" src="https://github.com/user-attachments/assets/12e8d794-60e7-4276-a30d-26253aa7d98e" />
 

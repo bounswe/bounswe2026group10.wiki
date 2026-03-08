@@ -1,3 +1,8 @@
+## Hikmet Can Köseoğlu | Scenario 1 Sequence Diagram:
+Please note that the error handling is not included in the diagram
+
+<img width="1026" height="753" alt="sequence_diagram" src="https://github.com/user-attachments/assets/a531612b-1c61-4ba5-98e0-acb39b473532" />
+
 ## Ahmet Baha Bayrakçıoğlu | Scenario 3 Sequence Diagram:
 <img width="1238" height="3494" alt="sequence" src="https://github.com/user-attachments/assets/1f8f56df-068e-4017-a34c-278789d5f3e1" />
 

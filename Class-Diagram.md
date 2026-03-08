@@ -17,68 +17,70 @@ This page presents the elementary class diagram for the **Cross-Generational Rec
 ### User Hierarchy
 
 | Class | Description | Key Requirement |
-|-------|-------------|-----------------|
-| **User** (abstract) | Base class with common fields (username, email, region, preferredLanguage, allergens) and shared behavior (register, login, search, filter, rate, comment, adjust serving size). | 1.1.1, 1.1.2, 1.4, 1.5 |
+| --- | --- | --- |
+| **User** (abstract) | Base class with common fields (username, email, region, preferredLanguage, allergens) and shared behavior (register, login, searchDish, filterByAllergen, filterByIngredients, viewRecipe, adjustServingSize, rateRecipe, submitComment). | 1.1.1, 1.1.2, 1.4.1, 1.4.2, 1.4.3, 1.5 |
 | **Learner** | Can view recipes but cannot create any. | 2.1.1.1 |
-| **Cook** | Extends Learner capabilities; can create **community recipes**. | 2.1.1.2 |
-| **Expert** | Extends Cook; can additionally create **cultural recipes**. | 2.1.1.3 |
+| **Cook** | Extends Learner; can create **community recipes** via `createCommunityRecipe()`. | 1.3.1, 2.1.1.2 |
+| **Expert** | Extends Cook; can additionally create **cultural recipes** via `createCulturalRecipe()`. | 1.3.1, 2.1.1.3 |
 
 ### Dish Hierarchy
 
 | Class | Description | Key Requirement |
-|-------|-------------|-----------------|
-| **DishGenre** | Top-level grouping (e.g., "Soup", "Kebap"). | 2.5.1 |
-| **DishVariety** | A specific dish type within a genre (e.g., "Lentil Soup", "Adana Kebap"). Each variety can have multiple recipe versions. | 2.5.1, 1.2.2 |
+| --- | --- | --- |
+| **DishGenre** | Top-level grouping (e.g., "Soup", "Kebap"). Every dish variety must belong to a genre. | 2.5.1, 2.5.1.1 |
+| **DishVariety** | A specific dish type within a genre (e.g., "Lentil Soup", "Adana Kebap"). Holds multiple recipe versions sortable by rating, recency, or region via `sortRecipes()`. | 2.5.1, 2.5.1.2, 1.2.2, 1.2.4 |
 
 ### Recipe & Components
 
 | Class | Description | Key Requirement |
-|-------|-------------|-----------------|
-| **Recipe** | Core entity containing title, serving size, average rating, type (COMMUNITY/CULTURAL), and methods for recalculating quantities, getting substitutions, and translations. | 1.2.1, 1.2.3, 2.2, 2.3 |
-| **RecipeIngredient** | Association class linking a Recipe to an Ingredient with quantity, unit, and original text. Supports unit conversion and scaling. | 2.2.2, 2.2.3, 2.2.4 |
-| **Ingredient** | Represents a raw ingredient with allergen info and substitution capability. | 2.3.1, 2.3.2 |
-| **Step** | A numbered cooking step, linked to a video timestamp for annotations. | 1.2.1.3 |
+| --- | --- | --- |
+| **Recipe** | Core entity containing title, serving size, average rating, and type (COMMUNITY/CULTURAL). Provides methods for recalculating quantities, getting substitutions, and fetching translations. Community recipes are always sorted by rating when listed. | 1.2.1, 1.2.3, 2.2.3, 2.3, 2.5.2 |
+| **RecipeIngredient** | Association class linking a Recipe to an Ingredient with quantity, unit, and original text. Supports unit conversion via `convertUnit()` and quantity scaling via `scaleQuantity()`. | 2.2.2, 2.2.3, 2.2.4 |
+| **Ingredient** | Represents a raw ingredient with allergen info. Provides `getSubstitutes()` for ingredient substitution. | 2.3.1, 2.3.2 |
+| **Step** | A numbered cooking step with a description and an optional video timestamp for synchronization with the recipe video. | 1.2.1.3 |
 | **Tool** | Kitchen tools/equipment referenced by a recipe. | 1.2.1.2 |
-| **Story** | Personal or cultural narrative attached to a recipe (typed as PERSONAL or CULTURAL). | 1.2.1.5, Elicitation Q1 |
-| **Video** | Video demonstration with annotations for cooking techniques. | 1.2.1.4, 1.2.1.4.1 |
+| **Story** | Personal or cultural narrative attached to a recipe (typed as PERSONAL or CULTURAL). Community recipes may have personal or cultural stories; cultural recipes must have a CULTURAL story. | 1.2.1.5, Glossary |
+| **Video** | Video demonstration linked to a recipe, with `getAnnotations()` to retrieve technique annotations. | 1.2.1.4, 1.2.1.4.1 |
 | **Annotation** | Technique annotation within a video at a specific timestamp. | 1.2.1.4.1 |
-| **Media** | Additional photos or media uploaded with a recipe. | Use Case: Upload Media |
+| **Media** | Additional photos or media uploaded alongside a recipe. | Use Case: Upload Media |
 
 ### Interaction
 
 | Class | Description | Key Requirement |
-|-------|-------------|-----------------|
-| **Rating** | Star rating given by a user to a recipe. | 1.5.1 |
-| **Comment** | Written feedback/comment on a recipe. | 1.5.2 |
+| --- | --- | --- |
+| **Rating** | Star rating given by a user to a recipe. Used to determine community recipe listing order. | 1.5.1, 2.5.2 |
+| **Comment** | Written feedback submitted by a user for a recipe. | 1.5.2 |
 
 ### Supporting Classes
 
 | Class | Description | Key Requirement |
-|-------|-------------|-----------------|
-| **Allergen** | Represents allergen types; linked to both Ingredients and Users for filtering. | 1.4.2, 1.4.5 |
-| **IngredientSubstitution** | Maps original ingredients to substitutes with context and notes. | 2.3.1, 2.3.2 |
-| **RecipeType** (enum) | COMMUNITY or CULTURAL. | Glossary |
-| **StoryType** (enum) | PERSONAL or CULTURAL. | Elicitation Q1 |
+| --- | --- | --- |
+| **Allergen** | Represents allergen types; linked to both Ingredients and Users. Drives allergen-based filtering to exclude dishes from results. | 1.4.2, 1.4.4, 1.4.5 |
+| **IngredientSubstitution** | Maps an original ingredient to a substitute with context and notes, based on ingredient ontology. | 2.3.1, 2.3.2 |
+| **RecipeType** (enum) | COMMUNITY or CULTURAL. Determines who can create the recipe and what story type it requires. | Glossary, 2.1.1.2, 2.1.1.3 |
+| **StoryType** (enum) | PERSONAL or CULTURAL. Describes the nature of the story attached to a recipe. | Glossary |
 
 ---
 
 ## Relationships Summary
 
-- **DishGenre** 1 ──── 1..* **DishVariety** (a genre contains one or more varieties)
-- **DishVariety** 1 ──── 1..* **Recipe** (a variety has one or more recipe versions)
-- **User** 1 ──── 0..* **Recipe** (a user creates zero or more recipes)
-- **Recipe** 1 ──── 1..* **RecipeIngredient** (a recipe contains at least one ingredient)
+- **DishGenre** 1 ──── 1..\* **DishVariety** (a genre contains one or more varieties; req. 2.5.1.1)
+- **DishVariety** 1 ──── 1..\* **Recipe** (a variety has one or more recipe versions; req. 2.5.1.2)
+- **User** 1 ──── 0..\* **Recipe** (a user creates zero or more recipes, subject to role; req. 1.3.1)
+- **Recipe** 1 ──── 1..\* **RecipeIngredient** (a recipe contains at least one ingredient)
 - **RecipeIngredient** ──── 1 **Ingredient** (each recipe ingredient refers to exactly one ingredient)
-- **Recipe** 1 ──── 1..* **Step** (a recipe has at least one step)
-- **Recipe** 1 ──── 0..* **Tool** (a recipe may use tools)
-- **Recipe** 1 ──── 0..1 **Story** (a recipe may have a story)
+- **Recipe** 1 ──── 1..\* **Step** (a recipe has at least one step)
+- **Recipe** 1 ──── 0..\* **Tool** (a recipe may use tools)
+- **Recipe** 1 ──── 0..1 **Story** (a recipe may have a story; cultural recipes must have a CULTURAL story)
 - **Recipe** 1 ──── 0..1 **Video** (a recipe may have a video)
-- **Recipe** 1 ──── 0..* **Media** (a recipe may include additional media)
-- **Video** 1 ──── 0..* **Annotation** (a video may have technique annotations)
-- **User** 1 ──── 0..* **Rating** / **Comment** (users can rate and comment)
-- **Recipe** 1 ──── 0..* **Rating** / **Comment** (recipes receive ratings and comments)
-- **Ingredient** 1 ──── 0..* **Allergen** (ingredients may contain allergens)
-- **Ingredient** 1 ──── 0..* **IngredientSubstitution** (ingredients have possible substitutes)
+- **Recipe** 1 ──── 0..\* **Media** (a recipe may include additional media)
+- **Video** 1 ──── 0..\* **Annotation** (a video may have technique annotations; req. 1.2.1.4.1)
+- **User** 1 ──── 0..\* **Rating** / **Comment** (users can rate and comment; req. 1.5.1, 1.5.2)
+- **Recipe** 1 ──── 0..\* **Rating** / **Comment** (recipes receive ratings and comments)
+- **Ingredient** 1 ──── 0..\* **Allergen** (ingredients may contain allergens; req. 1.4.2)
+- **Ingredient** 1 ──── 0..\* **IngredientSubstitution** (ingredients have possible substitutes; req. 2.3.1, 2.3.2)
+- **DishVariety** sorts its **Recipe** list by rating, recency, or region via `sortRecipes()` (req. 1.2.4); community recipes are always listed by rating (req. 2.5.2)
+- **User.allergens** drives dynamic filtering — dishes containing user-specified allergens are excluded from search results (req. 1.4.4, 1.4.5)
 
 ---
 

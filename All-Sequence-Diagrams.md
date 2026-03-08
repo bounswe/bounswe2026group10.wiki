@@ -18,3 +18,5 @@ Please note that the error handling is not included in the diagram
 ## Furkan Çoban | Scenario 2 Sequence Diagram:
 <img width="1223" height="2806" alt="image" src="https://github.com/user-attachments/assets/fc871592-f47c-49eb-b7be-9923af0da8bc" />
 
+## Ökkeş Berkay Acer | Scenario 2 Sequence Diagram:
+<img width="1237" height="2292" alt="image" src="https://github.com/user-attachments/assets/108bfd77-5b3c-442e-8cf5-bf5d035475e2" />

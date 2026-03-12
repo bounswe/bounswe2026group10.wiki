@@ -7,10 +7,10 @@ All team members managed to finish their parts (button, Dockerfile, merge to fea
 | Member | Button | Task | Status |
 |--------|--------|------|--------|
 | Hikmet Can Köseoğlu| Button 1 - USD/TRY Rate | Fetches live USD/TRY exchange rate | ✅ Complete |
-| Furkan Çoban | Button 2 | Weather API | ✅ Complete |
+| Furkan Çoban | Button 2 - Weather API | Weather API | ✅ Complete |
 | Ahmet Baha Bayrakçıoğlu | Button 3 - Random Joke | Fetches and displays a random joke (Ahmet Baha Bayrakçıoğlu) | ✅ Complete |
 | Baran Korkmaz | Button 4 - Random Football Player | Fetches and displays a random football player | ✅ Complete |
-| Yunus Yücesoy | Button 5 | _To be filled_ | ✅ Complete |
+| Yunus Yücesoy | Button 5 - Countries| Country Explorer | ✅ Complete |
 | **Ökkeş Berkay Acer** | **Button 6 - Fetch Cat Fact** | **Fetches a random cat fact from the Cat Fact API and opens it in a styled new page** | **✅ Complete** |
 | Yüksel Ege Boyacı | Button 7 - Global Commodities | Opens a live commodities dashboard | ✅ Complete |
 

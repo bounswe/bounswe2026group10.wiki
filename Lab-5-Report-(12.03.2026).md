@@ -121,11 +121,7 @@ The team has been organized with dedicated roles to ensure clear ownership and e
 ### Baran Korkmaz
 - Sent the drafted stakeholder emails to the relevant parties and am currently awaiting responses [#80](https://github.com/bounswe/bounswe2026group10/issues/80).
 - Created the feature/stub-app branch to serve as the base for the stub application collective work [#81](https://github.com/bounswe/bounswe2026group10/issues/81).
-- Participated in the team structure discussion and decided on roles and sub-teams. Took on the role of backend developer within the - -specialized sub-teams structure [#84](https://github.com/bounswe/bounswe2026group10/issues/84).
-- Participated in the team discussion and defined pull request conventions to be followed throughout the project [#85](https://github.com/bounswe/bounswe2026group10[text](url)/issues/85).
-- Participated in the team discussion and decided on a commit naming convention to be used across the repository [#86](https://github.com/bounswe/bounswe2026group10/issues/86).
-- Participated in the team discussion and decided on a branch naming convention to be used across the repository [#87](https://github.com/bounswe/bounswe2026group10/issues/87).
-- Participated in the team discussion and created the implementation plan outlining the goals and deliverables for the MVP milestone [#88](https://github.com/bounswe/bounswe2026group10/issues/88).
+- Participated in team discussions and collectively decided on the team structure and role distribution, pull request conventions, commit and branch naming conventions, and the implementation plan for the MVP milestone. Took on the role of backend developer within the specialized sub-teams structure ([#84](https://github.com/bounswe/bounswe2026group10/issues/84), [#85](https://github.com/bounswe/bounswe2026group10/issues/85), [#86](https://github.com/bounswe/bounswe2026group10/issues/86), [#87](https://github.com/bounswe/bounswe2026group10/issues/87), [#88](https://github.com/bounswe/bounswe2026group10/issues/88)).
 - Implemented button 4 for the stub application, which sends a request to a public API and displays a random player result on a new page [#102](https://github.com/bounswe/bounswe2026group10/issues/102).
 
 ### Hikmet Can Köseoğlu

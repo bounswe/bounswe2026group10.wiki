@@ -82,8 +82,14 @@ Follows the [Conventional Commits](https://www.conventionalcommits.org/) specifi
 ### _Member 1_
 <!-- Fill in individual contributions -->
 
-### _Member 2_
-<!-- Fill in individual contributions -->
+### Yüksel Ege Boyacı
+- Implemented an API connection to fetch and display global commodity prices [#100](https://github.com/bounswe/bounswe2026group10/issues/100). Created a dedicated page and integrated real-time data fetching to provide users with up-to-date market information, ensuring seamless navigation and data presentation.
+
+- Collaborated on establishing project-wide development conventions, including Pull Request (PR) standards, branch naming strategies, and commit message formats [#85](https://github.com/bounswe/bounswe2026group10/issues/85), [#86](https://github.com/bounswe/bounswe2026group10/issues/86), [#87](https://github.com/bounswe/bounswe2026group10/issues/87). Contributed to the definition of a consistent Git workflow to ensure code quality, maintainability, and clear version history across the repository.
+
+- Participated in the decision-making process for team structure and role distribution [#84](https://github.com/bounswe/bounswe2026group10/issues/84). Helped define the organizational framework for the group, ensuring that responsibilities are clearly assigned and aligned with individual strengths and project requirements.
+
+- Assisted in selecting the technology stack for development [#83](https://github.com/bounswe/bounswe2026group10/issues/83). Evaluated various frameworks and tools to determine the most efficient and scalable architecture for the project's technical requirements.
 
 ### Ahmet Baha Bayrakçıoğlu
 <!-- Fill in individual contributions -->

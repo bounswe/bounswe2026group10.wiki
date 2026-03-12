@@ -1,0 +1,98 @@
+# Lab Report - Stub App Completion
+
+## Stub App Completion
+
+All team members managed to finish their parts (button, Dockerfile, merge to feature/stub-app):
+
+| Member | Button | Task | Status |
+|--------|--------|------|--------|
+| Member 1 | Button 1 - USD/TRY Rate | Fetches live USD/TRY exchange rate | ✅ Complete |
+| Member 2 | Button 2 | _To be filled_ | ✅ Complete |
+| Member 3 | Button 3 - Random Joke | Fetches and displays a random joke (Ahmet Baha Bayrakçıoğlu) | ✅ Complete |
+| Member 4 | Button 4 - Random Football Player | Fetches and displays a random football player | ✅ Complete |
+| Member 5 | Button 5 | _To be filled_ | ✅ Complete |
+| **Ökkeş Berkay Acer** | **Button 6 - Fetch Cat Fact** | **Fetches a random cat fact from the Cat Fact API and opens it in a styled new page** | **✅ Complete** |
+| Member 7 | Button 7 - Global Commodities | Opens a live commodities dashboard | ✅ Complete |
+
+## Planning Situation
+
+[Brief description of your planning situation for the term]
+
+## Conventions
+
+### Branching
+
+**Format:** `<area>/<type>/<short-description>`
+
+| Area | Use for |
+|------|---------|
+| `frontend` | UI, client-side code |
+| `backend` | Server, API, database |
+| `docs` | Documentation only (no area prefix needed) |
+
+| Type | Use for |
+|------|---------|
+| `feature` | New functionality |
+| `fix` | Bug fixes |
+| `refactor` | Code restructuring |
+
+**Rules:**
+- Lowercase and hyphens only — no underscores or spaces
+- Keep the description short and meaningful (3–5 words)
+- `docs` branches need no area prefix
+- Always branch off `main`
+- Delete the branch after merging
+
+### Commits
+
+Follows the [Conventional Commits](https://www.conventionalcommits.org/) specification.
+
+**Format:** `<type>(<scope>): <short message>`
+
+| Type | Use for |
+|------|---------|
+| `feat` | A new feature |
+| `fix` | A bug fix |
+| `refactor` | Code change that neither fixes a bug nor adds a feature |
+| `test` | Adding or fixing tests |
+| `docs` | Documentation only changes |
+| `style` | Formatting, whitespace, missing semicolons — no logic change |
+
+**Rules:**
+- Scope is optional but recommended — use the affected area (`auth`, `api`, `ui`, `db`, etc.)
+- Message in **imperative mood**: *"add"* not *"added"* or *"adds"*
+- Keep the full line under 72 characters
+- No period at the end
+
+### Pull Requests
+
+**Format:** `[Area/Type] Short description of what this PR does`
+
+**PR Description Template:**
+## Individual Contributions
+
+### Ökkeş Berkay Acer
+
+- **Button 6 — Fetch Cat Fact:** Implemented the `onButton6Click()` handler in `handlers.js` that calls the [Cat Fact API](https://catfact.ninja/fact) using the Fetch API. On click, it opens a new browser tab with a custom-designed cat-themed page displaying the fetched fact. The page features a bouncing cat emoji, a purple/pink gradient background, a golden fact card with dashed border, paw print decorations, and a close button.
+- **Dockerfile & .dockerignore:** Contributed to the Docker setup using `nginx:alpine` to serve the static app. Added a `.dockerignore` file to exclude unnecessary files from the build context.
+- Updated `config.js` to set the Button 6 label to "Fetch Cat Fact".
+- [#87](https://github.com/bounswe/bounswe2026group10/issues/87) — Opened an issue to agree on a consistent branch naming convention to keep the repository organized and make collaboration easier.
+- [#86](https://github.com/bounswe/bounswe2026group10/issues/86) — Opened an issue to agree on a commit naming convention following the Conventional Commits format, to maintain a consistent and readable commit history.
+
+### _Member 1_
+<!-- Fill in individual contributions -->
+
+### _Member 2_
+<!-- Fill in individual contributions -->
+
+### Ahmet Baha Bayrakçıoğlu
+<!-- Fill in individual contributions -->
+
+### _Member 4_
+<!-- Fill in individual contributions -->
+
+### _Member 5_
+<!-- Fill in individual contributions -->
+
+### _Member 7_
+<!-- Fill in individual contributions -->

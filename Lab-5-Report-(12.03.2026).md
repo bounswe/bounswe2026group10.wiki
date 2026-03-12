@@ -109,6 +109,8 @@ Follows the [Conventional Commits](https://www.conventionalcommits.org/) specifi
 - Created the lab report creation issue [#99](https://github.com/bounswe/bounswe2026group10/issues/99)
 - Created the wiki page on development guidelines regarding the naming conventions and merging procedures [#89](https://github.com/bounswe/bounswe2026group10/issues/89)
 
-
-### _Member 7_
-<!-- Fill in individual contributions -->
+### Yunus Yücesoy
+- **Button 5 — Country Explorer:** Implemented the `onButton5Click()` handler in `handlers.js` that navigates to `countries.html`. The page fetches data from the [REST Countries API](https://restcountries.com) and displays Turkey by default. A sidebar allows switching between 4 countries (Turkey, Germany, Japan, Brazil), dynamically updating flag, capital, population, currency, languages, and more. [#97](https://github.com/bounswe/bounswe2026group10/issues/97)
+- **Dockerfile:** Contributed to the Docker setup using `nginx:alpine` to serve the static app on port 80.
+- Updated `config.js` to set the Button 5 label to "Countries".
+- Participated in team discussions on branch naming [#87](https://github.com/bounswe/bounswe2026group10/issues/87), commit conventions [#86](https://github.com/bounswe/bounswe2026group10/issues/86), PR standards [#85](https://github.com/bounswe/bounswe2026group10/issues/85), team structure [#84](https://github.com/bounswe/bounswe2026group10/issues/84), and the creation of the `feature/stub-app` branch [#81](https://github.com/bounswe/bounswe2026group10/issues/81).

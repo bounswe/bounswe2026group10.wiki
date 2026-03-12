@@ -114,8 +114,8 @@ The team has been organized with dedicated roles to ensure clear ownership and e
 - Participated in the team discussion and created the implementation plan outlining the goals and deliverables for the MVP milestone [#88](https://github.com/bounswe/bounswe2026group10/issues/88).
 
 ### Furkan Çoban
- - Helped with creating the Stub-App branch for lab 5 #81. Set up the initial branch structure to enable parallel development across the team.
- - Implemented a weather feature for Istanbul #101. Added a weather button that fetches and displays live data from the OpenMeteo API, updating Button 2’s label in config.js and integrating the API call on click.
+ - Helped with creating the Stub-App branch for lab 5 [#81](https://github.com/bounswe/bounswe2026group10/issues/81). Set up the initial branch structure to enable parallel development across the team.
+ - Implemented a weather feature for Istanbul [#101](https://github.com/bounswe/bounswe2026group10/issues/101). Added a weather button that fetches and displays live data from the OpenMeteo API, updating Button 2’s label in config.js and integrating the API call on click.
 
 
 ### Baran Korkmaz

@@ -67,7 +67,23 @@ Follows the [Conventional Commits](https://www.conventionalcommits.org/) specifi
 ### Pull Requests
 
 **Format:** `[Area/Type] Short description of what this PR does`
+## Team Structure and Roles
 
+The team has been organized with dedicated roles to ensure clear ownership and efficient collaboration. Each member is assigned a primary role, and everyone is expected to participate in cross-functional code reviews to maintain shared understanding of the full codebase.
+
+| Role | Member |
+|------|--------|
+| **Backend** | Ahmet Baha Bayrakçıoğlu |
+| **Backend** | Baran Korkmaz |
+| **Frontend** | Ökkeş Berkay Acer |
+| **Frontend** | Yüksel Ege Boyacı |
+| **Frontend** | Hikmet Can Köseoğlu |
+| **DevOps** | Furkan Çoban |						                                                                                                                                                                                                                                 | **DevOps** | Yunus Yücesoy |
+
+- **Backend (2 members):** Responsible for server-side logic, API design, and database management.
+- **Frontend (3 members):** Responsible for UI development, client-side logic, and user experience.
+- **DevOps (2 member):** Responsible for CI/CD pipelines, Docker configuration, deployment, and infrastructure.
+- **Cross-functional reviews:** All team members are expected to participate in code reviews across all areas to ensure shared knowledge and code quality.
 **PR Description Template:**
 ## Individual Contributions
 
@@ -78,6 +94,7 @@ Follows the [Conventional Commits](https://www.conventionalcommits.org/) specifi
 - Updated `config.js` to set the Button 6 label to "Fetch Cat Fact".
 - [#87](https://github.com/bounswe/bounswe2026group10/issues/87) — Opened an issue to agree on a consistent branch naming convention to keep the repository organized and make collaboration easier.
 - [#86](https://github.com/bounswe/bounswe2026group10/issues/86) — Opened an issue to agree on a commit naming convention following the Conventional Commits format, to maintain a consistent and readable commit history.
+- Collaborated on establishing project-wide development conventions, including Pull Request (PR) standards, branch naming strategies, and commit message formats [#85](https://github.com/bounswe/bounswe2026group10/issues/85), [#86](https://github.com/bounswe/bounswe2026group10/issues/86), [#87](https://github.com/bounswe/bounswe2026group10/issues/87). Contributed to the definition of a consistent Git workflow to ensure code quality, maintainability, and clear version history across the repository.
 
 ### Ahmet Baha Bayrakçıoğlu
 - Added button 3 implementation with a public api [#93](https://github.com/bounswe/bounswe2026group10/issues/93).

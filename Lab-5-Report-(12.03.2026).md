@@ -78,7 +78,8 @@ The team has been organized with dedicated roles to ensure clear ownership and e
 | **Frontend** | Ökkeş Berkay Acer |
 | **Frontend** | Yüksel Ege Boyacı |
 | **Frontend** | Hikmet Can Köseoğlu |
-| **DevOps** | Furkan Çoban |						                                                                                                                                                                                                                                 | **DevOps** | Yunus Yücesoy |
+| **DevOps** | Furkan Çoban |
+| **DevOps** | Yunus Yücesoy |					                                                                                                                                                                                                                                 
 
 - **Backend (2 members):** Responsible for server-side logic, API design, and database management.
 - **Frontend (3 members):** Responsible for UI development, client-side logic, and user experience.

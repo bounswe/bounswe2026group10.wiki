@@ -6,11 +6,11 @@ All team members managed to finish their parts (button, Dockerfile, merge to fea
 
 | Member | Button | Task | Status |
 |--------|--------|------|--------|
-| Member 1 | Button 1 - USD/TRY Rate | Fetches live USD/TRY exchange rate | ✅ Complete |
-| Member 2 | Button 2 | _To be filled_ | ✅ Complete |
-| Member 3 | Button 3 - Random Joke | Fetches and displays a random joke (Ahmet Baha Bayrakçıoğlu) | ✅ Complete |
-| Member 4 | Button 4 - Random Football Player | Fetches and displays a random football player | ✅ Complete |
-| Member 5 | Button 5 | _To be filled_ | ✅ Complete |
+| Hikmet Can Köseoğlu| Button 1 - USD/TRY Rate | Fetches live USD/TRY exchange rate | ✅ Complete |
+| Furkan Çoban | Button 2 | Weather API | ✅ Complete |
+| Ahmet Baha Bayrakçıoğlu | Button 3 - Random Joke | Fetches and displays a random joke (Ahmet Baha Bayrakçıoğlu) | ✅ Complete |
+| Baran Korkmaz | Button 4 - Random Football Player | Fetches and displays a random football player | ✅ Complete |
+| Yunus Yücesoy | Button 5 | _To be filled_ | ✅ Complete |
 | **Ökkeş Berkay Acer** | **Button 6 - Fetch Cat Fact** | **Fetches a random cat fact from the Cat Fact API and opens it in a styled new page** | **✅ Complete** |
 | Yüksel Ege Boyacı | Button 7 - Global Commodities | Opens a live commodities dashboard | ✅ Complete |
 
@@ -79,8 +79,10 @@ Follows the [Conventional Commits](https://www.conventionalcommits.org/) specifi
 - [#87](https://github.com/bounswe/bounswe2026group10/issues/87) — Opened an issue to agree on a consistent branch naming convention to keep the repository organized and make collaboration easier.
 - [#86](https://github.com/bounswe/bounswe2026group10/issues/86) — Opened an issue to agree on a commit naming convention following the Conventional Commits format, to maintain a consistent and readable commit history.
 
-### _Member 1_
-<!-- Fill in individual contributions -->
+### Ahmet Baha Bayrakçıoğlu
+- Added button 3 implementation with a public api [#93](https://github.com/bounswe/bounswe2026group10/issues/93).
+- ⁠Creating branch named as Stub-App [#81](https://github.com/bounswe/bounswe2026group10/issues/81).
+- ⁠Decide on Branch Naming Convention [#87](https://github.com/bounswe/bounswe2026group10/issues/102).
 
 ### Yüksel Ege Boyacı
 - Implemented an API connection to fetch and display global commodity prices [#100](https://github.com/bounswe/bounswe2026group10/issues/100). Created a dedicated page and integrated real-time data fetching to provide users with up-to-date market information, ensuring seamless navigation and data presentation.
@@ -91,8 +93,10 @@ Follows the [Conventional Commits](https://www.conventionalcommits.org/) specifi
 
 - Assisted in selecting the technology stack for development [#83](https://github.com/bounswe/bounswe2026group10/issues/83). Evaluated various frameworks and tools to determine the most efficient and scalable architecture for the project's technical requirements.
 
-### Ahmet Baha Bayrakçıoğlu
-<!-- Fill in individual contributions -->
+### Furkan Çoban
+ - Helped with creating the Stub-App branch for lab 5 #81. Set up the initial branch structure to enable parallel development across the team.
+ - Implemented a weather feature for Istanbul #101. Added a weather button that fetches and displays live data from the OpenMeteo API, updating Button 2’s label in config.js and integrating the API call on click.
+
 
 ### Baran Korkmaz
 - Sent the drafted stakeholder emails to the relevant parties and am currently awaiting responses [#80](https://github.com/bounswe/bounswe2026group10/issues/80).

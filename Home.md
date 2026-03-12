@@ -39,6 +39,9 @@ This project aims to explore ways to digitally preserve this knowledge and make 
 
 ---
 
+## Development
+[Development Guideline](https://github.com/bounswe/bounswe2026group10/wiki/Development-Guideline)
+
 ## 📖 Scenarios
 
 [Scenario 1](https://github.com/bounswe/bounswe2026group10/wiki/Scenario-1)

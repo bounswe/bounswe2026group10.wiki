@@ -12,7 +12,7 @@ All team members managed to finish their parts (button, Dockerfile, merge to fea
 | Member 4 | Button 4 - Random Football Player | Fetches and displays a random football player | ✅ Complete |
 | Member 5 | Button 5 | _To be filled_ | ✅ Complete |
 | **Ökkeş Berkay Acer** | **Button 6 - Fetch Cat Fact** | **Fetches a random cat fact from the Cat Fact API and opens it in a styled new page** | **✅ Complete** |
-| Member 7 | Button 7 - Global Commodities | Opens a live commodities dashboard | ✅ Complete |
+| Yüksel Ege Boyacı | Button 7 - Global Commodities | Opens a live commodities dashboard | ✅ Complete |
 
 ## Planning Situation
 

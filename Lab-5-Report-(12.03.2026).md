@@ -16,7 +16,7 @@ All team members managed to finish their parts (button, Dockerfile, merge to fea
 
 ## Planning Situation
 
-[Brief description of your planning situation for the term]
+Now that we've agreed on the basics, we're diving into the 'how-to' details. We'll have the whole plan ready to go by the end of the weekend.
 
 ## Conventions
 

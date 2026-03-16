@@ -92,9 +92,9 @@ docs/update-api-docs
 
 ## ✅ Commits
 
-Follows the [[Conventional Commits](https://www.conventionalcommits.org/)](https://www.conventionalcommits.org/) specification.
+Follows the [Conventional Commits](https://www.conventionalcommits.org/) specification.
 
-**Format:** `<type>(<scope>): <short message>`
+**Format:** `<type>(<scope>): <short message> (<issue-ref>)`
 
 | Type | Use for |
 |------|---------|
@@ -107,12 +107,12 @@ Follows the [[Conventional Commits](https://www.conventionalcommits.org/)](https
 
 **Examples:**
 ```
-feat(auth): add JWT refresh token support
-fix(cart): correct item count on empty state
-refactor(api): simplify error handling middleware
-test(user): add unit tests for profile update
-docs(readme): add local setup instructions
-style(global): fix indentation and trailing spaces
+feat(auth): add JWT refresh token support (#142)
+fix(cart): correct item count on empty state (#87)
+refactor(api): simplify error handling middleware (#210)
+test(user): add unit tests for profile update (#95)
+docs(readme): add local setup instructions (#11)
+style(global): fix indentation and trailing spaces (#300)
 ```
 
 **Rules:**
@@ -120,6 +120,8 @@ style(global): fix indentation and trailing spaces
 - Message in **imperative mood**: *"add"* not *"added"* or *"adds"*
 - Keep the full line under 72 characters
 - No period at the end
+- **Always link the related issue** at the end of the message using `(#<issue-number>)`
+- If no issue exists, create one before committing or use `(no-issue)` only in exceptional cases
 
 ---
 

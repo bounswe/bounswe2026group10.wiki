@@ -3,54 +3,6 @@
 <p>Guidelines for branching, commits, and pull requests.</p>
 </blockquote>
 <hr>
-<h2>🌿 Branching</h2>
-<p><strong>Format:</strong> <code>&lt;area&gt;/&lt;type&gt;/&lt;short-description&gt;</code></p>
-
-Area | Use for
--- | --
-frontend | UI, client-side code
-backend | Server, API, database
-docs | Documentation only (no area prefix needed)
-
-
-<p><strong>Examples:</strong></p>
-<pre><code>[Frontend/Feature] Add user authentication flow
-[Frontend/Fix] Correct login redirect on session expiry
-[Frontend/Refactor] Simplify cart calculation logic
-[Backend/Feature] Add JWT refresh token endpoint
-[Backend/Fix] Resolve payment gateway crash on timeout
-[Backend/Refactor] Simplify error handling middleware
-[Docs] Update API endpoint documentation
-</code></pre>
-<h3>PR Description Template</h3>
-<pre><code class="language-markdown">## What does this PR do?
-&lt;!-- One or two sentences summarizing the change --&gt;
-
-## How to test
-&lt;!-- Steps to verify the change works correctly --&gt;
-
-## Related issue
-Closes #&lt;issue-number&gt;
-</code></pre>
-<p><strong>Rules:</strong></p>
-<ul>
-<li>Always link to a related issue if one exists (<code>Closes #42</code>)</li>
-<li>At least <strong>1 reviewer</strong> required before merging</li>
-<li>Squash commits on merge to keep history clean</li>
-</ul>
-<hr>
-<h2>🗂️ Branch Structure</h2>
-<pre><code>main                          ← production-ready, always stable
-frontend/feature/...          ┐
-frontend/fix/...               |
-frontend/refactor/...          |
-backend/feature/...            ├ branch off main, PR back into main
-backend/fix/...                |
-backend/refactor/...           |
-docs/...                      ┘
-</code></pre></body></html># Git Conventions
-
-> Guidelines for branching, commits, and pull requests.
 
 ---
 

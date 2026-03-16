@@ -121,16 +121,3 @@ Closes #<issue-number>
 - Squash commits on merge to keep history clean
 
 ---
-
-## 🗂️ Branch Structure
-
-```
-main                          ← production-ready, always stable
-frontend/feature/...          ┐
-frontend/fix/...               |
-frontend/refactor/...          |
-backend/feature/...            ├ branch off main, PR back into main
-backend/fix/...                |
-backend/refactor/...           |
-docs/...                      ┘
-```

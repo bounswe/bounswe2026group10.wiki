@@ -6,7 +6,7 @@
 
 ## 🌿 Branching
 
-**Format:** `<area>/<type>/<short-description>`
+**Format:** `<area>/<type>_<short-description>`
 
 | Area | Use for |
 |------|---------|
@@ -22,17 +22,17 @@
 
 **Examples:**
 ```
-frontend/feature/user-authentication
-frontend/fix/login-redirect-loop
-frontend/refactor/simplify-cart-logic
-backend/feature/jwt-refresh-token
-backend/fix/payment-gateway-crash
-backend/refactor/error-handling-middleware
+frontend/feature_user-authentication
+frontend/fix_login-redirect-loop
+frontend/refactor_simplify-cart-logic
+backend/feature_jwt-refresh-token
+backend/fix_payment-gateway-crash
+backend/refactor_error-handling-middleware
 docs/update-api-docs
 ```
 
 **Rules:**
-- Lowercase and hyphens only — no underscores or spaces
+- Lowercase and hyphens only — no underscores or spaces (except the `_` separating type and description)
 - Keep the description short and meaningful (3–5 words)
 - `docs` branches need no area prefix
 - Always branch off `main`

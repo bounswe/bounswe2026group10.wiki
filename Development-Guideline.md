@@ -121,3 +121,50 @@ Closes #<issue-number>
 - Squash commits on merge to keep history clean
 
 ---
+
+## 🐛 Issues
+
+**Format:** `[AREA/TYPE] Short description of what needs to be done`
+
+| Area | Use for |
+|------|---------|
+| `FRONTEND` | UI, client-side changes |
+| `BACKEND` | Server, API, database changes |
+| `DOCS` | Documentation only (no area prefix needed) |
+| `DESIGN` | Visuals, branding, UX |
+
+| Type | Use for |
+|------|---------|
+| `FEATURE` | New functionality to build |
+| `FIX` | Bug or broken behavior |
+| `REFACTOR` | Code restructuring |
+| `TASK` | Non-code work (research, setup, decisions) |
+
+**Examples:**
+```
+[FRONTEND/FEATURE] Add user authentication flow
+[FRONTEND/FIX] Login redirects to blank page on session expiry
+[BACKEND/FEATURE] Implement JWT refresh token endpoint
+[BACKEND/FIX] Payment gateway crashes on timeout
+[DESIGN/TASK] Define company visual identity
+[DOCS] Add local setup instructions to README
+```
+
+### Issue Description Template
+```markdown
+## What is this about?
+<!-- One or two sentences describing the problem or goal -->
+
+## Details
+<!-- Any extra context, screenshots, or reproduction steps -->
+
+## Done Criteria
+- [ ] ...
+- [ ] ...
+```
+
+**Rules:**
+- Keep the title short and actionable
+- Always fill in at least one done criteria before assigning
+- `DESIGN` and `TASK` type issues should still have clear done criteria
+- Link related issues or PRs in the description when relevant

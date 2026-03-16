@@ -1,6 +1,6 @@
 <html><head></head><body><h1>Git Conventions</h1>
 <blockquote>
-<p>Guidelines for branching, commits, and pull requests.</p>
+<p>Guidelines for branching, commits, pull requests, and issues.</p>
 </blockquote>
 <hr>
 

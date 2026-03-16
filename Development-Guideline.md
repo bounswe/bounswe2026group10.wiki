@@ -4,8 +4,6 @@
 </blockquote>
 <hr>
 
----
-
 ## 🌿 Branching
 
 **Format:** `<area>/<type>/<short-description>`

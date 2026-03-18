@@ -57,6 +57,7 @@
 
 ## Development
 - [[Development Guideline]]
+- [[Tech Stack]]
 
 ## Scenarios
 - [[Scenario 1]]

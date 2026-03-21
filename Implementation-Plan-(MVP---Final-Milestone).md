@@ -110,7 +110,8 @@ The system will include:
 
 **Responsible:**  
 Ahmet Baha Bayrakçıoğlu  
-Baran Korkmaz
+Baran Korkmaz  
+Furkan Çoban  
 
 Tasks:
 
@@ -142,7 +143,8 @@ Tasks:
 **Responsible:**  
 Ökkeş Berkay Acer  
 Yüksel Ege Boyacı  
-Hikmet Can Köseoğlu
+Hikmet Can Köseoğlu  
+Yunus Yücesoy
 
 Tasks:
 
@@ -338,7 +340,8 @@ Infrastructure improvements will include:
 
 **Responsible:**  
 Ahmet Baha Bayrakçıoğlu  
-Baran Korkmaz
+Baran Korkmaz  
+Furkan Çoban  
 
 Tasks:
 
@@ -363,7 +366,8 @@ Tasks:
 **Responsible:**  
 Ökkeş Berkay Acer  
 Yüksel Ege Boyacı  
-Hikmet Can Köseoğlu
+Hikmet Can Köseoğlu  
+Yunus Yücesoy
 
 Tasks:
 

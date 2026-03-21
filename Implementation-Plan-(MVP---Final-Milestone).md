@@ -423,12 +423,12 @@ Tasks:
 
 | Member | Primary Role | MVP Responsibilities | Final Milestone Focus |
 |------|------|------|------|
-| **Ahmet Baha Bayrakçıoğlu** | Backend | Database design, authentication, recipe CRUD APIs, search/filter endpoints | NLP parser, normalization services, role-based access control |
+| **Ahmet Baha Bayrakçıoğlu** | Backend | Database design, authentication, recipe CRUD APIs| NLP parser, normalization services, role-based access control |
 | **Baran Korkmaz** | Backend | API design, rating/comment endpoints, testing | Speech-to-text integration, messaging APIs |
 | **Ökkeş Berkay Acer** | Frontend | UI design, recipe listing/detail pages | Voice input UI, ingredient substitution UI |
 | **Yüksel Ege Boyacı** | Frontend | Registration/login pages, recipe creation form | Translation toggle, profile dashboards |
 | **Hikmet Can Köseoğlu** | Frontend | Navigation, search/filter UI, accessibility | Messaging interface, personalization features |
-| **Furkan Çoban** | DevOps | Docker setup, CI pipeline, staging deployment | Service integration, scalable infrastructure |
+| **Furkan Çoban** | DevOps/Backend | Docker setup, CI pipeline, search/filter endpoints | Service integration, scalable infrastructure |
 | **Yunus Yücesoy** | DevOps | CI/CD automation, environment configuration | Security hardening, monitoring and logging |
 
 ---

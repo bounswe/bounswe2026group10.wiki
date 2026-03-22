@@ -429,8 +429,7 @@ Tasks:
 | **Yüksel Ege Boyacı** | Frontend | Registration/login pages, recipe creation form | Translation toggle, profile dashboards |
 | **Hikmet Can Köseoğlu** | Frontend | Navigation, search/filter UI, accessibility | Messaging interface, personalization features |
 | **Furkan Çoban** | DevOps/Backend | Docker setup, CI pipeline, search/filter endpoints | Service integration, scalable infrastructure |
-| **Yunus Yücesoy** | DevOps | CI/CD automation, environment configuration | Security hardening, monitoring and logging |
-
+| **Yunus Yücesoy** | DevOps/Frontend | CI/CD pipelines, environment setup, web UI development | Security and observability, monitoring, advanced frontend features |
 ---
 
 # Notes

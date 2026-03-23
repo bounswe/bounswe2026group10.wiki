@@ -58,7 +58,7 @@
 ## Development
 - [[Development Guideline]]
 - [[Tech Stack]]
-- [[Backend API Specification & Database Schema]]
+- [[Backend API Specification]]
 
 ## Scenarios
 - [[Scenario 1]]

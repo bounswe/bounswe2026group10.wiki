@@ -13,6 +13,9 @@ Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.co
 - Fixed the workflow mistake in the mobile label. [#197](https://github.com/bounswe/bounswe2026group10/issues/197)
 
 ### Yüksel Ege Boyacı
+- Contributed to the implementation of a labeling system to distinguish between Frontend, Mobile, and Backend tasks, improving project organization and clarity. [#199](https://github.com/bounswe/bounswe2026group10/issues/199)
+- Participated in analyzing and restructuring issues by splitting overlapping tasks into Frontend, Mobile, and Backend sub-issues, ensuring better task separation and traceability. [#198](https://github.com/bounswe/bounswe2026group10/issues/198)
+- Contributed to the initial effort of separating Web and Mobile requirements by identifying overlapping features and organizing them into distinct sub-tasks. [#145](https://github.com/bounswe/bounswe2026group10/issues/145)
 
 ### Furkan Çoban
 - Created a wiki Page for Test Plan and Coverage method. [#144](https://github.com/bounswe/bounswe2026group10/issues/144)
@@ -25,3 +28,6 @@ Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.co
 ### Hikmet Can Köseoğlu
 
 ### Yunus Yücesoy
+- Implemented and applied a labeling system across the repository to classify issues as Frontend, Mobile, and Backend, ensuring consistency for existing and future tasks. [#199](https://github.com/bounswe/bounswe2026group10/issues/199)
+- Led the restructuring of issues by dividing combined tasks into clear Frontend, Mobile, and Backend sub-issues and linking them under parent issues with proper checklists. [#198](https://github.com/bounswe/bounswe2026group10/issues/198)
+- Contributed to improving the development workflow by separating Web and Mobile concerns into distinct sub-tasks, enhancing clarity for developers and reviewers. [#145](https://github.com/bounswe/bounswe2026group10/issues/145)

@@ -4,6 +4,8 @@ Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.co
 ## Individual Contributions
 
 ### Ökkeş Berkay Acer
+- Implemented a label-based auto-assignment GitHub Actions workflow that automatically assigns team members to Issues and Pull Requests based on area labels. [#197](https://github.com/bounswe/bounswe2026group10/issues/197)
+- Reviewed and updated the Test Plan and Coverage Wiki Page to reflect the current state of the project. [#146](https://github.com/bounswe/bounswe2026group10/issues/146)
 
 ### Ahmet Baha Bayrakçıoğlu
 - Created a wiki Page for Test Plan and Coverage method. [#144](https://github.com/bounswe/bounswe2026group10/issues/144)

@@ -48,7 +48,7 @@
 - [[Lab 3 Report (26.02.2026)]]
 - [[Lab 4 Report (05.03.2026)]]
 - [[Lab 5 Report (12.03.2026)]]
-- [[Lab 6 Report (19.03.2026)]]
+- [[Lab 6 Report (26.03.2026)]]
 - [[Lab 7 Report (26.03.2026)]]
 - [[Lab 8 Report (02.04.2026)]]
 - [[Lab 9 Report (09.04.2026)]]

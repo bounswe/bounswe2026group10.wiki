@@ -16,6 +16,8 @@ Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.co
 - Added the Lab 6 Report. [#148](https://github.com/bounswe/bounswe2026group10/issues/148)
 
 ### Baran Korkmaz
+- Reviewed and updated the Test Plan and Coverage Wiki Page to reflect the current state of the project [#146](https://github.com/bounswe/bounswe2026group10/issues/146).
+- Created the Lab 6 Report Template and added to the repository [#148](https://github.com/bounswe/bounswe2026group10/issues/148).
 
 ### Hikmet Can Köseoğlu
 

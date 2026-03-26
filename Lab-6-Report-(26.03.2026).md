@@ -27,6 +27,10 @@ Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.co
 
 ### Hikmet Can Köseoğlu
 
+- Reviewed the Test Plan and Coverage Wiki Page [#146](https://github.com/bounswe/bounswe2026group10/issues/146).
+- The testing convention is created with the definitive procedures, required labels are created [#149](https://github.com/bounswe/bounswe2026group10/issues/149)
+- Acceptance criteria is defined according to the scenarios and corresponding requirements [#200](https://github.com/bounswe/bounswe2026group10/issues/200)
+
 ### Yunus Yücesoy
 - Implemented and applied a labeling system across the repository to classify issues as Frontend, Mobile, and Backend, ensuring consistency for existing and future tasks. [#199](https://github.com/bounswe/bounswe2026group10/issues/199)
 - Led the restructuring of issues by dividing combined tasks into clear Frontend, Mobile, and Backend sub-issues and linking them under parent issues with proper checklists. [#198](https://github.com/bounswe/bounswe2026group10/issues/198)

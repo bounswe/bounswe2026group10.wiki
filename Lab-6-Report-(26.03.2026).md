@@ -8,7 +8,6 @@ Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.co
 | Ökkeş Berkay Acer | |
 | Ahmet Baha Bayrakçıoğlu | |
 | Yüksel Ege Boyacı | |
-| İbrahim Berkay Ceylan | |
 | Furkan Çoban | |
 | Baran Korkmaz | |
 | Hikmet Can Köseoğlu | |

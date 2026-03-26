@@ -1,4 +1,4 @@
-# 🍲 Cross-Generational Recipe & Food Heritage Platform  
+# 🍲 Roots & Recipes 
 
 
 ## 🌍 Project Idea
@@ -59,7 +59,6 @@ This project aims to explore ways to digitally preserve this knowledge and make 
 | Ökkeş Berkay Acer | okkes.acer@std.bogazici.edu.tr |
 | Ahmet Baha Bayrakçıoğlu | ahmtbaha@gmail.com |
 | Yüksel Ege Boyacı | yukselege45@hotmail.com |
-| İbrahim Berkay Ceylan | — |
 | Furkan Çoban | furkan.coban@std.bogazici.edu.tr |
 | Baran Korkmaz | baran.korkmaz@std.bogazici.edu.tr |
 | Hikmet Can Köseoğlu | hikmet.koseoglu@std.bogazici.edu.tr |

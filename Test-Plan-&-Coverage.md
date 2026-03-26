@@ -15,8 +15,9 @@ test_unit
 
 test_integration
 
-Issue Structure: Every issue with implementation tag under MVP milestone represents a collection of core functionalities/features related to each other. These main issues' descriptions clearly define features 
+Issue Structure: Every issue with implementation tag under MVP milestone represents a collection of core functionalities/features related to each other. These main issues' descriptions clearly define features (where each one has a sub-issue related to it) that needs to be completed to close the issue. For each feature an issue with label test_unit should be created after the implementation of correponding unit tests.
+Before closing the main issue that contains sub issues with sub features at least single integration test should be written with a corresponding sub issue with label test_integration
 
-A Unit Test sub-issue (tagged with test_unit).
-
-At least one Integration Test sub-issue (tagged with test_integration).
+For each main issue:
+1. Unit Test for each sub feature
+2. Integration Test for the main issue 

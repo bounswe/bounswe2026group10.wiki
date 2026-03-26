@@ -1,5 +1,4 @@
-## Test Plan & Coverage bok gibi olmuş
-
+## Test Plan & Coverage
 Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group10/wiki/Test-Plan-%26-Coverage)
 
 ## Individual Contributions

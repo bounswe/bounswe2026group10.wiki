@@ -8,6 +8,7 @@ Link to Test Plan & Coverage Wiki page: [Test Plan & Coverage](https://github.co
 ### Ahmet Baha Bayrakçıoğlu
 - Created a wiki Page for Test Plan and Coverage method. [#144](https://github.com/bounswe/bounswe2026group10/issues/144)
 - Added the Lab 6 Report. [#148](https://github.com/bounswe/bounswe2026group10/issues/148)
+- Fixed the workflow mistake in the mobile label. [#197](https://github.com/bounswe/bounswe2026group10/issues/197)
 
 ### Yüksel Ege Boyacı
 

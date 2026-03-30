@@ -309,10 +309,18 @@ List all dish genres (top-level categories).
     {
       "id": 1,
       "name": "Soup",
-      "description": "string | null"
+      "description": "string | null",
+      "varieties": [
+        {
+          "id": 1,
+          "name": "Traditional Lentil Soup",
+          "genre_id": 1
+        }
+      ]
     }
   ]
 }
+
 ```
 
 ---

@@ -191,3 +191,57 @@ Both controllers run the flow through mobile/web in case of any failures in mobi
 - Baha silently signals presenters at 3:30 and 7:00.
 - Furkan observes the instructor throughout and takes notes on reactions.
 - Ege takes general notes throughout the entire presentation.
+
+
+## Demo Data Strategy
+
+All demo data will be seeded into the production Supabase database before the presentation. The data is designed to support both user scenarios without requiring any live data entry during the demo.
+
+---
+
+### User Accounts
+
+The following accounts will be created and ready to use:
+
+- **Elif** — Cook role, used for Scenario 1 (Mobile)
+- **Hans** — Learner role, used for Scenario 2 (Web)
+- **Hikmet** — Cook role, recipe author with the highest-rated Adana Kebab
+- **Baha** and **Baran** — Cook role, authors of alternative Adana Kebab recipes with lower ratings
+
+---
+
+### Recipe Data
+
+Realistic recipe content will be sourced and adapted from well-known Turkish food platforms and cookbooks. All recipes will be written in both Turkish and English to support the translation feature demonstration.
+
+The following recipes will be pre-loaded into the database:
+
+- At least 3 **Adana Kebab** community recipes authored by Hikmet, Baha, and Baran respectively. Hikmet's recipe will have the highest average rating among the three.
+- A selection of other Turkish recipes covering various dish genres (e.g., Soup, Kebab, Dolma) to populate the discovery page realistically.
+- At least one recipe containing **mushroom** as an ingredient, so that Hans's allergen filter visibly removes it from the results.
+
+---
+
+### Ratings
+
+- Hikmet's Adana Kebab recipe will have a noticeably higher average rating (e.g., 4.8) compared to the others (e.g., 3.2 and 2.5) so the sorting by rating is clearly visible during the demo.
+
+---
+
+### Ingredient Substitution Data
+
+- A substitution mapping between **cumin** and **black pepper** will be seeded into the ingredient substitution table so that the suggestion appears when Hans selects cumin.
+
+---
+
+### Allergen Data
+
+- **Mushroom** will be tagged as an allergen on the relevant ingredient entries, ensuring the allergen filter works correctly during Scenario 2.
+
+---
+
+### Notes
+
+- All accounts will be logged in and ready on the demo devices before the presentation starts.
+- No data will be created live during the demo — all flows will use pre-existing data.
+- A database snapshot will be taken the night before the presentation as a backup in case data is accidentally modified.

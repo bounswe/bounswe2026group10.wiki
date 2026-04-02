@@ -1,6 +1,6 @@
 ## MVP Demo Plan
 
-[MVP Demo Plan](https://github.com/bounswe/bounswe2026group10/issues/260)
+[MVP Demo Plan](https://github.com/bounswe/bounswe2026group10/wiki/MVP-Demo-Plan)
 
 ## Individual Contributions
 

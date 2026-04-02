@@ -5,6 +5,7 @@
 ### Ökkeş Berkay Acer
 
 
+
 ### Ahmet Baha Bayrakçıoğlu
 
 ### Yüksel Ege Boyacı
@@ -14,6 +15,9 @@
 
 
 ### Baran Korkmaz
+- Create a draft for the script [#261](https://github.com/bounswe/bounswe2026group10/issues/261)
+- Create the Demo structure [#263](https://github.com/bounswe/bounswe2026group10/issues/263)
+- Create the Demo-Data strategy [#264](https://github.com/bounswe/bounswe2026group10/issues/264)
 
 ### Hikmet Can Köseoğlu
 

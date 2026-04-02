@@ -19,5 +19,6 @@ MVP Demo Plan
 ### Hikmet Can Köseoğlu
 
 - Created Lab Report [#259](https://github.com/bounswe/bounswe2026group10/issues/259)
+- Created MVP Demo Plan page and contributed to the discussions on demo plan including what to present, how to assign roles [#260](https://github.com/bounswe/bounswe2026group10/issues/260)
 
 ### Yunus Yücesoy

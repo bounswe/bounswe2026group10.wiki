@@ -21,6 +21,45 @@ Both controllers run the flow through mobile/web in case of any failures in mobi
 
 ---
 
+## Demo Structure
+
+| Time | Section | Presenter |
+|------|---------|-----------|
+| 0:00 – 0:40 | Introduction — project overview and role assignments | Baha |
+| 0:40 – 3:40 | Scenario 1 — Elif (Mobile) | Baran |
+| 3:40 – 4:00 | Scenario transition | Baha |
+| 4:00 – 7:20 | Scenario 2 — Hans (Web) | Hikmet |
+| 7:20 – 8:00 | Closing and Q&A | Baha |
+
+### Platforms
+
+- **Scenario 1:** Mobile application (React Native / Expo)
+- **Scenario 2:** Web application (React)
+
+### Key Features Demonstrated
+
+- Recipe creation with free-form text input
+- AI-based recipe parsing (ingredients, tools, steps)
+- Measurement unit conversion
+- Dietary and allergen tagging
+- Multilingual translation
+- Ingredient substitution
+- Recipe publishing
+- Region-based discovery and filtering
+- Allergen-based filtering
+- Dish hierarchy navigation (Genre → Variety → Recipe)
+- Serving size adjustment
+- Community recipe rating and commenting
+- Step-by-step video guide
+- Recipe story section
+
+### Backup Plan
+
+- If the live deployment is unreachable, a locally running version will be used as fallback.
+- If a specific feature fails during the demo, the presenter will briefly describe the expected behavior and move on without dwelling on the issue.
+- All demo accounts and passwords are shared among team members in advance.
+- A second device will be on standby in case of hardware failure.
+
 ## Role Assignments
 
 | Person | Role |

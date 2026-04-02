@@ -65,7 +65,7 @@
 - [[Database Schema]]
 
 ## MVP Demo Plan
-- [[aa]]
+- [[MVP Demo Plan]]
 
 ## Scenarios
 - [[Scenario 1]]

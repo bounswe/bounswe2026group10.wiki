@@ -40,6 +40,9 @@
 ## Mobile Meeting Notes
 - [[Mobile Meeting Notes 1 (03.04.2026)]]
 
+## Frontend Meeting Notes
+- [[Frontend Meeting Notes 1 (03.04.2026)]]
+
 ## Requirements Engineering
 
 - [[Elicitation Questions - Roots & Recipes]]

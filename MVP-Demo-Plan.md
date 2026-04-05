@@ -11,7 +11,10 @@ Scenario 3 and Scenario 1
 * Scenario 1: Yunus (Mobile)
 
 Time Keeper: Baha
-2 Note Takers: Ege and Furkan
+
+1 Note Taker: Ege
+
+1 Observer: Furkan
 
 ## Fail-Safe
 Both controllers run the flow through mobile/web in case of any failures in mobile/web

@@ -1,3 +1,135 @@
+## The Detailed MVP Script:
+
+1- Start with community recipe creation by Ayşe Teyze:
+
+Hingel (Çerkez Mantısı):
+ayse@teyze.com aaaaaaaa
+
+Recipe Text Parsing:
+
+Hingel                                                                                
+                                                                                      
+okay for the Ingredients: you basically need 500g of flour, 1 large egg, and 1        
+teaspoon of salt with about 200ml of water to get a hard dough. for the filling       
+since it is hingel i use 3 medium boiled potatoes mashed up with 1 diced onion        
+sautéed in 2 tablespoons of oil and 1 teaspoon of red pepper flakes. then get         
+100g of butter and 500g of garlic yogurt for the top and dont forget 1 tablespoon     
+of dry mint.                                                                          
+                                                                                      
+the Tools: grab a rolling pin, a round glass or a circular cutter to get the shapes,  
+a large pot for the boiling, and a fork to press the edges.                           
+                                                                                      
+so for the Instructions: knead your dough really well and let it rest for 20 mins.    
+if you do potato filling just mash the boiled potatoes with the onions and spices.    
+roll the dough out and cut big circles with your glass. put a spoonful of filling in  
+each and fold them into half moons, use a fork to seal the edges tight. drop them     
+into boiling salty water and wait until they all float up. drain them well and        
+smother them in garlic yogurt and that sizzling butter sauce. its so good!!
+
+City: Sivas
+Halal
+Nut-Free
+
+Hingel Story: 
+Hingel isn't just a meal for me; it’s the sound of the freezing Sivas wind rattling the windows while the kitchen stayed warm and bright. I remember sitting at my grandmother's feet, watching her silver hair shine as she rolled out the dough with such grace. She used to say that if you fold the edges with love, the heart of the potato never escapes the steam.
+
+Whenever I make it now, the smell of that sizzling mint butter takes me right back to that wooden table. We would compete to see who could make the neatest half-moons, laughing until our flour-covered faces ached. Every time I drop those dumplings into the boiling water and watch them dance to the surface, I feel like I’m bringing a piece of my childhood back to life. It’s a hug from the past, served on a plate.
+
+Hingle photo:
+![hingel](https://github.com/user-attachments/assets/3937a5a7-9ffb-4be4-90bc-44bf9f55818c)
+
+Ingredients fix 1 piece salt to one teaspoon to show functionality
+
+Instruction Video: 
+
+https://github.com/user-attachments/assets/a45ec083-9dda-4cba-994e-2e0b9553c0e4
+
+2- Continue with danillo chef
+
+danillo@cook.com dddddddd
+
+Recipe text:
+To create a true Kayseri Mantı, one must respect the geometry of the
+
+dough. It is not just a pasta; it is a masterpiece of miniaturization. In my kitchen,
+we treat every fold as a signature of excellence, balancing the richness of the beef
+with the sharp acidity of high-quality yogurt."
+
+Ingredients: - 500g Type 00 flour (sifted)
+
+2 large organic eggs
+
+120ml room temperature water
+
+5g fine sea salt
+
+300g lean ground beef (twice-ground)
+
+1 medium white onion (micro-grated and drained)
+
+2g freshly cracked black pepper
+
+500g strained Greek-style yogurt
+
+3 cloves garlic (confit or crushed)
+
+60g unsalted butter
+
+15g double-concentrated tomato paste
+
+Tools: Professional rolling pin, pasta cutter wheel, 8-quart stock pot, stainless steel skimmer,
+fine-mesh sieve, copper butter warmer.
+
+Instructions: 1. Combine flour, eggs, salt, and water; knead for 10 minutes until the gluten
+
+structure is fully developed. Rest for 45 minutes under film.
+
+2. Incorporate the micro-grated onion and black pepper into the beef; ensure the
+
+mixture is chilled to 4°C before filling.
+
+3. Laminate the dough to a precise 1mm thickness; cut into exact 1.5cm squares using
+
+a calibrated pasta wheel.
+
+4. Deposit 2g of filling per square; execute the four-point pinch technique to create
+the traditional 'cross' closure.
+
+5. Blanch in boiling salted water (10g salt per liter) for 6 minutes or until al
+
+dente.
+
+6. Emulsify butter with tomato paste and a splash of pasta water to create a glossy
+
+velouté sauce.
+
+7. Plate the mantı over a base of aerated garlic yogurt; finish with the warm
+
+emulsion and micro-herbs.
+
+
+
+Story: 
+Kayseri Mantı is a culinary legacy carried across Central Asia to the Anatolian heartland by the nomadic Seljuk Turks. Historically, it was more than just a meal; it was a test of craftsmanship and hospitality. In the Ottoman palaces, it was a favorite of the Sultans, but in the homes of Kayseri, it became a symbol of a bride’s skill and patience.
+
+The tradition dictated that the dumplings must be so minutely crafted that forty of them could fit into a single wooden spoon. This extreme precision wasn't just for show—it represented the value given to the guests and the discipline of the household. Today, it remains the ultimate cultural bridge in Kayseri, where the rhythmic tapping of the knife against the wooden board still signals a celebration of family and history.
+
+location turkey kayseri
+
+Pick Soy Free and Halal
+
+Pick Cultural -> explain cultural vs community
+
+Manti image: 
+![manti](https://github.com/user-attachments/assets/a6b83672-abe3-4d50-9b27-048f15abc07b)
+
+3- Hans searches manti
+hans@learner.com
+hhhhhhhh
+
+
+
+
 ## The scenarios to be presented:
 Scenario 3 and Scenario 1
 

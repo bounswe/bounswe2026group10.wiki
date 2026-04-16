@@ -21,7 +21,8 @@
 
 
 ### Baran Korkmaz
-
+- Created the wiki pages of "Use of Standards" and "Project Retrospective" and Lab 8 Report Template [#371](https://github.com/bounswe/bounswe2026group10/issues/371)
+- Explored and decided on "Use of Standards" [#372](https://github.com/bounswe/bounswe2026group10/issues/372)
 
 ### Hikmet Can Köseoğlu
 

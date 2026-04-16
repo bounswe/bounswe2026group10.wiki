@@ -9,6 +9,7 @@
 ## Individual Contributions
 
 ### Ökkeş Berkay Acer
+- Wrote the "Project Retrospective" wiki page content (what went well, what went badly, lessons learned, action items) [#375](https://github.com/bounswe/bounswe2026group10/issues/375)
 
 
 ### Ahmet Baha Bayrakçıoğlu

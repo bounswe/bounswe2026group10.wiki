@@ -26,7 +26,7 @@
 - [[Weekly Meeting 6 (17.03.2026)]]
 - [[Weekly Meeting 7 (23.03.2026)]]
 - [[Weekly Meeting 8 (30.03.2026)]]
-- [[Weekly Meeting 9 (06.04.2026)]]
+- [[Weekly Meeting 9 (07.04.2026)]]
 - [[Weekly Meeting 10 (13.04.2026)]]
 - [[Weekly Meeting 11 (20.04.2026)]]
 - [[Weekly Meeting 12 (27.04.2026)]]

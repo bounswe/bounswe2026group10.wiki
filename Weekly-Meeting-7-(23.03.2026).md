@@ -8,12 +8,12 @@
 ### Backend Meeting
 - AHMET BAHA BAYRAKÇIOĞLU  
 - FURKAN ÇOBAN  
-- HİKMET CAN KÖSEOĞLU  
+- BARAN KORKMAZ 
 
 ### Frontend Meeting
 - ÖKKEŞ BERKAY ACER 
 - YÜKSEL EGE BOYACI   
-- BARAN KORKMAZ  
+- HİKMET CAN KÖSEOĞLU   
 - YUNUS YÜCESOY  
 
 ---

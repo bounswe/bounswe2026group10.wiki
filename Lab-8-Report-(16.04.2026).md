@@ -12,7 +12,7 @@
 
 
 ### Ahmet Baha Bayrakçıoğlu
-
+- Explored and decided on "Use of Standards" [#372](https://github.com/bounswe/bounswe2026group10/issues/372)
 
 ### Yüksel Ege Boyacı
 

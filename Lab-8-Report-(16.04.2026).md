@@ -32,3 +32,4 @@
 
 
 ### Yunus Yücesoy
+- Identified missing features and bugs for the Final Milestone, opened parent issues and platform-specific sub-issues covering backend, frontend, and mobile areas [#430](https://github.com/bounswe/bounswe2026group10/issues/430)

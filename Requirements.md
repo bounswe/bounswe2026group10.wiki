@@ -69,6 +69,13 @@
 
 ---
 
+### 1.5 Cultural Tagging
+
+* 1.5.1 The user shall be able categorize stories of his/her recipes 
+* 1.5.2 The user shall be able to view the story category of inspected recipe
+
+---
+
 ## 2. System Requirements
 
 ### 2.1 Profiles

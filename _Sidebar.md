@@ -58,12 +58,12 @@
 - [[Lab 6 Report (26.03.2026)]]
 - [[Lab 7 Report (02.04.2026)]]
 - [[Lab 8 Report (09.04.2026)(Presentation Week)]]
-- [[Lab 9 Report (16.04.2026)]]
-- [[Lab 10 Report (23.04.2026)]]
-- [[Lab 11 Report (30.04.2026)]]
-- [[Lab 12 Report (07.05.2026)]]
-- [[Lab 13 Report (14.05.2026)]]
-- [[Lab 14 Report (21.05.2026)]]
+- [[Lab 8 Report (16.04.2026)]]
+- [[Lab 9 Report (23.04.2026)]]
+- [[Lab 10 Report (30.04.2026)]]
+- [[Lab 11 Report (07.05.2026)]]
+- [[Lab 12 Report (14.05.2026)]]
+- [[Lab 13 Report (21.05.2026)]]
 
 ## Development
 - [[Development Guideline]]

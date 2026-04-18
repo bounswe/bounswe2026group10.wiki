@@ -29,7 +29,8 @@
 - Explored and decided on "Use of Standards" [#372](https://github.com/bounswe/bounswe2026group10/issues/372)
 
 ### Hikmet Can Köseoğlu
-
+- Determined the roadmap for final and reflected the planned changes/fixes/issues in issues [#430](https://github.com/bounswe/bounswe2026group10/issues/430)
+- Planned the concept of cultural tagging which was requested after MVP Demo by customers [#373](https://github.com/bounswe/bounswe2026group10/issues/373)
 
 ### Yunus Yücesoy
 - Identified missing features and bugs for the Final Milestone, opened parent issues and platform-specific sub-issues covering backend, frontend, and mobile areas [#430](https://github.com/bounswe/bounswe2026group10/issues/430)

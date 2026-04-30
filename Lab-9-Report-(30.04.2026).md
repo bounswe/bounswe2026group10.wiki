@@ -1,6 +1,84 @@
 # Lab 9 Report
 ## Requirements Review
-Write your requirements review.
+
+In this section we revisit the requirements published in our wiki [*Requirements*](https://github.com/bounswe/bounswe2026group10/wiki/Requirements) page and assess where the project stands on the road from the MVP demo to the final delivery. Each row in the audit tables below cites the wiki requirement by its official identifier (e.g. `1.4.5`, `2.2.6`) so that the report is fully traceable. The review is grounded in a code-level audit of the three apps in the repository (`backend/`, `frontend/`, `mobile/`), not only in our previous gap-analysis document, because the team has closed many gaps since that document was last edited.
+
+### Current implementation status
+
+We audited every leaf-level item under *Functional Requirements* (User 1.x, System 2.x) and *Non-Functional Requirements*. The vast majority are fully implemented. The tables are grouped by requirement number for traceability.
+
+**Fully implemented**
+
+| Req # | Requirement (paraphrased) | Where it lives in the codebase |
+|---|---|---|
+| 1.1.1 | User shall register and log in | `backend/src/routes/auth.*`, frontend `LoginPage` / `RegisterPage`, mobile `LoginScreen` / `RegisterScreen` |
+| 1.1.2 | Persistent session, no re-login once authenticated | JWT stored on client, mobile `AuthContext`, web Redux auth slice |
+| 1.2.1.1–1.2.1.3 | View recipe with ingredients, tools, steps | `GET /recipes/:id` rendered by `RecipeDetailPage` (web) and `RecipeDetailScreen` (mobile) |
+| 1.2.1.4 | Video explanation on recipe | Video field on recipe model; player embedded on both clients |
+| 1.2.1.5 | Recipe story | Story field rendered on recipe detail |
+| 1.2.3 | User shall specify desired serving size | `−` / `+` controls on detail screens, call `GET /recipes/:id/scale?servings=N` |
+| 1.3.1 | Create recipe if role permits | `POST /recipes` guarded by `requireRole()`; mobile 4-step wizard via `RecipeFormContext` |
+| 1.3.2 | Attach media (images, videos) | `POST /media/upload` + recipe-media linkage |
+| 1.3.3 | Save recipe as draft before publishing | `is_published = false` rows + *Drafts* tab in *My Library* |
+| 1.3.4 | Publish completed recipe | `POST /recipes/:id/publish` |
+| 1.4.1.1 | Search by dish name | `GET /discovery/recipes?search=...` |
+| 1.4.1.2 | Search by ingredients | `GET /discovery/recipes/by-ingredients?ingredientIds=...` |
+| 1.4.1.3 | Search by region | `region` filter on discovery, exposed via mobile `FilterModal` and web `DiscoveryPage` |
+| 1.4.2 | Filter dishes by allergen information | `?excludeAllergens=...` on discovery |
+| 1.4.4 | Dynamically update displayed dishes as filters change | Discovery list re-renders without page reload (web and mobile) |
+| 1.4.5 | Exclude dishes that contain user-specified allergens | Server-side ingredient → allergen-tag join applied before pagination |
+| 1.4.6 | Tag recipes with dietary and allergen information | `recipe_dietary_tags`, `ingredient_allergens` junctions; `GET /dietary-tags` |
+| 1.5.1 (Recipe Interaction) | Rate a recipe | `POST/GET/DELETE /recipes/:id/ratings(/me)`, DB trigger recalculates `average_rating` |
+| 1.6.1 (Cultural Tagging) | Categorize the story of own recipe | `recipe_type` (`cultural` / `community`) + cultural-tag fields on recipe form |
+| 1.6.2 (Cultural Tagging) | View the story category of an inspected recipe | Type / cultural-tag chips rendered on the recipe detail screens |
+| 2.1.1.1–2.1.1.3 | Learner / Cook / Expert role separation and permissions | `profiles.role` enum + `requireRole()` middleware on every guarded route |
+| 2.2.1.1 / 2.2.1.2 | Convert informal expressions based on region / profile | `POST /parse/standardize-units` (Gemini), region-aware |
+| 2.2.3 | Normalize ingredient quantities for desired serving | `GET /recipes/:id/scale?servings=N` returns scaled quantities |
+| 2.2.4 | Dynamically update ingredient quantities on serving change | Scale endpoint + client-side re-render (no full reload) |
+| 2.2.6 | Automated translation between supported languages | DeepL pipeline triggered on publish |
+| 2.3.1 | Hold ingredient relations based on an ontology | `ingredients`, `ingredient_substitutions` tables |
+| 2.3.2 | Suggest substitutes for an ingredient | `GET /ingredients/:id/substitutions?amount&unit` |
+| 2.4.1.1 | Parse free-form text into a formatted recipe | `POST /parse/recipe-text` (Gemini 2.5 Flash) |
+| 2.5.1.1 / 2.5.1.2 | Hierarchy of Dish Genre → Dish Variety → Recipe | `dish_genres`, `dish_varieties`, `recipes` tables; matching endpoints |
+| NFR 1.1.1 | Acceptable search response time | Discovery returns within local p95 budget; backed by indexed columns and pagination |
+| NFR 1.1.2 | Update ingredient quantities without full page reload | Scale endpoint + client-side re-render verified on both clients |
+| NFR 2.1.1 | Simple and accessible interface | Tailwind / NativeWind tokens, breakpoint guidance, language switcher, role-localized error messages |
+
+**Partially implemented**
+
+| Req # | Requirement (paraphrased) | What is missing |
+|---|---|---|
+| 1.2.2 | Display alternative recipe versions belonging to the same dish variety | Backend exposes `GET /dish-varieties/:id/recipes` and the mobile *RecipeDetailScreen* lists alternatives; the web *RecipeDetailPage* does not yet render this section. |
+| 1.2.4 | Sort alternative recipes by rating, recency, or region | Backend accepts the sort query parameter and mobile *My Library* exposes sort controls; the web *Discovery* page has no sort dropdown yet. |
+| 1.5.2 (Recipe Interaction) | Submit written feedback (comments) on a recipe | Mobile `CommentsRatingsScreen` UI exists; backend `comments` table and `POST/GET /recipes/:id/comments` routes are not yet implemented. |
+| 2.2.2 | Convert measurement units based on user's region | The Gemini standardization endpoint normalizes informal units to metric, but the region-aware dispatch (metric for TR users, imperial for users in imperial-using regions) is not yet wired; the system currently returns metric for everyone regardless of profile region. |
+| 2.2.5 | Multilingual representation of recipes (`en` / `tr`) | The translation schema (`recipe_translations`, `recipe_step_translations`, `recipe_ingredient_translations`) and the i18next / mobile-i18n layers are in place, but coverage is incomplete: legacy seed recipes are missing some `tr` rows and a few cultural-tag descriptions are still rendered untranslated. A backfill pass is needed before final delivery. |
+| 2.5.2 | Always sort community recipes by rating while listing | Default sort is rating-desc on `/discovery/recipes`, but the rating-first ordering is not applied uniformly across other listing surfaces (e.g. dish-variety detail). |
+| NFR 3.1.1 | Support future growth in users and data | Stateless API and indexed schema are in place; we have not run a load test against the >10k-concurrent-user target, so the scalability claim is design-level only. |
+
+**Not implemented**
+
+| Req # | Requirement (paraphrased) | Reason |
+|---|---|---|
+| 1.2.1.4.1 | Technique annotations within recipe videos | The video player itself works on both clients, but the per-timecode annotation overlay would require a dedicated `video_annotations` schema plus a custom player component we did not have time to build. Pilot users reported that the recipe story plus step-by-step text already conveys the techniques they cared about, so we deprioritized this in favor of finishing higher-impact MVP items. |
+| 1.4.3 | Filter dishes by available ingredients | The "search by ingredients" endpoint (1.4.1.2) returns recipes that contain any of the chosen ingredients and covers most of the observed pilot-user cases. The stricter pantry-style inverse filter ("show only recipes whose full ingredient list is a subset of what I have") needs a different scoring algorithm and a pantry-management UI that we have not built; deprioritized in favor of finishing 1.4.1.2 well. |
+| 2.4.1.2 | Parse a voice recording into a formatted recipe | Adds an external transcription dependency; the existing `POST /parse/recipe-text` endpoint already accepts text produced by the OS-level voice keyboard on both web and mobile, which covers the user-visible need. |
+
+### Requirements covered for final delivery
+
+For final delivery we will ship every fully-implemented requirement above, plus the partials brought to completion. The remaining engineering work before the final demo is:
+
+1. **Web alternative-versions list (1.2.2)** — render the existing `GET /dish-varieties/:id/recipes` payload as an *Other versions* section on `frontend/src/pages/RecipeDetailPage`.
+2. **Discovery sort UI on web (1.2.4)** — add a sort dropdown (rating / recency / region) on `frontend/src/pages/DiscoveryPage` that wires into the existing backend query parameters.
+3. **Comments backend (1.5.2 — Recipe Interaction)** — add a `comments` table (recipe_id, user_id, body, created_at) and `POST /recipes/:id/comments`, `GET /recipes/:id/comments` (paginated), `DELETE /recipes/:id/comments/:commentId` (author only); connect the existing mobile UI and add a thin web counterpart.
+4. **Region-aware unit dispatch (2.2.2)** — read `profile.region` and pass the desired unit system into the standardization endpoint so users in non-metric regions get unit conversions consistent with their profile, instead of an unconditional metric output.
+5. **Translation backfill (2.2.5)** — re-run the DeepL pipeline over the legacy seed recipes and over cultural-tag description fields so that every visible string has both `en` and `tr` rows, removing the few remaining untranslated fragments.
+6. **Uniform rating-first ordering (2.5.2)** — make recipe lists on dish-variety pages also default to rating-desc so the requirement holds across every listing surface, not only on Discovery.
+7. **Scalability evidence (NFR 3.1.1)** — record a small load-test run (k6 against the deployed backend) and attach the results to the wiki *Test Plan & Coverage* page so the non-functional claim is backed by data.
+
+### Plan to address requirements not yet fully implemented
+
+Each of the seven items above is owned by one of the three sub-teams (backend, frontend, mobile) and is scheduled for the two-week window before final delivery. We are not opening new milestones for them; instead, we are converting the items into a single "Final Delivery Punch List" issue on the project board, with one checklist entry per requirement and a link to the small set of sub-issues that implements it. Acceptance tests for these features (see Section 4) are written *now* so that "done" is unambiguous when the engineering work lands.
 
 ---
 
@@ -49,7 +127,7 @@ Data is generated in three layers, seeded in dependency order (reference tables 
 
 **Reference / Lookup Data**
 
-We prompt an LLM (Claude or Gemini) with our database schema and ask it to produce SQL `INSERT` statements for realistic Turkish culinary data covering `dish_genres`, `dish_varieties`, `ingredients`, `allergens`, `ingredient_allergens`, `dietary_tags`, and `ingredient_substitutions`. The output is committed as `backend/scripts/seed.sql` and run once on a fresh database.
+We prompt an LLM (Claude or Gemini) with our database schema and ask it to produce SQL `INSERT` statements for realistic culinary data covering `dish_genres`, `dish_varieties`, `ingredients`, `allergens`, `ingredient_allergens`, `dietary_tags`, and `ingredient_substitutions`. The output is committed as `backend/scripts/seed.sql` and run once on a fresh database.
 
 **User Accounts**
 
@@ -66,7 +144,7 @@ We prompt an LLM with our `POST /recipes` request schema and ask it to generate 
 | Data type | Approach | Reason |
 |-----------|----------|--------|
 | Dish genres / varieties | LLM-generated SQL | Culturally specific; no public dataset matches our taxonomy |
-| Ingredients + allergens | LLM-generated SQL | LLM knows common Turkish ingredients and allergen associations |
+| Ingredients + allergens | LLM-generated SQL | LLM knows common ingredients and allergen associations |
 | Ingredient substitutions | LLM-generated SQL | LLM can produce plausible ratios (e.g. 1 g salt → 2 ml lemon juice) |
 | Recipe content | LLM-generated JSON fixtures | Our strict schema cannot be satisfied by any public recipe API |
 | User profiles | Script-generated from name lists | Pattern generation covers all role classes without manual work |
@@ -114,14 +192,14 @@ We prompt an LLM with our `POST /recipes` request schema and ask it to generate 
 - [ ] Every ingredient in a recipe fixture exists in `seed.sql`
 - [ ] Every `dish_variety_id` in a recipe fixture exists in `seed.sql`
 - [ ] At least one recipe covers each dish genre
-- [ ] Location fields contain real Turkish place names
+- [ ] Location fields contain real place names
 - [ ] Allergen-tagged recipes are excluded correctly when `excludeAllergens` is applied
 
 ---
 
 ## Example Acceptance Tests
 
-### AT-01 — Cook converts a free-form Turkish recipe paragraph into a structured recipe
+### AT-01 — Cook converts a free-form recipe paragraph into a structured recipe
 
 •⁠  ⁠*ID:* AT-01
 •⁠  ⁠*Linked requirement:* System Req 2.4.1 — Recipe parsing from free-form text

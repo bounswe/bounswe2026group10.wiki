@@ -313,6 +313,8 @@ A new recipe ⁠ karniyarik-anne ⁠ with a 60-word Turkish story, 8 ingredi
 
 ### Yüksel Ege Boyacı
 
+* Contributed to defining the acceptance testing strategy, including test structure and validation approach as described in [#432](https://github.com/bounswe/bounswe2026group10/issues/432)
+* Collaborated on determining the data generation and validation strategy as described in [#433](https://github.com/bounswe/bounswe2026group10/issues/433)
 
 ### Furkan Çoban
 

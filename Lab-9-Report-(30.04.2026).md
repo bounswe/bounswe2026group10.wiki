@@ -310,6 +310,8 @@ A new recipe ⁠ karniyarik-anne ⁠ with a 60-word Turkish story, 8 ingredi
 
 ### Ahmet Baha Bayrakçıoğlu
 
+* Contributed to the requirements review by auditing implementation status and identifying gaps for final delivery as described in [#431](https://github.com/bounswe/bounswe2026group10/issues/431)
+* Created an example acceptance test as described in [#434](https://github.com/bounswe/bounswe2026group10/issues/434)
 
 ### Yüksel Ege Boyacı
 
@@ -317,6 +319,9 @@ A new recipe ⁠ karniyarik-anne ⁠ with a 60-word Turkish story, 8 ingredi
 * Collaborated on determining the data generation and validation strategy as described in [#433](https://github.com/bounswe/bounswe2026group10/issues/433)
 
 ### Furkan Çoban
+
+* Contributed to the requirements review by auditing implementation status and identifying gaps for final delivery as described in [#431](https://github.com/bounswe/bounswe2026group10/issues/431)
+* Created an example acceptance test as described in [#434](https://github.com/bounswe/bounswe2026group10/issues/434)
 
 
 ### Hikmet Can Köseoğlu
@@ -326,3 +331,5 @@ A new recipe ⁠ karniyarik-anne ⁠ with a 60-word Turkish story, 8 ingredi
 
 ### Yunus Yücesoy
 
+* Contributed to defining the acceptance testing strategy, including test structure and validation approach as described in [#432](https://github.com/bounswe/bounswe2026group10/issues/432)
+* Created an example acceptance test as described in [#434](https://github.com/bounswe/bounswe2026group10/issues/434)

@@ -5,8 +5,85 @@ Write your requirements review.
 ## Acceptance Testing Strategy
 Write your acceptance testing strategy
 
+---
+
 ## Data Strategy
-Write your data strategy
+
+Data is generated in three layers, seeded in dependency order (reference tables → users → recipes).
+
+### Accumulation Strategy
+
+**Reference / Lookup Data**
+
+We prompt an LLM (Claude or Gemini) with our database schema and ask it to produce SQL `INSERT` statements for realistic Turkish culinary data covering `dish_genres`, `dish_varieties`, `ingredients`, `allergens`, `ingredient_allergens`, `dietary_tags`, and `ingredient_substitutions`. The output is committed as `backend/scripts/seed.sql` and run once on a fresh database.
+
+**User Accounts**
+
+Accounts are generated programmatically from a list of common Turkish first and last names, combined by script into usernames, emails, and passwords following a fixed pattern (e.g. `firstname.lastname@test.com`, `Test1234!`). Three role classes are covered: learner, cook, and expert. The seed script calls `POST /auth/register` for each account so they go through the real auth flow.
+
+**Recipe Content**
+
+We prompt an LLM with our `POST /recipes` request schema and ask it to generate recipe objects as JSON — with realistic titles, ingredients, step descriptions, serving sizes, location fields, and stories for cultural recipes. A seed script reads the output and calls `POST /recipes` then `POST /recipes/:id/publish` for each fixture using the appropriate test account JWT. Ratings are posted by randomly selected learner accounts with scores 1–5.
+
+---
+
+### Synthetic Data vs Existing Datasets
+
+| Data type | Approach | Reason |
+|-----------|----------|--------|
+| Dish genres / varieties | LLM-generated SQL | Culturally specific; no public dataset matches our taxonomy |
+| Ingredients + allergens | LLM-generated SQL | LLM knows common Turkish ingredients and allergen associations |
+| Ingredient substitutions | LLM-generated SQL | LLM can produce plausible ratios (e.g. 1 g salt → 2 ml lemon juice) |
+| Recipe content | LLM-generated JSON fixtures | Our strict schema cannot be satisfied by any public recipe API |
+| User profiles | Script-generated from name lists | Pattern generation covers all role classes without manual work |
+| Ratings | Script-generated (random 1–5) | Validates the `update_recipe_rating()` trigger automatically |
+
+---
+
+### Methodologies
+
+**Equivalence Partitioning** — at least one test case per logical class:
+
+| Dimension | Classes |
+|-----------|---------|
+| User role | learner, cook, expert |
+| Recipe type | community, cultural |
+| Recipe state | draft, published |
+| Rating score | valid (1, 3, 5), invalid (0, 6) |
+| Allergen exclusion | none, single allergen, multiple allergens |
+| Discovery filters | none, by genre, by variety, by location, by ingredient list |
+
+**Boundary Value Analysis** — API numeric limits tested at their edges:
+
+- `score`: 1 and 5 (valid), 0 and 6 (invalid)
+- `servings` in `/recipes/:id/scale`: 1 and 1000 (valid), 0 and 1001 (invalid)
+- Recipe text in `/parse/recipe-text`: 10 and 5000 chars (valid), 9 and 5001 chars (invalid)
+
+**Realistic Distribution** — the fixture set is structured so that:
+- ~90 % of recipes are published, ~10 % are drafts
+- At least 5 recipes are cultural type (requires expert account and story)
+- At least one recipe exists per dish genre
+- Some recipes have allergen-tagged ingredients (to test exclusion filters)
+- Some recipes have location fields set (to test `GET /discovery/locations`)
+
+---
+
+### Validation
+
+**Multi-LLM Cross-Check** — the generated SQL and JSON fixtures are passed to a second LLM (different from the one that generated them) with the prompt: *"Review these records for culinary accuracy — flag any implausible ingredient quantities, nonsensical step descriptions, incorrect allergen associations, or missing required fields."* Using two different models reduces the chance of both sharing the same blind spots.
+
+**Manual Review** — after the cross-check, all 7 team members split the output and review their share by hand, checking for plausible culinary data and correctly typed required fields.
+
+**Structural Validation via the API** — every recipe fixture must pass `POST /recipes/:id/publish`, which enforces the same completeness rules as production. Any fixture that fails publish is corrected before committing.
+
+**Realism Checklist** — before committing the seed files:
+- [ ] Every ingredient in a recipe fixture exists in `seed.sql`
+- [ ] Every `dish_variety_id` in a recipe fixture exists in `seed.sql`
+- [ ] At least one recipe covers each dish genre
+- [ ] Location fields contain real Turkish place names
+- [ ] Allergen-tagged recipes are excluded correctly when `excludeAllergens` is applied
+
+---
 
 ## Example Acceptance Tests
 

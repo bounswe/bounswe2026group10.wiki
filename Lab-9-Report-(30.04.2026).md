@@ -2,6 +2,8 @@
 ## Requirements Review
 Write your requirements review.
 
+---
+
 ## Acceptance Testing Strategy
 Write your acceptance testing strategy
 
@@ -271,7 +273,6 @@ A new recipe ⁠ karniyarik-anne ⁠ with a 60-word Turkish story, 8 ingredi
 •⁠  ⁠If DeepL is temporarily unavailable, the UI shows a localized "translation pending" message rather than a blank field (graceful-degradation criterion).
 
 ---
-
 
 ## Individual Contributions
 

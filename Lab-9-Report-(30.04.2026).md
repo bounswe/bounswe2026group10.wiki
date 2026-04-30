@@ -5,9 +5,41 @@ Write your requirements review.
 ---
 
 ## Acceptance Testing Strategy
-Write your acceptance testing strategy
+
+### How we structure our acceptance tests
+
+Each acceptance test is a self-contained Markdown document with a fixed shape: an identifier, a title, the requirement it traces back to, the persona that performs it, the preconditions and test data, the Given–When–Then steps, the expected result, and an objective pass/fail criteria block. The five tests in Section 4 use that shape verbatim. Tests live in ⁠ bounswe2026group10/docs/acceptance/ ⁠, one file per test (filename ⁠ AT-NN-short-name.md ⁠), so they can be linked from project-board issues and from this report.
+
+We deliberately separate three test layers and keep them in separate folders:
+
+•⁠  ⁠*Unit tests* (existing) verify a single function or component. Label ⁠ test_unit ⁠.
+•⁠  ⁠*Integration tests* (existing) verify that two or more layers (e.g. route + DB) cooperate correctly. Label ⁠ test_integration ⁠.
+•⁠  ⁠*Acceptance tests* (introduced in Lab 9) verify a user-visible outcome from the perspective of one of our three personas. Label ⁠ test_acceptance ⁠.
+
+The five example acceptance tests in this report are executed manually for the final demo. A small subset (the discovery and detail-page flows) will additionally be automated with Playwright on web and Detox on mobile, so the regression-critical paths are covered after the demo as well.
+
+### Our acceptance testing strategy
+
+Our strategy is *black-box, scenario-driven, and persona-based*. We do not assert on internal implementation details; we assert on what the user sees and gets. Tests are derived from two sources: (1) the three demo scenarios — Elif the Cook on mobile, Hans the Learner on the web, and a new Expert scenario for the final demo — and (2) the requirements list in the wiki. Every functional requirement has at least one acceptance test attached to it; cross-cutting non-functional checks (perceived performance, multilingual round-trip, role enforcement) are listed as system-level acceptance tests in the same folder and are run once per pre-demo dry run.
+
+Acceptance tests are written before the final delivery work lands. They serve as the contract between sub-teams: when a test passes against the deployed app, the linked requirement is "done" for the purposes of final delivery.
+
+### Acceptance criteria — building "the right thing"
+
+We validate that we are building the right thing using six stakeholder-perspective criteria, in this priority order:
+
+1.⁠ ⁠*Persona task completion.* The persona can complete the end-to-end task without developer assistance and without needing to read documentation that does not exist in the product.
+2.⁠ ⁠*Stakeholder visibility.* Every artifact promised by the persona's user story is visible — for example, on the recipe detail page the user must see ingredients, tools, steps, story, video, and tags, not only some of them.
+3.⁠ ⁠*Cross-platform parity.* Where both clients exist (web and mobile), the same task succeeds on both, with consistent terminology and field names.
+4.⁠ ⁠*Multilingual integrity.* The task succeeds in both Turkish and English; switching languages mid-task does not lose state and does not leave fragments untranslated.
+5.⁠ ⁠*Role enforcement.* Learners cannot perform Cook- or Expert-only actions, and when they try, the UI shows a clear, localized message instead of producing a backend error.
+6.⁠ ⁠*Graceful degradation.* When an external dependency (Supabase, DeepL, Gemini) is slow or unavailable, the user sees a useful, persona-appropriate message rather than a blank screen or a stack trace.
+
+A test passes only when all applicable criteria of the six are satisfied. Criteria 4–6 are not relevant to every test; the test document calls out which criteria apply.
 
 ---
+
+
 
 ## Data Strategy
 

@@ -209,6 +209,8 @@ A new recipe ⁠ karniyarik-anne ⁠ with a 60-word Turkish story, 8 ingredi
 
 ### Hikmet Can Köseoğlu
 
+* Created an example acceptance test as described in [#434](https://github.com/bounswe/bounswe2026group10/issues/434)
+* Collaborated on determining the data generation strategy [#433](https://github.com/bounswe/bounswe2026group10/issues/433)
 
 ### Yunus Yücesoy
 

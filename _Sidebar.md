@@ -100,6 +100,9 @@
 ## Test Plane & Coverage
 - [[Test Plan & Coverage]]
 
+## Stakeholder Meetings
+- [[MVP Presentation Notes]]
+
 ## Use of Standards
 - [[Use of Standards]]
 

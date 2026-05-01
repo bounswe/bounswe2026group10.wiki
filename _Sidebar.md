@@ -102,7 +102,7 @@
 
 ## Stakeholder Meetings
 - [[MVP Presentation Notes]]
-
+- [[Stakeholder Meeting 16.04.2026]]
 ## Use of Standards
 - [[Use of Standards]]
 

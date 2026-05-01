@@ -100,7 +100,8 @@
 ## Test Plane & Coverage
 - [[Test Plan & Coverage]]
 
-## Stakeholder Meetings
+## Stakeholder and Customer Meetings
+- [[Customer Meeting 25.03.2026]]
 - [[MVP Presentation Notes]]
 - [[Stakeholder Meeting 16.04.2026]]
 ## Use of Standards

@@ -1,8 +1,11 @@
 # Final Demo Plan — Cross-Generational Recipe & Food Heritage Platform (Roots & Recipes)
 
 **Final Milestone Demo Date:** 14 May 2026
+
 **Total Demo Length:** 10 minutes + 2 min Q&A
+
 **Platforms Demonstrated:** Web (React + TypeScript on Vercel) and Mobile (React Native + Expo)
+
 **Backend / Data:** Node.js (TypeScript) + Supabase (PostgreSQL, Auth, Storage)
 
 ## 1. Goals of This Demo

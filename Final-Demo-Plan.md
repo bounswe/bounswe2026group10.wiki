@@ -4,7 +4,7 @@
 
 **Total Demo Length:** 10 minutes + 2 min Q&A
 
-**Platforms Demonstrated:** Web (React + TypeScript on Vercel) and Mobile (React Native + Expo)
+**Platforms Demonstrated:** Web (React + TypeScript) and Mobile (React Native + Expo)
 
 **Backend / Data:** Node.js (TypeScript) + Supabase (PostgreSQL, Auth, Storage)
 

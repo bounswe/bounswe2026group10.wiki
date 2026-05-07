@@ -11,9 +11,6 @@
 ### Ahmet Baha Bayrakçıoğlu
 - Decide on the structure and context of the "Final Demo Plan" [#475](https://github.com/bounswe/bounswe2026group10/issues/475)
 
-### Yüksel Ege Boyacı
-
-
 ### Furkan Çoban
 - Decide on the structure and context of the "Final Demo Plan" [#475](https://github.com/bounswe/bounswe2026group10/issues/475)
 

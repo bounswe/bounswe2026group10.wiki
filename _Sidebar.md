@@ -36,6 +36,7 @@
 
 ## Backend Meeting Notes
 - [[Backend Meeting Notes 1 (25.03.2026)]]
+- [[Backend Meeting Notes 2 (10.05.2026)]]
 
 ## Mobile Meeting Notes
 - [[Mobile Meeting Notes 1 (03.04.2026)]]

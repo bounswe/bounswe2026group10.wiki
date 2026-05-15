@@ -122,3 +122,6 @@
 
 ## Project Retrospective
 - [[Project Retrospective]]
+
+## Prompts
+- [[Ahmet Baha Bayrakçıoğlu]]

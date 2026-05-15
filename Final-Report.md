@@ -1036,7 +1036,7 @@ Frontend developer for the Roots & Recipes platform. Responsible for building an
 
 1. **Tool summary:**
    1. **Claude Code (Anthropic):** Primary AI assistant used throughout the milestone for code generation, debugging, and component design. Designed the `CulturalTagService` structure and picker component (PR [#551](https://github.com/bounswe/bounswe2026group10/pull/551)); reasoned through the cascade filter algorithm and paginated-vs-full-dataset bug fix (PR [#465](https://github.com/bounswe/bounswe2026group10/pull/465)); generated Vitest/RTL test stubs for the comment list and UI polish components (PRs [#452](https://github.com/bounswe/bounswe2026group10/pull/452), [#588](https://github.com/bounswe/bounswe2026group10/pull/588)); identified the root cause of badge overflow and resolved missing i18n key paths (PRs [#576](https://github.com/bounswe/bounswe2026group10/pull/576), [#589](https://github.com/bounswe/bounswe2026group10/pull/589)).
-2. **Prompts:** [Prompts for Yunus Yücesoy](https://github.com/bounswe/bounswe2026group10/wiki/Prompts%E2%80%90for%E2%80%90Yunus%E2%80%90Yucesoy)
+2. **Prompts:** [Prompts for Yunus Yücesoy](https://github.com/bounswe/bounswe2026group10/wiki/Prompts-for-Yunus-Yücesoy)
 
 ---
 

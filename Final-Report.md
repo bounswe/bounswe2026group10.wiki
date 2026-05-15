@@ -44,6 +44,8 @@
 
 - **Mobile Release:** LİNK EKLENECEK!!!!!!!!!!!!
 
+[\[Mobile Release Link\]](https://github.com/bounswe/bounswe2026group10/releases/latest)
+
 ---
 
 ## 3. Project Review
@@ -100,7 +102,7 @@
 | **Yunus Yücesoy** (DevOps, Frontend) | Favorites UI, comments UI with edit mode and score display, Turkish character fix in username generation, discovery cascade filter (genre/variety), cultural tagging UI (picker + chips + filter), expert content suggestion form, discovery locations refactor to live endpoint, UI polish batch with i18n fixes, allergen tag chips on detail, Vitest/RTL test coverage. | [#451](https://github.com/bounswe/bounswe2026group10/pull/451), [#452](https://github.com/bounswe/bounswe2026group10/pull/452), [#461](https://github.com/bounswe/bounswe2026group10/pull/461), [#462](https://github.com/bounswe/bounswe2026group10/pull/462), [#465](https://github.com/bounswe/bounswe2026group10/pull/465), [#551](https://github.com/bounswe/bounswe2026group10/pull/551), [#553](https://github.com/bounswe/bounswe2026group10/pull/553), [#563](https://github.com/bounswe/bounswe2026group10/pull/563), [#576](https://github.com/bounswe/bounswe2026group10/pull/576), [#583](https://github.com/bounswe/bounswe2026group10/pull/583), [#588](https://github.com/bounswe/bounswe2026group10/pull/588), [#589](https://github.com/bounswe/bounswe2026group10/pull/589) |
 | **Ökkeş Berkay Acer** (Frontend) | Voice input for recipe creation, video step annotations + per-step timestamps + fullscreen "Cook along" guide modal, draft management on profile, allergen + dietary tag selection in recipe creation, mobile-web allergen filter fix, cross-cutting language switcher (Axios interceptor + reload), standardized units in review step, available ingredients filter on discovery, profile edit form. | [#528](https://github.com/bounswe/bounswe2026group10/pull/528), [#557](https://github.com/bounswe/bounswe2026group10/pull/557), [#559](https://github.com/bounswe/bounswe2026group10/pull/559), [#560](https://github.com/bounswe/bounswe2026group10/pull/560), [#561](https://github.com/bounswe/bounswe2026group10/pull/561) |
 | **Hikmet Can Köseoğlu** (Mobile) | _[To be completed by contributor]_ | _[To be completed]_ |
-| **Baran Korkmaz** (Backend) | _[To be completed by contributor]_ | _[To be completed]_ |
+| **Baran Korkmaz** (Backend) | Multi-language database schema (EN/TR fields) for ingredients, dietary tags, dish genres, and dish varieties with language-aware API endpoints. Origin filter refactored to recipe-level with cascade to varieties/genres. Complete translation pipeline with DeepL integration, language detection middleware (Accept-Language + query param), and fire-and-forget translation triggers. Turkish text normalization utilities for search. i18n helper functions with fallback logic. | [#401](https://github.com/bounswe/bounswe2026group10/issues/401), [#409](https://github.com/bounswe/bounswe2026group10/issues/409), [#412](https://github.com/bounswe/bounswe2026group10/issues/412), [#455](https://github.com/bounswe/bounswe2026group10/issues/455), [#456](https://github.com/bounswe/bounswe2026group10/pull/456), [#457](https://github.com/bounswe/bounswe2026group10/pull/457), [#476](https://github.com/bounswe/bounswe2026group10/pull/476) |
 | **Yüksel Ege Boyacı** (Mobile) | _[To be completed by contributor]_ | _[To be completed]_ |
 
 ---

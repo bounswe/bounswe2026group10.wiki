@@ -124,4 +124,4 @@
 - [[Project Retrospective]]
 
 ## Prompts
-- [[Prompts - Ahmet Baha Bayrakçıoğlu]]
+- [[Prompts for Ahmet Baha Bayrakçıoğlu]]

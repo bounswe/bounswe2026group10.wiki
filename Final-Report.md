@@ -290,11 +290,11 @@ curl -X GET "http://localhost:3000/discovery/recipes?search=mercimek&country=Tur
 
 | Layer | HTML Report | JUnit XML |
 |-------|-------------|-----------|
-| Backend API | [Link to HTML Report] | [Link to XML] |
-| Web App | [Link to HTML Report] | [Link to XML] |
-| Mobile App | [Link to HTML Report] | [Link to XML] |
+| Backend API | [HTML Report](https://github.com/bounswe/bounswe2026group10/wiki/Backend-Test-Report) | [XML](https://github.com/bounswe/bounswe2026group10/wiki/Backend-Test-Report#full-xml-test-results) |
+| Web App | [HTML Report](https://github.com/bounswe/bounswe2026group10/wiki/Frontend-Test-Report) | [XML](https://github.com/bounswe/bounswe2026group10/wiki/Frontend-Test-Report#full-xml-test-results) |
+| Mobile App | [HTML Report](https://github.com/bounswe/bounswe2026group10/wiki/Mobile-Test-Report) | [XML](https://github.com/bounswe/bounswe2026group10/wiki/Mobile-Test-Report#full-xml-test-results) |
 
-> Reports are committed to the `reports/` folder of the repository. Backend and mobile use the jest-html-reporters interactive dashboard; the frontend uses a custom standalone HTML renderer built from the JUnit XML output.
+
 
 **Summary:**
 

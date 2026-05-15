@@ -6,16 +6,43 @@
 
 ## 1. Meeting Notes
 
-- **Meeting Notes:** [Link to meeting notes]
+
+- [\[Weekly Meeting 1 (11.02.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-1-%2811.02.2026%29)
+- [\[Weekly Meeting 2 (16.02.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-2-%2816.02.2026%29)
+- [\[Weekly Meeting 3 (25.02.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-3-%2825.02.2026%29)
+- [\[Weekly Meeting 4 (04.03.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-4-%2804.03.2026%29)
+- [\[Weekly Meeting 5 (11.03.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-5-%2811.03.2026%29)
+- [\[Weekly Meeting 6 (17.03.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-6-%2817.03.2026%29)
+- [\[Weekly Meeting 7 (23.03.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-7-%2823.03.2026%29)
+- [\[Weekly Meeting 8 (30.03.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-8-%2830.03.2026%29)
+- [\[Weekly Meeting 9 (07.04.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-9-%2807.04.2026%29)
+- [\[Weekly Meeting 10 (13.04.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-10-%2813.04.2026%29)
+- [\[Weekly Meeting 11 (20.04.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-11-%2820.04.2026%29)
+- [\[Weekly Meeting 12 (27.04.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-12-%2827.04.2026%29)
+- [\[Weekly Meeting 13 (04.05.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-13-%2804.05.2026%29)
+- [\[Weekly Meeting 14 (11.05.2026)\]](https://github.com/bounswe/bounswe2026group10/wiki/Weekly-Meeting-14-%2811.05.2026%29)
 
 ---
 
 ## 2. Project Documentation
 
-- **Final SRS:** [Link to SRS]
-- **Final Design:** [Link to UML Diagrams]
-- **Deployed Web App:** [Link]
-- **Mobile Release:** [Link to GitHub Release with .apk]
+- **Final SRS:** 
+
+[\[Final SRS Link\]](https://github.com/bounswe/bounswe2026group10/wiki/Requirements)
+- **Final Design:** 
+
+[\[All Sequence Diagrams Final\]](https://github.com/bounswe/bounswe2026group10/wiki/All-Sequence-Diagrams)
+
+[\[Use Case Diagram Final\]](https://github.com/bounswe/bounswe2026group10/wiki/Use-Case-Diagram-%28Final%29)
+
+[\[Class Diagram Final\]](https://github.com/bounswe/bounswe2026group10/wiki/Class-Diagram)
+
+
+- **Deployed Web App:** 
+
+[\[Deployed Web App Link\]](https://rootsrecipes.social/)
+
+- **Mobile Release:** LİNK EKLENECEK!!!!!!!!!!!!
 
 ---
 

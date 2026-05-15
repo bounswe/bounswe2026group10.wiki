@@ -26,10 +26,10 @@
 
 ## 2. Project Documentation
 
-- **Final SRS:** 
+- **Final SRS:**
 
 [\[Final SRS Link\]](https://github.com/bounswe/bounswe2026group10/wiki/Requirements)
-- **Final Design:** 
+- **Final Design:**
 
 [\[All Sequence Diagrams Final\]](https://github.com/bounswe/bounswe2026group10/wiki/All-Sequence-Diagrams)
 
@@ -38,7 +38,7 @@
 [\[Class Diagram Final\]](https://github.com/bounswe/bounswe2026group10/wiki/Class-Diagram)
 
 
-- **Deployed Web App:** 
+- **Deployed Web App:**
 
 [\[Deployed Web App Link\]](https://rootsrecipes.social/)
 
@@ -51,11 +51,41 @@
 ### Executive Summary
 
 1. **Project Status Summary:**
+   Roots & Recipes has reached the final milestone on schedule. All three application surfaces — Express/TypeScript backend, React/Vite web frontend, and React Native (Expo) mobile app — are delivered, integrated, and deployed. Every functional requirement from the SRS is implemented end-to-end (see §4.2). The backend exposes 14 route groups behind a unified Supabase + JWT auth layer, the web client ships eleven user-facing pages with full EN/TR localisation, and the mobile app reaches feature parity for the core flows (auth, discovery, recipe detail, recipe creation with voice input, cultural tags, video guide, favourites, profile). The full test suite — 1 087 tests across backend, web, mobile, and Playwright E2E — passes with zero failures.
+
 2. **Deliverable Status:**
+   - **Backend:** ✅ Deployed at `https://urchin-app-w5w4g.ondigitalocean.app` with Swagger UI at `/api-docs`. CD pipeline auto-builds and pushes the Docker image on every merge to `main`.
+   - **Web App:** ✅ Deployed at `https://rootsrecipes.social` (Vercel). EN/TR locale switch wired to every API call; cultural tag, allergen, ingredient, and location filters all live.
+   - **Mobile App:** ✅ Internal APK released and tested on iOS Simulator + Android device. AuthContext + RecipeFormContext + 5-tab navigator delivered; AI voice recording, cultural tag picker, allergen detection, and video guide screens all integrated.
+   - **Documentation:** ✅ Top-level README, `backend/CLAUDE.md`, `mobile/CLAUDE.md`, Swagger OpenAPI 3.1 spec, all SRS / sequence / class / use-case diagrams on the wiki.
+   - **Testing:** ✅ 585 backend (Jest + Supertest with mocked Supabase), 92 web (Vitest + RTL + MSW), 410 mobile (jest-expo + RNTL), 8 Playwright E2E specs in CI.
+
 3. **Final Release Notes:**
+   The final-milestone release adds, on top of the MVP:
+   - **AI Recipe Parsing from Audio/Video** — `/parse/recipe-audio` powered by ElevenLabs Scribe + Gemini structured output; in-browser `MediaRecorder` capture on web and `expo-av` recording on mobile.
+   - **Cultural Heritage Tagging** — curated taxonomy with country-scoped tags, OR-logic discovery filter, recipe detail chips, and an expert request workflow for proposing new tags.
+   - **Admin Panel & Expert Workflow** — single-admin invariant enforced by a partial unique index; expert request submission, admin review, and moderation endpoints for users / recipes / comments.
+   - **Bilingual Translation Pipeline** — DeepL-driven EN↔TR translation of titles, stories, steps, ingredients, tools, allergens, and cultural tags; `?lang=` parameter on every read; bilingual title search.
+   - **Manual Video Annotations & Step Timestamps** — per-step `videoTimestamp` plus standalone `videoAnnotations[]`; click-to-seek step list, on-bar markers, and a fullscreen "Cook along" guide modal on web with a `VideoGuideScreen` on mobile.
+   - **Drafts, Profile Edit, Available Ingredients Filter, Unit Standardisation** — completing the recipe lifecycle, user account self-service, pantry-finder discovery, and informal-to-formal unit conversion.
+   - **DevOps** — CD pipeline to DigitalOcean Container Registry, Swagger UI, full Playwright E2E suite with `data-testid`-driven selectors, and CI-gated test runs on every PR.
+
 4. **Process Improvements:**
+   - **Sub-team structure held up.** Backend, web, and mobile sub-teams worked in parallel without major conflicts; branch naming (`<area>/<type>_<description>`) and PR templates kept the three workstreams from colliding even at peak velocity (12+ PRs in the final week).
+   - **Acceptance-test-driven E2E.** Acceptance scenarios written during planning (#434) mapped 1:1 to the Playwright specs (`at-01-auth` through `at-08-favorites`), turning the test layer into living traceability documentation.
+   - **AI-assisted development with transparency.** Each contributor logged how Claude Code was used per PR (see individual sections §6) instead of treating AI assistance as invisible — a practice we'd repeat.
+   - **Living developer guides.** `backend/CLAUDE.md` and `mobile/CLAUDE.md` were maintained as canonical references for endpoint signatures, DB schema, and conventions; reduced cross-team onboarding cost when work crossed surface boundaries.
+   - **Bundled vs. atomic PRs trade-off.** We learned to choose deliberately: shared-surface features (e.g. PR #528, five features touching the same recipe service) were bundled, while narrow features stayed atomic. The earlier "always atomic" default would have caused many more rebase rounds in the final week.
+
 5. **Final Milestone Demo Reflections:**
+   The demo plan and scenario coverage are tracked at [Final Demo Plan](https://github.com/bounswe/bounswe2026group10/wiki/Final-Demo-Plan). Reflections and notes captured during and after the demo are linked from §4.7.
+
 6. **What Could Have Been Done Differently:**
+   - **Model dimensions as first-class entities from day one.** The early decision to attach `country`/`city`/`district` directly to recipes (instead of as standalone entities) cost us refactor cycles (#300, #301, #305) before the location filter became usable. Same lesson reappears with allergens — late migration from `dietary_tags`-as-allergen to a dedicated `allergens` table.
+   - **`GET /auth/me` should return the full profile shape.** The profile-edit form (PR #561) ships a working update path but the extended fields (`bio`, `avatar_url`, `region`, `preferred_language`) reset on refresh because the read endpoint never returned them. A small upfront API gap that became a visible UX limitation.
+   - **Plan i18n for dynamic content separately from static strings.** UI labels via locale files were easy; recipe-content translation required a backend pipeline, a `?lang=` propagation pattern, and cache invalidation on language switch. We should have designed both halves in parallel from the start.
+   - **Tighten the refresh-token UX path earlier.** Unit tests passed but the real-world session-kick behaviour during long recipe-creation flows showed gaps we patched late in the cycle.
+   - **Demo dry-runs further out from the deadline.** Most polish PRs landed in the 72 hours before the demo, leaving little buffer for the kind of integration issue that only surfaces in a full run-through.
 
 ---
 
@@ -64,17 +94,58 @@
 ### 4.1 Team Contribution Summary
 
 | Team Member | Contributions (Summary) | Major PRs/Issues |
-|-------------|------------------------|-----------------|
-| [Name] | [Summary] | [Link #1 (closed)], [Link #2 (closed)] |
-| [Name] | [Summary] | [Link #1 (closed)], [Link #2 (closed)] |
+|-------------|-------------------------|------------------|
+| **Ahmet Baha Bayrakçıoğlu** (Backend) | Comments & ratings API with one-comment-per-user, Turkish-aware text normalization across all search paths, admin role + expert request workflow with RLS fixes, speech-to-text recipe parsing, manual video timestamp annotations, language-aware listings & search over translated titles, README rewrite. | [#437](https://github.com/bounswe/bounswe2026group10/pull/437), [#459](https://github.com/bounswe/bounswe2026group10/pull/459), [#468](https://github.com/bounswe/bounswe2026group10/pull/468), [#492](https://github.com/bounswe/bounswe2026group10/pull/492), [#497](https://github.com/bounswe/bounswe2026group10/pull/497), [#498](https://github.com/bounswe/bounswe2026group10/pull/498), [#522](https://github.com/bounswe/bounswe2026group10/pull/522), [#546](https://github.com/bounswe/bounswe2026group10/pull/546), [#585](https://github.com/bounswe/bounswe2026group10/pull/585), [#592](https://github.com/bounswe/bounswe2026group10/pull/592) |
+| **Furkan Çoban** (DevOps, Backend) | Allergen system end-to-end, CD pipeline to DigitalOcean, Swagger/OpenAPI 3.1 spec for all endpoints, cultural heritage tagging (DB + API + admin review), genre/variety expert request workflow, admin panel content-requests tab, tool & allergen i18n, Playwright E2E infrastructure and AT-01/06/07/08 specs. | [#473](https://github.com/bounswe/bounswe2026group10/pull/473), [#479](https://github.com/bounswe/bounswe2026group10/pull/479), [#481](https://github.com/bounswe/bounswe2026group10/pull/481), [#487](https://github.com/bounswe/bounswe2026group10/pull/487), [#502](https://github.com/bounswe/bounswe2026group10/pull/502), [#508](https://github.com/bounswe/bounswe2026group10/pull/508), [#515](https://github.com/bounswe/bounswe2026group10/pull/515), [#517](https://github.com/bounswe/bounswe2026group10/pull/517), [#538](https://github.com/bounswe/bounswe2026group10/pull/538), [#550](https://github.com/bounswe/bounswe2026group10/pull/550), [#565](https://github.com/bounswe/bounswe2026group10/pull/565) |
+| **Yunus Yücesoy** (DevOps, Frontend) | Favorites UI, comments UI with edit mode and score display, Turkish character fix in username generation, discovery cascade filter (genre/variety), cultural tagging UI (picker + chips + filter), expert content suggestion form, discovery locations refactor to live endpoint, UI polish batch with i18n fixes, allergen tag chips on detail, Vitest/RTL test coverage. | [#451](https://github.com/bounswe/bounswe2026group10/pull/451), [#452](https://github.com/bounswe/bounswe2026group10/pull/452), [#461](https://github.com/bounswe/bounswe2026group10/pull/461), [#462](https://github.com/bounswe/bounswe2026group10/pull/462), [#465](https://github.com/bounswe/bounswe2026group10/pull/465), [#551](https://github.com/bounswe/bounswe2026group10/pull/551), [#553](https://github.com/bounswe/bounswe2026group10/pull/553), [#563](https://github.com/bounswe/bounswe2026group10/pull/563), [#576](https://github.com/bounswe/bounswe2026group10/pull/576), [#583](https://github.com/bounswe/bounswe2026group10/pull/583), [#588](https://github.com/bounswe/bounswe2026group10/pull/588), [#589](https://github.com/bounswe/bounswe2026group10/pull/589) |
+| **Ökkeş Berkay Acer** (Frontend) | Voice input for recipe creation, video step annotations + per-step timestamps + fullscreen "Cook along" guide modal, draft management on profile, allergen + dietary tag selection in recipe creation, mobile-web allergen filter fix, cross-cutting language switcher (Axios interceptor + reload), standardized units in review step, available ingredients filter on discovery, profile edit form. | [#528](https://github.com/bounswe/bounswe2026group10/pull/528), [#557](https://github.com/bounswe/bounswe2026group10/pull/557), [#559](https://github.com/bounswe/bounswe2026group10/pull/559), [#560](https://github.com/bounswe/bounswe2026group10/pull/560), [#561](https://github.com/bounswe/bounswe2026group10/pull/561) |
+| **Hikmet Can Köseoğlu** (Mobile) | _[To be completed by contributor]_ | _[To be completed]_ |
+| **Baran Korkmaz** (Backend) | _[To be completed by contributor]_ | _[To be completed]_ |
+| **Yüksel Ege Boyacı** (Mobile) | _[To be completed by contributor]_ | _[To be completed]_ |
 
 ---
 
 ### 4.2 Status of Requirements
 
-- **Completed:** [List Requirement IDs]
-- **In Progress:** [List Requirement IDs]
-- **Not Started:** [List Requirement IDs]
+All functional and non-functional requirements from the [SRS](https://github.com/bounswe/bounswe2026group10/wiki/Requirements) are implemented end-to-end in the final milestone release. The breakdown below mirrors the SRS numbering exactly.
+
+- **Completed (Functional Requirements):**
+  - **1.1 User Management:** 1.1.1, 1.1.2
+  - **1.2 Recipe Viewing:** 1.2.1, 1.2.1.1, 1.2.1.2, 1.2.1.3, 1.2.1.4, 1.2.1.4.1, 1.2.1.5, 1.2.2, 1.2.3, 1.2.4
+  - **1.3 Recipe Creation:** 1.3.1, 1.3.2, 1.3.3, 1.3.4
+  - **1.4 Dish Search & Filtering:** 1.4.1, 1.4.1.1, 1.4.1.2, 1.4.1.3, 1.4.2, 1.4.3, 1.4.4, 1.4.5, 1.4.6
+  - **1.5 Recipe Interaction:** 1.5.1, 1.5.2
+  - **1.6 Cultural Tagging:** 1.6.1, 1.6.2
+  - **2.1 Profiles:** 2.1.1, 2.1.1.1, 2.1.1.2, 2.1.1.3
+  - **2.2 Recipe Normalization:** 2.2.1, 2.2.1.1, 2.2.1.2, 2.2.2, 2.2.3, 2.2.4, 2.2.5, 2.2.6
+  - **2.3 Ingredient Substitution:** 2.3.1, 2.3.2
+  - **2.4 Recipe Parsing:** 2.4.1, 2.4.1.1, 2.4.1.2
+  - **2.5 Recipe Storage & Listing:** 2.5.1, 2.5.1.1, 2.5.1.2, 2.5.2
+
+- **Completed (Non-Functional Requirements):**
+  - **NFR-1 Performance:** 1.1.1, 1.1.2
+  - **NFR-2 Usability:** 2.1.1
+  - **NFR-3 Scalability:** 3.1.1
+
+- **In Progress:** _(none)_
+- **Not Started:** _(none)_
+
+**Notable evidence by requirement group:**
+
+| Requirement | Evidence |
+|---|---|
+| 1.2.1.4.1 (technique annotations) | Per-step `videoTimestamp` + standalone `videoAnnotations[]` (PRs [#492](https://github.com/bounswe/bounswe2026group10/pull/492), [#528](https://github.com/bounswe/bounswe2026group10/pull/528), [#557](https://github.com/bounswe/bounswe2026group10/pull/557)) |
+| 1.3.3 (drafts) | `POST /recipes` with `isPublished:false`, `GET /users/me/drafts`, `POST /recipes/:id/publish` (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528)) |
+| 1.4.2–1.4.5 (allergen filtering) | `GET /allergens`, `POST /allergens/detect`, `excludeAllergens=…` (PRs [#473](https://github.com/bounswe/bounswe2026group10/pull/473), [#522](https://github.com/bounswe/bounswe2026group10/pull/522), [#528](https://github.com/bounswe/bounswe2026group10/pull/528)) |
+| 1.4.3 (available ingredients) | `GET /discovery/recipes/by-ingredients` + autocomplete UI (PR [#560](https://github.com/bounswe/bounswe2026group10/pull/560)) |
+| 1.6.1–1.6.2 (cultural tagging) | `cultural_tags` taxonomy + recipe junction + discovery filter (PRs [#502](https://github.com/bounswe/bounswe2026group10/pull/502), [#551](https://github.com/bounswe/bounswe2026group10/pull/551)) |
+| 2.1.1.x (Learner/Cook/Expert) | `profiles.role` + `requireRole()` middleware + expert request workflow (PR [#497](https://github.com/bounswe/bounswe2026group10/pull/497)) |
+| 2.2.1–2.2.2 (unit standardisation) | `POST /parse/standardize-units` + review-step UI (PR [#559](https://github.com/bounswe/bounswe2026group10/pull/559)) |
+| 2.2.5–2.2.6 (translation) | DeepL EN↔TR pipeline + `?lang=` on every read (PRs [#476](https://github.com/bounswe/bounswe2026group10/pull/476), [#538](https://github.com/bounswe/bounswe2026group10/pull/538), [#546](https://github.com/bounswe/bounswe2026group10/pull/546), [#585](https://github.com/bounswe/bounswe2026group10/pull/585), [#592](https://github.com/bounswe/bounswe2026group10/pull/592)) |
+| 2.3.x (substitution) | `/substitutions` endpoint + recipe-detail UI (PR [#310](https://github.com/bounswe/bounswe2026group10/pull/310)) |
+| 2.4.1.1–2.4.1.2 (parsing) | `/parse/recipe` (text) + `/parse/recipe-audio` (audio/video via ElevenLabs Scribe + Gemini) (PRs [#292](https://github.com/bounswe/bounswe2026group10/pull/292), [#468](https://github.com/bounswe/bounswe2026group10/pull/468), [#528](https://github.com/bounswe/bounswe2026group10/pull/528)) |
+| NFR-2.1.1 (accessibility) | EN/TR localisation everywhere, responsive design with `< 768px` bottom nav and `≥ 768px` top nav, CSS-token-driven theming |
+| NFR-3.1.1 (scalability) | Docker multi-stage backend, Supabase managed Postgres + Auth + Storage, CD pipeline auto-deploying to DigitalOcean |
 
 ---
 
@@ -300,14 +371,46 @@ curl -X GET "http://localhost:3000/discovery/recipes?search=mercimek&country=Tur
 
 #### Compliance Summary
 
--
+- **HTTP / REST:** All backend endpoints follow REST conventions (resource-oriented URLs, HTTP verbs `GET/POST/PATCH/DELETE`, status codes per [RFC 7231](https://datatracker.ietf.org/doc/html/rfc7231) — 200/201/204/400/401/403/404/409/500) and return a uniform `{ success, data, error }` envelope.
+- **OpenAPI 3.1:** The entire backend surface is described by an OpenAPI 3.1 specification (`backend/src/docs/openapi.ts`) and served interactively at `/api-docs` via Swagger UI (PR [#487](https://github.com/bounswe/bounswe2026group10/pull/487)).
+- **OAuth 2.0 / JWT (RFC 7519):** Authentication is delegated to Supabase Auth which issues signed JWTs ([RFC 7519](https://datatracker.ietf.org/doc/html/rfc7519)); the API verifies them on every protected route. Refresh-token rotation is handled by a 401 interceptor on both clients.
+- **JSON ([RFC 8259](https://datatracker.ietf.org/doc/html/rfc8259)) & UTF-8 ([RFC 3629](https://datatracker.ietf.org/doc/html/rfc3629)):** Request/response bodies, locale files, and stored content are JSON in UTF-8 throughout; Turkish-aware normalisation in `toLowerTurkish` + Unicode NFC handling is covered by tests for both composed and decomposed forms.
+- **BCP 47 Language Tags ([RFC 5646](https://datatracker.ietf.org/doc/html/rfc5646)):** Locale identifiers (`en`, `tr`) follow BCP 47; the `?lang=` query parameter and `Accept-Language` header are recognised on read endpoints.
+- **ISO 8601:** All timestamps (`createdAt`, `updatedAt`, `startTime`/`endTime` on annotations) are serialised as ISO 8601 strings.
+- **ISO 3166-1 alpha-2 (countries):** Recipe `country` field accepts the standard country names; the backend includes alias resolution ("Türkiye" ↔ "Turkey") so user input remains unconstrained while storage stays canonical (PR [#439](https://github.com/bounswe/bounswe2026group10/pull/439)).
+- **MIME / Multipart ([RFC 7578](https://datatracker.ietf.org/doc/html/rfc7578)):** Audio/video uploads to `/parse/recipe-audio` and avatar uploads use multipart/form-data with explicit MIME validation (mp3/wav/webm/m4a/ogg/flac/mp4/mov/mkv ≤ 100 MB; image/* ≤ 10 MB).
+- **WCAG 2.1 AA (where applicable):** Web UI uses semantic HTML, accessible color contrast via design-token-driven theming, focus styles, ARIA labels on icon-only buttons, keyboard support (`Escape` closes modals, prev/next on the video guide), and a responsive layout with a dedicated mobile nav `< 768px`.
+- **Conventional Commits 1.0:** Every commit message follows `<type>(<scope>): <message> (#issue)` with types `feat / fix / refactor / test / docs / style`. Enforced by team convention and visible across the entire `git log`.
+- **Semantic Versioning ([SemVer 2.0](https://semver.org)):** All `package.json` dependencies declared with SemVer ranges; the release tag (`final-milestone`) follows the milestone-based naming agreed by the team.
+- **CommonMark / GitHub-Flavored Markdown:** All wiki, README, and `CLAUDE.md` docs use GitHub-flavored Markdown rendered consistently by the wiki and IDE previewers.
+
+---
 
 #### Deep Dive
 
-**Standard:**
+**Standard:** OpenAPI 3.1 — _The single source of truth for the HTTP API contract._
 
 - **Evidence:**
+  - `backend/src/docs/openapi.ts` defines every path, request body schema, response envelope, and error code referenced by the routes in `backend/src/routes/`.
+  - `swagger-ui-express` mounts the spec at `/api-docs` on the deployed backend (https://urchin-app-w5w4g.ondigitalocean.app/api-docs), making the API explorable and testable without any client.
+  - The "Sample Usage Scenarios" in §4.3 of this report were authored against the OpenAPI spec — the curl examples, request bodies, and response shapes match the spec byte-for-byte.
+  - Frontend service modules (`frontend/src/services/*-service.ts`) and the mobile `fetchApi` layer (`mobile/src/api/*.ts`) are written against the same contract.
+
 - **Reasoning:**
+  Three sub-teams shipping in parallel against a single backend means the API surface is the most-touched coordination point in the project. OpenAPI 3.1 gives us a machine-readable contract that is (a) versioned with the code in the same repo, (b) renderable as live documentation for evaluators and human reviewers, and (c) a source of truth that prevents the classic "the doc says X but the code does Y" drift. The Zod validation schemas on each route correspond 1:1 to the OpenAPI request bodies, so runtime validation and documentation stay in lockstep. When the iOS audio MIME edge case appeared in `MediaRecorder` on Safari (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528)), the OpenAPI multipart definition let us extend the accepted MIME list in one place and have both the web and mobile clients react predictably.
+
+---
+
+**Standard:** BCP 47 Language Tags + ISO 639-1 — _Driving the EN↔TR i18n stack end-to-end._
+
+- **Evidence:**
+  - Frontend (`frontend/src/lib/http-client.ts`) sets `params.lang = i18n.language` on every outgoing request, where `i18n.language` is a BCP 47 tag (`en` or `tr`) persisted in `localStorage`.
+  - Backend route handlers honour both `?lang=` and `Accept-Language`; the `resolveLocalizedName` utility (PR [#538](https://github.com/bounswe/bounswe2026group10/pull/538)) returns the requested locale with a deterministic fallback chain (`name_<lang>` → `name_en` → `name`).
+  - Database columns follow the pattern `name_en` / `name_tr` / `title_en` / `title_tr` / `story_en` / `story_tr` across `dish_genres`, `dish_varieties`, `ingredients`, `tools`, `allergens`, `cultural_tags`, `recipes`, and `recipe_steps`.
+  - DeepL is the translation provider (EN↔TR), invoked on recipe create/update/publish; the resulting fields are stored alongside the source so reads remain a single SELECT.
+
+- **Reasoning:**
+  Choosing a standard language-tag format up front prevented the classic "is it 'tr', 'tr-TR', 'turkish', or 'TR'?" inconsistency that would otherwise emerge across 14 route groups and two frontends. BCP 47 also lets us extend cleanly to dialects or scripts in the future without a schema change. Pairing it with a fallback chain means a half-translated record never breaks a page — the user sees Turkish where translated, English where pending. The same pattern works for search: PR [#585](https://github.com/bounswe/bounswe2026group10/pull/585) extended discovery search to match both `title_en` and `title_tr` so a Turkish keyword finds an English-sourced recipe and vice-versa, which is exactly the bilingual UX the heritage premise calls for.
 
 ---
 

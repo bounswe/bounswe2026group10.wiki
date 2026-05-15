@@ -375,7 +375,119 @@ curl -X GET "http://localhost:3000/discovery/recipes?search=mercimek&country=Tur
 
 ## Ökkeş Berkay Acer (Frontend)
 
-_[To be filled by contributor]_
+### 1. Responsibilities
+
+Frontend developer for the Roots & Recipes platform. Responsible for the recipe creation wizard (manual + AI-driven flows), recipe detail and editing experiences, the discovery page filters, library and profile features (drafts, profile edit), and the cross-cutting internationalisation layer that propagates the active locale to every backend call. Also owned the service-layer integration test suite.
+
+---
+
+### 2. Main Contributions
+
+- **Voice Input for Recipe Creation** — Wired the AI parse pipeline into the web creation wizard. Added in-browser `MediaRecorder` capture (with file-upload fallback for Safari), multipart POST to `/parse/recipe-audio`, language selector (`auto`/`en`/`tr`), and an automatic field-mapping step that pre-fills the wizard with parsed ingredients, steps, and tools — and auto-attaches the parsed video to recipe media when the upload is a video. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Language Switcher & Translated Content (Cross-Cutting i18n)** — Added a `lang` query parameter to every outgoing HTTP request via an Axios interceptor that reads `i18n.language` (persisted in `localStorage`), and a reload-on-change handler so reference data, recipe titles, stories, ingredients, and step text are fetched in the selected locale with EN fallback. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Allergen & Dietary Tag Selection in Recipe Creation** — Added the allergen service (`GET /allergens`), wired a manual allergen + dietary-tag picker into the creation wizard, integrated debounced `POST /allergens/detect` so allergens are auto-suggested from selected ingredients, and submitted `allergenIds` / `tagIds` on publish. Also fixed the mobile-web allergen filter on discovery so it queries `excludeAllergens=<ids>` against the new endpoint instead of the legacy `dietary_tags` allergen category. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Draft Management** — Added "Save as Draft" CTA to the creation wizard, a Drafts section on the profile page driven by `GET /users/me/drafts`, and per-draft Publish (`POST /recipes/:id/publish`) / Delete (`DELETE /recipes/:id`) actions with confirmation. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Video Step Annotations on Recipe Detail** — Consumed the backend `stepAnnotations[]` (manual timestamps) on the recipe detail page: rendered numbered jump markers on the video seek bar, highlighted the active step as the video plays, and made step-list items click-to-seek. Graceful fallback when no annotations exist. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Per-Step Video Timestamps (MM:SS) in Create/Edit & Detail** — Added a per-step timestamp input (MM:SS) to the create-recipe and edit-recipe wizards, plumbed `videoTimestamp` through the create/update payloads, and exposed it on the recipe detail step list so each numbered step jumps the player to its own moment in the video. (PR [#557](https://github.com/bounswe/bounswe2026group10/pull/557))
+- **Step-by-Step Video Guide Modal ("Cook along")** — Built a fullscreen overlay on the recipe detail page that pairs the video with the current cooking step and a progress bar; "Watch video" CTA opens it, prev/next buttons seek the player to that step's timestamp, and the active step auto-advances as the video crosses each marker. EN/TR strings included. (PR [#557](https://github.com/bounswe/bounswe2026group10/pull/557))
+- **Standardized Units in Review Step** — Added a background `POST /parse/standardize-units` call on entry to the review step of the creation wizard, surfaced only changed ingredient quantities/units and step phrasings (original strike-through → standard highlighted) without ever blocking publish; uses `draft.country` as the regional hint. (Issue [#188](https://github.com/bounswe/bounswe2026group10/issues/188), PR [#559](https://github.com/bounswe/bounswe2026group10/pull/559))
+- **Available Ingredients Filter on Discovery ("Cook with what I have")** — Added a debounced multi-select autocomplete (chips + click-outside close) and a conditional fetch path that swaps `GET /discovery/recipes` for `GET /discovery/recipes/by-ingredients` when any ingredient is selected; integrated with the existing clear-filters and active-filter-count flows. (Issue [#173](https://github.com/bounswe/bounswe2026group10/issues/173), PR [#560](https://github.com/bounswe/bounswe2026group10/pull/560))
+- **Profile Edit Form** — Inline edit form on the profile page covering username (regex validation + length), bio (with character counter), region, preferred language, and avatar (uploaded via `mediaService` with MIME + 10 MB checks). Camel↔snake-case payload conversion in the service module, partial updates that only send changed fields, redux slice updates on success, and 409-conflict handling for taken usernames. (Issue [#558](https://github.com/bounswe/bounswe2026group10/issues/558), PR [#561](https://github.com/bounswe/bounswe2026group10/pull/561))
+- **Service-Layer Integration Tests** — Added integration tests for the frontend service layer using MSW (full-URL handlers, pinned `VITE_API_BASE_URL` in the test environment), plus dedicated tests for the `?lang=` interceptor and the language-switcher reload path. (Issue [#509](https://github.com/bounswe/bounswe2026group10/issues/509), commit [`2d53ef2`](https://github.com/bounswe/bounswe2026group10/commit/2d53ef2))
+
+---
+
+### 3. Significant Issues (Top 3 per category)
+
+#### Code-Related
+
+1. **[#414 — Voice input for recipe creation](https://github.com/bounswe/bounswe2026group10/issues/414)**
+   The flagship AI feature on the web: capture audio in-browser, POST to `/parse/recipe-audio`, and pre-fill the wizard with the structured recipe the backend returns. Required handling `MediaRecorder` browser quirks (notably Safari's narrower MIME support and the upload-fallback path), a language selector, multipart payload construction, and a clean field-mapping layer so users can still edit the parsed output. The same PR also auto-attaches an uploaded video to the recipe's media when the audio source is itself a video file. Resolved by PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528).
+
+2. **[#410 — Language switcher and translated content display](https://github.com/bounswe/bounswe2026group10/issues/410)**
+   Cross-cutting i18n change that touches every backend read. The Axios interceptor approach (read `i18n.language` → set `params.lang`) means each service module continues to look at single-locale data but transparently switches locale when the user toggles EN↔TR. A reload-on-change handler clears stale slice state to avoid showing previously cached titles in the wrong language. The fallback chain (`name_<lang> ?? name_en`) is applied in service normalisers so components don't need locale awareness. Resolved by PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528); closed duplicate [#194](https://github.com/bounswe/bounswe2026group10/issues/194).
+
+3. **[#428 — Draft saving and management](https://github.com/bounswe/bounswe2026group10/issues/428)**
+   Lets cooks/experts incrementally save in-progress recipes from the wizard, then publish or delete them from a Drafts section on their profile. The work spans the wizard ("Save as Draft" CTA with `isPublished: false`), the recipe service (`listDrafts`, `publishDraft`), and the profile page UI (drafts tab with edit / delete / publish actions and confirm dialogs). Resolved by PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528).
+
+#### Non-Code-Related
+
+1. **[#475 — Create and decide on the structure of "Final Demo Plan"](https://github.com/bounswe/bounswe2026group10/issues/475)**
+   Participated in planning the final demo: feature ordering, scenario coverage, and dry-run feedback. Helped align which web flows would be demoed live versus shown via prepared data.
+
+2. **[#434 — Create Example Acceptance Tests](https://github.com/bounswe/bounswe2026group10/issues/434)**
+   Contributed to drafting the acceptance scenarios used to verify functional requirements at the demo, especially the discovery filter and recipe creation flows that overlap with the web acceptance tests AT-01/04/05/06/07/08.
+
+3. **[#431 — Requirements Review — analyze current system vs. original requirements](https://github.com/bounswe/bounswe2026group10/issues/431)**
+   Reviewed the implemented web frontend against the SRS, confirmed coverage of the recipe lifecycle, discovery filters, comments, favourites, language, and profile editing, and surfaced the few gaps (cultural occasion tags, voice input) that were then scheduled for the final milestone.
+
+---
+
+### 4. Pull Requests
+
+| PR | Title | Type |
+|----|-------|------|
+| [#528](https://github.com/bounswe/bounswe2026group10/pull/528) | Add voice input, video step annotations, drafts, allergen UI, and language switcher | Feature |
+| [#557](https://github.com/bounswe/bounswe2026group10/pull/557) | Add per-step video timestamps and fullscreen step-by-step video guide modal | Feature |
+| [#559](https://github.com/bounswe/bounswe2026group10/pull/559) | Show standardized units in recipe creation review step | Feature |
+| [#560](https://github.com/bounswe/bounswe2026group10/pull/560) | Add available ingredients filter to discovery | Feature |
+| [#561](https://github.com/bounswe/bounswe2026group10/pull/561) | Add profile edit form (username, bio, avatar, region, language) | Feature |
+
+(Prior MVP-milestone PRs — [#228](https://github.com/bounswe/bounswe2026group10/pull/228), [#262](https://github.com/bounswe/bounswe2026group10/pull/262), [#291](https://github.com/bounswe/bounswe2026group10/pull/291), [#292](https://github.com/bounswe/bounswe2026group10/pull/292), [#310](https://github.com/bounswe/bounswe2026group10/pull/310) — covered the recipe creation wizard, discovery filters, library, and parse-output review, and are documented in the MVP milestone report.)
+
+---
+
+### 5. Conflict Resolution
+
+Frontend PRs were kept narrowly scoped to one feature each and rebased onto `main` before merging. The one notable overlap — PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528) touching the same recipe service module and `common.json` files as several smaller Yunus PRs ([#451](https://github.com/bounswe/bounswe2026group10/pull/451), [#452](https://github.com/bounswe/bounswe2026group10/pull/452), [#461](https://github.com/bounswe/bounswe2026group10/pull/461)) — was resolved by waiting for the smaller PRs to land first and then rebasing, since #528 bundled five features and would have been much harder to rebase if it had merged first. No other significant conflicts were encountered.
+
+---
+
+### 6. AI Transparency & Documentation
+
+**Claude Code (Anthropic) — Primary AI Assistant**
+
+Used throughout the milestone for code generation, debugging, and component design. Key usage areas:
+
+- **Voice Input (PR #528):** Reasoned through the `MediaRecorder` API surface and Safari MIME constraints; drafted the multipart `FormData` upload helper and the parsed-recipe → wizard-state mapping; suggested the upload-as-fallback UX so devices without microphone permissions still get the feature.
+
+- **Language Switcher (PR #528):** Designed the Axios interceptor approach (request-level `lang` param) instead of touching each service module; reasoned about cache-invalidation on `i18nextLng` changes and the `name_<lang> ?? name_en` fallback chain in service normalisers.
+
+- **Allergen UI & Filter Fix (PR #528):** Reasoned through the migration from the old `dietary_tags` allergen category to the new dedicated `allergens` endpoints; designed the debounced `detectAllergens` integration so the suggestion call doesn't fire on every keystroke.
+
+- **Drafts (PR #528):** Drafted the publish/delete confirmation dialogs and the service module additions (`listDrafts`, `publishDraft`); reasoned about how to keep drafts and published recipes in separate slice state so they don't bleed across the profile tabs.
+
+- **Per-Step Video Timestamps & Guide Modal (PR #557):** Designed the MM:SS input parser and validator, the seek-bar marker placement maths, and the fullscreen overlay component (auto-advance, progress bar, prev/next buttons). Generated EN/TR i18n keys for the modal.
+
+- **Standardized Units in Review (PR #559):** Reasoned through the diff-only rendering (only show changed quantities/units), the non-blocking trigger pattern (`useEffect` on step 5 entry), and the cancellation flag to prevent stale responses overwriting later edits.
+
+- **Available Ingredients Filter (PR #560):** Designed the conditional fetch path (swap `getRecipeResults` for `getByIngredients` when the list is non-empty), the debounced autocomplete component, and the cascade-disable behaviour while the by-ingredients endpoint is active.
+
+- **Profile Edit Form (PR #561):** Drafted the regex + length validator for usernames, the `buildPayload()` helper that only sends changed fields, the avatar upload flow with MIME/size checks, and the 409-conflict-to-field-error mapping. Identified the `/auth/me` gap (backend doesn't return `bio`/`avatar_url`/`region`/`preferred_language`) and shaped the form copy to make the limitation transparent to users.
+
+**Prompts:** [Prompt log (GitHub Wiki)](https://github.com/bounswe/bounswe2026group10/wiki/Home) _(to be linked when uploaded)_
+
+---
+
+### 7. Individual Testing Efforts
+
+- **Voice input & video annotations** — Manual end-to-end testing of the `/parse/recipe-audio` flow across Chrome, Firefox, and Safari, including the `MediaRecorder` capture path, the upload-fallback path, and the auto-attach-video-to-media behaviour. Verified parsed recipe pre-fill is editable and that publish-after-parse produces a valid recipe. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Language switcher** — Added Vitest/MSW tests for the `?lang=` interceptor and the reload-on-language-change handler (`3d57350`, `718b8c5`); manually verified that genres, varieties, ingredients, tags, allergens, and recipe titles/stories switch correctly on toggle. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Allergen filter & creation UI** — Verified mobile-web touch interactions on iOS Safari and Android Chrome; confirmed `excludeAllergens=<ids>` is sent correctly and that detected allergens from `POST /allergens/detect` are debounced and merged with manual selection without duplicates. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Drafts** — Verified the full create-as-draft → edit → publish / delete loop, including that published recipes don't reappear in the drafts list and that confirmation dialogs guard destructive actions. (PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528))
+- **Per-step timestamps & guide modal** — Verified MM:SS parsing edge cases (`0:05`, `12:34`, invalid input), seek-bar marker placement at various video durations, click-to-seek from step list, auto-advance highlight as the video plays, and the prev/next controls inside the fullscreen modal. (PR [#557](https://github.com/bounswe/bounswe2026group10/pull/557))
+- **Standardized units** — Verified that publish is never blocked even if standardisation fails, that only-changed rows render (no empty card), and that `draft.country` is correctly forwarded as the region hint. (PR [#559](https://github.com/bounswe/bounswe2026group10/pull/559))
+- **Available ingredients filter** — Verified the conditional endpoint swap, that the chip removal and "clear all filters" buttons reset state correctly, and that the filter coexists with the existing genre / variety / location filters on the page. (PR [#560](https://github.com/bounswe/bounswe2026group10/pull/560))
+- **Profile edit** — Verified username regex/length validation, partial-update payload (only changed fields), avatar MIME/size rejection, 409-conflict handling for taken usernames, and the in-session-only persistence (acknowledged limitation while `/auth/me` doesn't return the extended profile fields). (PR [#561](https://github.com/bounswe/bounswe2026group10/pull/561))
+- **Service-layer integration tests** — Wrote MSW-based tests for the service modules with full-URL handlers; pinned `VITE_API_BASE_URL` in the test env so handlers match outgoing requests. (Commit [`2d53ef2`](https://github.com/bounswe/bounswe2026group10/commit/2d53ef2))
+
+---
+
+### 8. Additional Information
+
+PR [#528](https://github.com/bounswe/bounswe2026group10/pull/528) bundled five distinct features (voice input, video annotations, drafts, allergen UI, language switcher) into a single merge — a deliberate choice driven by the fact that they share a recipe-service / creation-wizard surface area and the milestone window made many small PRs more expensive than one rebased branch. The trade-off was extra review effort up front, paid back in fewer rebase rounds.
+
+A minor commit-message typo on `11c6ed2` (`eat(frontend/profile): …` — missing leading `f`) shipped with the profile-edit PR; flagged in `docs/final_faz_plani.md` for the team and acknowledged here for completeness.
 
 ---
 

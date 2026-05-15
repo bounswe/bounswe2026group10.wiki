@@ -574,7 +574,7 @@ Used throughout the milestone for code generation, architecture decisions, debug
 
 - **Playwright E2E Tests (PRs #479, #565):** Wrote the GitHub Actions workflow for running Playwright against the Vite build; drafted the four spec files for AT-01/06/07/08 using acceptance scenario descriptions; suggested `networkidle` wait strategy and retry config to eliminate flakiness.
 
-
+Prompts: [Prompt log (GitHub Wiki)](https://github.com/bounswe/bounswe2026group10/wiki/Prompts-for-Furkan-Çoban)
 
 
 ---

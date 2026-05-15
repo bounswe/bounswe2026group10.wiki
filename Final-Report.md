@@ -570,8 +570,7 @@ Used throughout the milestone for code generation, debugging, and component desi
 
 - **Profile Edit Form (PR #561):** Drafted the regex + length validator for usernames, the `buildPayload()` helper that only sends changed fields, the avatar upload flow with MIME/size checks, and the 409-conflict-to-field-error mapping. Identified the `/auth/me` gap (backend doesn't return `bio`/`avatar_url`/`region`/`preferred_language`) and shaped the form copy to make the limitation transparent to users.
 
-**Prompts:** [Prompt log (GitHub Wiki)](https://github.com/bounswe/bounswe2026group10/wiki/Home) _(to be linked when uploaded)_
-
+Prompts: [Prompt log (GitHub Wiki)](https://github.com/bounswe/bounswe2026group10/wiki/Prompts-for-%C3%96kke%C5%9F-Berkay-Acer)
 ---
 
 ### 7. Individual Testing Efforts

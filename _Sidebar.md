@@ -125,3 +125,4 @@
 
 ## Prompts
 - [[Prompts for Ahmet Baha Bayrakçıoğlu]]
+- [[Prompts for Furkan Çoban]]

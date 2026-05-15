@@ -123,6 +123,9 @@
 ## Project Retrospective
 - [[Project Retrospective]]
 
+## Final Report
+- [[Final Report]]
+
 ## Prompts
 - [[Prompts for Ahmet Baha Bayrakçıoğlu]]
 - [[Prompts for Furkan Çoban]]

@@ -618,7 +618,7 @@ _[To be filled by contributor — GitHub: @yegeb]_
 
 ---
 
-## Yunus Yücesoy (Frontend)
+## Yunus Yücesoy (DevOps, Frontend)
 
 ### 1. Responsibilities
 

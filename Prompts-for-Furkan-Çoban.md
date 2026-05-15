@@ -1,8 +1,9 @@
 # Prompt Log — Furkan Çoban
 **Project:** Roots & Recipes (bounswe2026group10 — CMPE354)
 **Tool:** Claude Code (Anthropic)
----
+**Scope:** Final Milestone
 
+---
 ## Issues #408, #471, #472 — Allergen system: refactor to ingredient level, GET /allergens endpoint, tests
 **PR:** [#473](https://github.com/bounswe/bounswe2026group10/pull/473) | **Date:** April 29, 2026
 

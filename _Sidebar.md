@@ -123,8 +123,8 @@
 ## Project Retrospective
 - [[Project Retrospective]]
 
-## Final Report
-- [[Final Report]]
+## Final Milestone Deliverables
+- [[Final Milestone Deliverables]]
 
 ## Prompts
 - [[Prompts for Ahmet Baha Bayrakçıoğlu]]

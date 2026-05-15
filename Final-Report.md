@@ -620,7 +620,80 @@ _[To be filled by contributor — GitHub: @yegeb]_
 
 ## Yunus Yücesoy (Frontend)
 
-_[To be filled by contributor]_
+### 1. Responsibilities
+
+Frontend developer for the Roots & Recipes platform. Responsible for building and maintaining the React web application, including recipe detail page features (comments, ratings, dietary/allergen tag chips, allergen display), the discovery page and its cascade filters, cultural heritage tagging UI, expert content suggestion workflow, and cross-cutting UI polish and test coverage for the web layer.
+
+---
+
+### 2. Main Contributions
+
+- **Favorites UI** — Wired the favorites API to the heart button on the recipe detail page; added a favorites list section to the user profile page with live add/remove. (PR [#451](https://github.com/bounswe/bounswe2026group10/pull/451))
+- **Comments Section on Recipe Detail** — Built the full comments UI: comment list with author/date, create-comment form with one-comment-per-user guard enforced on the client, and dietary + allergen tag chips displayed as visual badges on the detail page. (PR [#452](https://github.com/bounswe/bounswe2026group10/pull/452))
+- **Comments Edit Mode & Score Display** — Extended the comments component to show per-comment rating scores and added an inline edit mode so users can update their own comment without leaving the page. (PR [#461](https://github.com/bounswe/bounswe2026group10/pull/461))
+- **Turkish Character Fix in Username Generation** — Fixed the auto-generated username flow: Turkish characters (ç, ş, ğ, ı, ö, ü and uppercase variants) are now transliterated to ASCII equivalents before the username is submitted to the auth endpoint, preventing silent 400 errors on registration. (PR [#462](https://github.com/bounswe/bounswe2026group10/pull/462))
+- **Discovery Cascade Filter** — Implemented client-side cascade logic for the genre and variety filter dropdowns in the discovery page: selecting a genre limits the visible variety options to those that appear in the currently filtered recipe set, and vice versa. Fixed a bug where the cascade was built from the paginated page instead of the full filtered result set. (PRs [#465](https://github.com/bounswe/bounswe2026group10/pull/465), issues [#399](https://github.com/bounswe/bounswe2026group10/issues/399), [#463](https://github.com/bounswe/bounswe2026group10/issues/463))
+- **Cultural Tagging UI** — Built the complete cultural tag feature for the web app: a `CulturalTagService` wrapping `GET /cultural-tags`, a picker component integrated into both recipe creation flows (cultural and standard), tag chips displayed on the recipe detail page, and a discovery filter that sends `culturalTagIds` to the backend. (PR [#551](https://github.com/bounswe/bounswe2026group10/pull/551))
+- **Expert Content Suggestion UI** — Added the content suggestion form that lets expert users submit new dish genre or variety proposals directly from the web app; wired to the backend expert-request endpoints with validation and toast feedback. (PR [#553](https://github.com/bounswe/bounswe2026group10/pull/553))
+- **Discovery Locations Refactor** — Replaced the hardcoded country/city dropdown lists in the discovery filters with live data from `GET /discovery/locations`, so filter options are always consistent with the actual recipes in the database. (PR [#563](https://github.com/bounswe/bounswe2026group10/pull/563))
+- **UI Polish Batch** — Fixed a series of visual and i18n issues across the detail page, recipe creation review step, and badge components: label truncation, badge overflow, missing translation keys for EN and TR, and review step layout alignment. (PRs [#576](https://github.com/bounswe/bounswe2026group10/pull/576), [#589](https://github.com/bounswe/bounswe2026group10/pull/589), issues [#566](https://github.com/bounswe/bounswe2026group10/issues/566)–[#570](https://github.com/bounswe/bounswe2026group10/issues/570))
+- **Allergen Tags on Recipe Detail** — Rendered the recipe's allergen list as visual tag chips on the recipe detail page, consistent with the dietary tag display, pulling from the `allergenIds` field returned by `GET /recipes/:id`. (PR [#583](https://github.com/bounswe/bounswe2026group10/pull/583))
+- **UI Component Test Coverage** — Wrote Vitest/RTL unit tests covering the UI polish batch components: detail page badge rendering, review step layout, and i18n string resolution for the updated components. (PR [#588](https://github.com/bounswe/bounswe2026group10/pull/588))
+
+---
+
+### 3. Significant Issues (Top 3 per category)
+
+- **Code-Related:**
+  - [#548](https://github.com/bounswe/bounswe2026group10/issues/548): Built the entire cultural tagging UI from scratch — `CulturalTagService`, multi-select picker integrated into both recipe creation flows, chips on recipe detail, and discovery filter. Resolved by PR [#551](https://github.com/bounswe/bounswe2026group10/pull/551).
+  - [#399](https://github.com/bounswe/bounswe2026group10/issues/399): Implemented client-side cascade filter for genre/variety dropdowns in discovery. A follow-up bug ([#463](https://github.com/bounswe/bounswe2026group10/issues/463)) revealed the cascade was built from the paginated slice instead of the full result set; fixed accordingly. Resolved by PR [#465](https://github.com/bounswe/bounswe2026group10/pull/465).
+  - [#420](https://github.com/bounswe/bounswe2026group10/issues/420): Built end-to-end comments UI with one-comment-per-user client guard, edit mode ([#460](https://github.com/bounswe/bounswe2026group10/issues/460)), score display, and dietary/allergen tag chips ([#425](https://github.com/bounswe/bounswe2026group10/issues/425)). Resolved by PRs [#452](https://github.com/bounswe/bounswe2026group10/pull/452), [#461](https://github.com/bounswe/bounswe2026group10/pull/461).
+- **Non-Code-Related:**
+  - [#475](https://github.com/bounswe/bounswe2026group10/issues/475): Participated in structuring the final demo plan — which features to showcase and in what order.
+  - [#434](https://github.com/bounswe/bounswe2026group10/issues/434): Contributed to defining the acceptance test scenarios used for functional verification in the demo.
+  - [#431](https://github.com/bounswe/bounswe2026group10/issues/431): Reviewed the implemented frontend against the original SRS requirements to confirm coverage ahead of the final milestone report.
+
+---
+
+### 4. Pull Requests
+
+- [#451](https://github.com/bounswe/bounswe2026group10/pull/451): Add favorites UI — heart button on recipe detail and favorites list on profile page
+- [#452](https://github.com/bounswe/bounswe2026group10/pull/452): Add comments section and dietary/allergen tag chips to recipe detail
+- [#461](https://github.com/bounswe/bounswe2026group10/pull/461): Show comment scores and add inline edit mode on recipe detail
+- [#462](https://github.com/bounswe/bounswe2026group10/pull/462): Fix Turkish character transliteration in auto-generated usernames
+- [#465](https://github.com/bounswe/bounswe2026group10/pull/465): Cascade-filter genre and variety dropdowns from full filtered recipe set — minor conflict on shared discovery route file resolved by rebasing on `main`
+- [#551](https://github.com/bounswe/bounswe2026group10/pull/551): Add cultural tagging UI — service, picker, chips, and discovery filter
+- [#553](https://github.com/bounswe/bounswe2026group10/pull/553): Add expert content suggestion form UI
+- [#563](https://github.com/bounswe/bounswe2026group10/pull/563): Refactor discovery dropdowns to use GET /discovery/locations
+- [#576](https://github.com/bounswe/bounswe2026group10/pull/576): UI polish batch — detail page, review step, badges, i18n fixes
+- [#583](https://github.com/bounswe/bounswe2026group10/pull/583): Show allergens as tag chips on recipe detail page
+- [#588](https://github.com/bounswe/bounswe2026group10/pull/588): Add Vitest/RTL tests for UI polish batch components
+- [#589](https://github.com/bounswe/bounswe2026group10/pull/589): UI polish batch follow-up fixes — minor conflict on shared locale files resolved by rebasing on `main`
+
+---
+
+### 5. AI Transparency & Documentation
+
+1. **Tool summary:**
+   1. **Claude Code (Anthropic):** Primary AI assistant used throughout the milestone for code generation, debugging, and component design. Designed the `CulturalTagService` structure and picker component (PR [#551](https://github.com/bounswe/bounswe2026group10/pull/551)); reasoned through the cascade filter algorithm and paginated-vs-full-dataset bug fix (PR [#465](https://github.com/bounswe/bounswe2026group10/pull/465)); generated Vitest/RTL test stubs for the comment list and UI polish components (PRs [#452](https://github.com/bounswe/bounswe2026group10/pull/452), [#588](https://github.com/bounswe/bounswe2026group10/pull/588)); identified the root cause of badge overflow and resolved missing i18n key paths (PRs [#576](https://github.com/bounswe/bounswe2026group10/pull/576), [#589](https://github.com/bounswe/bounswe2026group10/pull/589)).
+2. **Prompts:** [Prompts for Yunus Yücesoy](https://github.com/bounswe/bounswe2026group10/wiki/Prompts%E2%80%90for%E2%80%90Yunus%E2%80%90Yucesoy)
+
+---
+
+### 6. Individual Testing Efforts
+
+1. **Favorites heart button and profile list, `868324b`, `dc0248b`:** Verified add/remove via the heart button and confirmed the favorites list on the profile updates without a page reload. (PR [#451](https://github.com/bounswe/bounswe2026group10/pull/451))
+2. **Comments one-comment-per-user guard and tag chips, `1a7fbc6`, `c9a0232`:** Tested the client-side single-comment enforcement, dietary and allergen chip rendering, and comment list display. (PR [#452](https://github.com/bounswe/bounswe2026group10/pull/452))
+3. **Comments inline edit mode and score display, `f897275`:** Tested edit save/cancel flow and score rendering across multiple comment authors. (PR [#461](https://github.com/bounswe/bounswe2026group10/pull/461))
+4. **Discovery cascade filter and full-dataset fix, `0eb65e3`, `223cac9`:** Verified cascade narrows correctly on genre select, variety select, and filter clear; confirmed fix for full-dataset cascade vs. paginated slice. (PR [#465](https://github.com/bounswe/bounswe2026group10/pull/465))
+5. **Cultural tag picker, chips, and discovery filter, `c49af2b`, `19b711c`, `4021f15`, `4343cb7`:** Tested multi-select picker, chip display on recipe detail, review step rendering, and `culturalTagIds` passthrough to the API. (PR [#551](https://github.com/bounswe/bounswe2026group10/pull/551))
+6. **UI polish batch — Vitest/RTL unit tests, `74c1bd1`:** Wrote automated tests covering badge overflow, review step layout, and i18n key resolution for the polished components. (PR [#588](https://github.com/bounswe/bounswe2026group10/pull/588))
+
+---
+
+### 7. Additional Information
+
+Acted as the primary maintainer for the `main` branch during the final milestone, reviewing and merging frontend PRs from other contributors (Berkay Acer's features: #559 converted-units review, #560 available-ingredients filter, #561 profile edit; mobile PRs: #554, #555, #556, #584).
 
 ---
 

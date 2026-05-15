@@ -129,6 +129,6 @@
 ## Prompts
 - [[Prompts for Ahmet Baha Bayrakçıoğlu]]
 - [[Prompts for Furkan Çoban]]
-- [[Prompts for Berkay Acer]]
+- [[Prompts for Ökkeş Berkay Acer]]
 - [[Prompts for Yunus Yücesoy]]
 - [[Prompts for Baran Korkmaz]]

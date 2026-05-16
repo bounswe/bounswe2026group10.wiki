@@ -1239,7 +1239,13 @@ Frontend developer for the Roots & Recipes platform. Responsible for building an
 
 ---
 
-### 5. AI Transparency & Documentation
+### 5. Conflict Resolution
+
+Two PRs required conflict resolution during the final milestone. PR [#465](https://github.com/bounswe/bounswe2026group10/pull/465) (discovery cascade filter) conflicted with main on the shared discovery route file after another frontend PR landed mid-development; resolved by rebasing and re-verifying that the paginated-vs-full-dataset fix still applied correctly after the rebase. PR [#589](https://github.com/bounswe/bounswe2026group10/pull/589) (UI polish follow-up) conflicted on shared locale files (`common.json` for EN and TR) after the i18n pipeline PR merged; resolved by manually merging the new translation keys from both branches. All other PRs were narrowly scoped and merged without conflict.
+
+---
+
+### 6. AI Transparency & Documentation
 
 1. **Tool summary:**
    1. **Claude Code (Anthropic):** Primary AI assistant used throughout the milestone for code generation, debugging, and component design. Designed the `CulturalTagService` structure and picker component (PR [#551](https://github.com/bounswe/bounswe2026group10/pull/551)); reasoned through the cascade filter algorithm and paginated-vs-full-dataset bug fix (PR [#465](https://github.com/bounswe/bounswe2026group10/pull/465)); generated Vitest/RTL test stubs for the comment list and UI polish components (PRs [#452](https://github.com/bounswe/bounswe2026group10/pull/452), [#588](https://github.com/bounswe/bounswe2026group10/pull/588)); identified the root cause of badge overflow and resolved missing i18n key paths (PRs [#576](https://github.com/bounswe/bounswe2026group10/pull/576), [#589](https://github.com/bounswe/bounswe2026group10/pull/589)).
@@ -1247,7 +1253,7 @@ Frontend developer for the Roots & Recipes platform. Responsible for building an
 
 ---
 
-### 6. Individual Testing Efforts
+### 7. Individual Testing Efforts
 
 1. **Favorites heart button and profile list, `868324b`, `dc0248b`:** Verified add/remove via the heart button and confirmed the favorites list on the profile updates without a page reload. (PR [#451](https://github.com/bounswe/bounswe2026group10/pull/451))
 2. **Comments one-comment-per-user guard and tag chips, `1a7fbc6`, `c9a0232`:** Tested the client-side single-comment enforcement, dietary and allergen chip rendering, and comment list display. (PR [#452](https://github.com/bounswe/bounswe2026group10/pull/452))
@@ -1258,7 +1264,7 @@ Frontend developer for the Roots & Recipes platform. Responsible for building an
 
 ---
 
-### 7. Additional Information
+### 8. Additional Information
 
 Acted as the primary maintainer for the `main` branch during the final milestone, reviewing and merging frontend PRs from other contributors (Berkay Acer's features: #559 converted-units review, #560 available-ingredients filter, #561 profile edit; mobile PRs: #554, #555, #556, #584).
 

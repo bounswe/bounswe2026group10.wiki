@@ -910,8 +910,8 @@ Used throughout the milestone for React Native screen scaffolding, API client ty
 
 **Test Suite Generation:** Used Claude Code to generate initial Jest + jest-expo test structures: `VideoPlayer.test.tsx` (seek-on-mount, no-op, re-seek), `CommentsSection.test.tsx` + `api.comments.test.ts` (17 tests for the composer and error flows), `RecipeHeader.test.tsx` + `api.favorites.test.ts` + `recipeMapper.favorite.test.ts` (18 tests for the favorites stack), and the cultural-tagging suite spanning `FilterModal`, `RecipeFormContext`, `api.cultural-tags`, `api.search`, `buildRecipePayload`, and `recipeMapper.cultural` (24 tests). I expanded these with edge cases such as region-pruning after country switch, `RATING_REQUIRED` error rendering, optimistic-revert under network failure, and the `allergenIds`-vs-`tagIds` regression assertion.
 
-### Prompts
-[Prompt log](https://github.com/bounswe/bounswe2026group10/wiki/Individual-Prompts-Hikmet) _(mock link — to be replaced with the real wiki URL)_
+### Prompts:
+[Prompt log (Github Wiki)](https://github.com/bounswe/bounswe2026group10/wiki/Prompts-for-Hikmet-Can-K%C3%B6seo%C4%9Flu)
 
 ## 6. Individual Testing Efforts
 

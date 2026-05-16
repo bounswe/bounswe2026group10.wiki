@@ -35,11 +35,6 @@ The substitution engine does not currently filter out the user's allergen profil
 ### Cross-Cultural Exploration Entry Points
 There is no dedicated "Explore by Heritage" surface beyond the discovery filter. A heritage landing page — showing cultural themes as cards with geographic coverage, number of associated recipes, and a representative image — would give users an intentional starting point for cultural exploration rather than requiring them to know to set a region filter first.
 
-### Minor UX Gaps Observed During Demo
-- Dropdown flicker (~0.2 s) when the region filter is cleared on web; the variety list briefly shows empty before repopulating.
-- Allergen profile not active for the demo persona (Deniz) — required an inline explanation during the mobile narration. A visible "no allergen profile set" nudge on the cooking screen would be cleaner.
-- Video seek produced a subtle ~0.3 s visual delay before playback resumed on step changes; adding a loading indicator during seek would hide the gap.
-
 ---
 
 ## Process Reflections

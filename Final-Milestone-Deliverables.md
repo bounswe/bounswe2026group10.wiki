@@ -1095,7 +1095,7 @@ Participated in code reviews for other backend PRs including user favorites (#44
 
 ## Hikmet Can Köseoğlu (Mobile)
 
-## 1. Responsibilities
+### 1. Responsibilities
 
 - **Mobile developer**  owning feature delivery across the recipe-creation wizard, recipe detail, search/filter, and library surfaces.
 - **Mobile–backend integration** — translating new backend endpoints into typed `fetchApi` clients, wiring them through screens/contexts, and swapping mock clients for live endpoints as the API ships.
@@ -1104,7 +1104,7 @@ Participated in code reviews for other backend PRs including user favorites (#44
 - **Mobile bug triage and fixes** — reproducing UI/UX issues on device/simulator and shipping targeted fixes.
 - **Light project management** — opening milestones, keeping the requirements page in sync with shipped features, and seeding lab artifacts (e.g. example acceptance tests) for the team.
 
-## 2. Main Contributions
+### 2. Main Contributions
 
 - **Cultural Tagging feature owner (end-to-end on mobile).** Drove the feature from concept to ship: opened the umbrella task ([#373](https://github.com/bounswe/bounswe2026group10/issues/373)), updated requirements ([#377](https://github.com/bounswe/bounswe2026group10/issues/377)), authored the spec, Scenario 4, and design notes ([#466](https://github.com/bounswe/bounswe2026group10/pull/466)), built the mobile picker / filter / detail chips against a swappable mock client ([#489](https://github.com/bounswe/bounswe2026group10/pull/489)), and swapped to the real backend endpoints once available ([#527](https://github.com/bounswe/bounswe2026group10/pull/527)).
 - **Recipe favorites on mobile ([#525](https://github.com/bounswe/bounswe2026group10/pull/525)).** Heart toggle on recipe detail with optimistic UI + revert-on-error, plus a fourth Favorites tab in Library backed by `/users/me/favorites`.
@@ -1113,7 +1113,7 @@ Participated in code reviews for other backend PRs including user favorites (#44
 - **Mobile bug fixes.** Video guide now seeks `expo-video` to each step's `videoTimestamp` on Next/Previous ([#582](https://github.com/bounswe/bounswe2026group10/pull/582)); recipe-detail header re-laid-out so long titles no longer overlap the favorite/share icons ([#545](https://github.com/bounswe/bounswe2026group10/pull/545)).
 - **Project management & process.** Opened the Final Milestone on GitHub for issue assignment ([#374](https://github.com/bounswe/bounswe2026group10/issues/374)) and created the example acceptance tests in the lab ([#434](https://github.com/bounswe/bounswe2026group10/issues/434)).
 
-## 3. Significant Issues (Top 3 per category)
+### 3. Significant Issues (Top 3 per category)
 
 ### Code-Related
 - **[#488](https://github.com/bounswe/bounswe2026group10/issues/488)** — Implement cultural tagging on mobile: region-scoped chip picker on Create Basic Info, chips in Review and Recipe Detail, and a Cultural Tags section in the Search filter sheet (shipped against a swappable mock client until the backend was ready).
@@ -1125,7 +1125,7 @@ Participated in code reviews for other backend PRs including user favorites (#44
 - **[#377](https://github.com/bounswe/bounswe2026group10/issues/377)** — Update the project requirements page to reflect the addition and viewing of cultural/story tags.
 - **[#434](https://github.com/bounswe/bounswe2026group10/issues/434)** — Open the lab's example acceptance tests in the repository so the team has a reference for the acceptance-testing format.
 
-## 4. Pull Requests
+### 4. Pull Requests
 
 | PR | Title | Type | Closes |
 |----|-------|------|--------|
@@ -1138,7 +1138,13 @@ Participated in code reviews for other backend PRs including user favorites (#44
 | [#489](https://github.com/bounswe/bounswe2026group10/pull/489) | Cultural-tagging UI across Create Basic Info, Create Review, Recipe Detail, and the Search filter sheet — region-scoped chips and an active-filter chip strip, shipped against a swappable mock client. | Feature | [#488](https://github.com/bounswe/bounswe2026group10/issues/488) |
 | [#466](https://github.com/bounswe/bounswe2026group10/pull/466) | Cultural-tagging feature spec, Scenario 4 (mirrored on the wiki), and additive mobile design notes on screens 05/09/12/15. | Documentation | Toward [#373](https://github.com/bounswe/bounswe2026group10/issues/373) |
 
-## 5. AI Transparency & Documentation
+### 5. Conflict Resolution
+
+The cultural-tagging UI branch ([#489](https://github.com/bounswe/bounswe2026group10/pull/489)) conflicted with main after the comments PR ([#490](https://github.com/bounswe/bounswe2026group10/pull/490)) landed and modified shared files in the recipe detail screen. Resolution required rebasing the cultural-tag branch on the updated main and re-testing the tag chips on the detail page. The allergen wizard step ([#541](https://github.com/bounswe/bounswe2026group10/pull/541)) required a rebase after the draft persistence PR restructured `CreateStack.tsx` mid-development; the wizard step numbering was re-applied on top of the updated stack. All other PRs were narrowly scoped and merged without conflict.
+
+---
+
+### 6. AI Transparency & Documentation
 
 ### Tool summary
 
@@ -1165,7 +1171,7 @@ Used throughout the milestone for React Native screen scaffolding, API client ty
 ### Prompts:
 [Prompt log (Github Wiki)](https://github.com/bounswe/bounswe2026group10/wiki/Prompts-for-Hikmet-Can-K%C3%B6seo%C4%9Flu)
 
-## 6. Individual Testing Efforts
+### 7. Individual Testing Efforts
 
 1. **`VideoPlayer.test.tsx`** (commit `f6105ac`, PR [#582](https://github.com/bounswe/bounswe2026group10/pull/582)) — 3 unit tests covering the `expo-video` seek behavior: seek-on-mount when a `videoTimestamp` is provided, no-op when it is undefined, and re-seek when the prop changes between steps.
 2. **`CommentsSection.test.tsx` + `api.comments.test.ts`** (commit `30642af`, PR [#490](https://github.com/bounswe/bounswe2026group10/pull/490)) — 17 tests covering the comments composer, read/post/edit/delete flows, the logged-out sign-in prompt, and the `RATING_REQUIRED` redirect to `RatingPrompt`.
@@ -1174,7 +1180,7 @@ Used throughout the milestone for React Native screen scaffolding, API client ty
 5. **Cultural-tag API-integration tests** — updates to `api.cultural-tags.test.ts` and `recipeMapper.cultural.test.ts` (commit `dc14f74`, PR [#527](https://github.com/bounswe/bounswe2026group10/pull/527)) — re-pointed the suite from the mock client to `fetchApi`-mocked real endpoints once the backend shipped.
 6. **`api.allergens.test.ts` + `buildRecipePayload.test.ts`** (commit `eccfae3`, PR [#541](https://github.com/bounswe/bounswe2026group10/pull/541)) — covers `POST /allergens/detect` and `GET /allergens`, and asserts that allergens are sent in `allergenIds` (not `tagIds`), the regression that motivated the fix.
 
-## 7. Additional Information
+### 8. Additional Information
 Took a major initiative on the cultural heritage part of the project, designing the conceptual and technical infrastructure. The scenario that reflect heritage part of the project as well as the design choices that support this feature were planned and implemented (mobile) mostly by me.
 
 ---

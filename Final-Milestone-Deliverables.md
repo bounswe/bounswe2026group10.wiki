@@ -1065,7 +1065,120 @@ Participated in code reviews for other backend PRs including user favorites (#44
 
 ## Yüksel Ege Boyacı (Mobile)
 
-_[To be filled by contributor — GitHub: @yegeb]_
+### 1. Responsibilities
+
+Mobile developer for the Roots & Recipes platform. Responsible for the search experience (filter persistence across navigation levels, variety card layout, Turkish character handling), the recipe creation draft-saving flow, language switcher integration that makes all API calls locale-aware, authentication reliability (JWT refresh and session desync), and library-side recipe editing (pre-populating the creation wizard from an existing recipe).
+
+---
+
+### 2. Main Contributions
+
+- **Persistent Recipe Draft Saving** — Added "Save Draft" to every step of the 4-step creation wizard (Basic Info, Ingredients, Allergens, Steps, Review) — `POST /recipes` on first save, `PATCH` on subsequent saves. Added a Drafts tab to My Library so users can tap a draft and resume with all fields pre-filled, and ensured Publish from the Review step updates the existing draft without creating a duplicate. Resolved merge conflicts with main when the allergen PR restructured the wizard, and fixed three context-scoping bugs (nested `RecipeFormProvider`, `mapBackendToDraft` reading the wrong field, missing `handleSaveDraft` in `CreateAllergensScreen`). (Issue [#429](https://github.com/bounswe/bounswe2026group10/issues/429), PRs [#554](https://github.com/bounswe/bounswe2026group10/pull/554), [#556](https://github.com/bounswe/bounswe2026group10/pull/556))
+- **Language Switcher & i18n Integration (Mobile)** — Injected a `?lang=<en|tr>` query parameter on every `fetchApi` call so that genres, varieties, ingredients, dietary tags, allergens, and cultural tags are returned in the user's active locale. Also sends the `Accept-Language` header for recipe endpoints that use the `req.lang` middleware. Added re-fetch triggers across all screens and create-flow steps whenever the user switches language. Fixed the "Substitute" button and its dialogs in `IngredientRow` (hardcoded English → `useTranslation`), and corrected a stale TR locale key (`search.allergens`). (Issue [#411](https://github.com/bounswe/bounswe2026group10/issues/411), PR [#547](https://github.com/bounswe/bounswe2026group10/pull/547))
+- **Filter Propagation across Search Navigation** — Filters selected in SearchScreen (allergen, dietary, cultural tag, location) are now preserved when the user drills into a Dish Variety. The variety detail screen intersects its recipe list with the discovery API results filtered by the active selection, so only matching recipes appear. When any filter is active, the genres/varieties bento grid is replaced by a chips row showing only varieties that contain at least one matching recipe. Each chip can be removed individually without reopening the modal. (Issues [#397](https://github.com/bounswe/bounswe2026group10/issues/397), [#400](https://github.com/bounswe/bounswe2026group10/issues/400), PR [#516](https://github.com/bounswe/bounswe2026group10/pull/516))
+- **Edit Recipe from Library Screen** — Added an Edit button to each recipe card in My Library. Tapping it pre-populates the 4-step creation wizard with the existing recipe data so users can update and re-publish (or save as a draft). Also fixed a bug where editing an already-published recipe triggered a `CONFLICT` error on the publish step — the publish endpoint is now skipped when the recipe was already published before editing began. (Issue [#587](https://github.com/bounswe/bounswe2026group10/issues/587), PR [#590](https://github.com/bounswe/bounswe2026group10/pull/590))
+- **Allergen Filter Logic in Search** — Fixed the FilterModal in SearchScreen: allergens were being sourced from `/dietary-tags` (filtered by `category === 'allergen'`), but the backend's `excludeAllergens` discovery parameter expects IDs from the separate `/allergens` table. FilterModal now fetches allergens via `GET /allergens` (same endpoint used by the creation wizard), so selected IDs correctly exclude recipes via `ingredient_allergens`. Added an error fallback (`[]` on failure) consistent with other API helpers. (Issue [#532](https://github.com/bounswe/bounswe2026group10/issues/532), PR [#555](https://github.com/bounswe/bounswe2026group10/pull/555))
+- **Fix Parse Modal Flicker on Android** — Resolved flickering in the "Paste Text" recipe parse modal on Android devices. `KeyboardAvoidingView` with `behavior="height"` conflicted with Android's native keyboard avoidance mechanism, causing the modal to jump on keyboard focus and while typing. Setting `behavior` to `undefined` on Android delegates keyboard adjustment to the OS, eliminating the flicker. (Issue [#395](https://github.com/bounswe/bounswe2026group10/issues/395), PR [#449](https://github.com/bounswe/bounswe2026group10/pull/449))
+- **Fix JWT Session State Desync** — Fixed a bug where the app appeared to stay logged in but all authenticated API actions silently failed after the access token expired and a refresh was attempted. Also prevented spurious logouts caused by network errors on app startup (offline reopen now restores the session without re-login; only a confirmed server-side token revocation redirects to the login screen). (Issue [#407](https://github.com/bounswe/bounswe2026group10/issues/407), PR [#447](https://github.com/bounswe/bounswe2026group10/pull/447))
+- **Fix Case-Insensitive Search for Turkish Characters** — Added a `utils/string.ts` module with locale-aware helpers (`searchStartsWith`, `searchIncludes`, `searchEquals`) that normalize both sides with `tr-TR` locale and unify `ı→i`. Replaced all client-side `.toLowerCase()` comparisons in search and filter logic with these helpers so queries like "ist" match "İstanbul" correctly without breaking English searches. (Issue [#404](https://github.com/bounswe/bounswe2026group10/issues/404), PR [#448](https://github.com/bounswe/bounswe2026group10/pull/448))
+- **Search Page Variety Card Redesign** — Removed the empty image-placeholder layout from variety cards on the Search page and refactored all three search section cards (genres, varieties, recipes) to a consistent text-based style with no wasted whitespace. Recipe cards without images show a fork-knife icon instead of a blank area; genre section uses a row-list layout; all sections use a dark-brown outer background with white inner cards. (Issue [#572](https://github.com/bounswe/bounswe2026group10/issues/572), PR [#577](https://github.com/bounswe/bounswe2026group10/pull/577))
+- **Variety Card Text Centering & Badge Layout** — Fixed genre names on the Home screen being left-aligned inside `GenreCard` (now centered), and fixed long dish-variety badge labels on the Recipe Detail page overflowing the screen (badge row now wraps to a new line). (Issue [#578](https://github.com/bounswe/bounswe2026group10/issues/578), PR [#584](https://github.com/bounswe/bounswe2026group10/pull/584))
+
+---
+
+### 3. Significant Issues (Top 3 per category)
+
+#### Code-Related
+
+1. **[#429 — Implement persistent recipe draft saving](https://github.com/bounswe/bounswe2026group10/issues/429)**
+   The most complex mobile feature of the milestone. Required coordinating state across four wizard screens via `RecipeFormContext`, calling `POST /recipes` on first save and `PATCH` on all subsequent saves to avoid duplicates, and mapping backend recipe data back into the wizard's local state when a draft is resumed. The implementation was further complicated by a parallel allergen PR ([#527](https://github.com/bounswe/bounswe2026group10/pull/527)) that restructured the creation wizard mid-flight: resolving those conflicts surfaced three bugs (duplicate context provider causing separate instances, wrong field read in `mapBackendToDraft`, and a missing `saveDraft` call in `CreateAllergensScreen`) that were all fixed in the same PRs. Resolved by PRs [#554](https://github.com/bounswe/bounswe2026group10/pull/554), [#556](https://github.com/bounswe/bounswe2026group10/pull/556).
+
+2. **[#411 — Language switcher and translated content display (Mobile)](https://github.com/bounswe/bounswe2026group10/issues/411)**
+   Cross-cutting change that touched every API call site in the mobile app. The `fetchApi` helper needed a transparent `?lang=` injection that reads the active i18n locale, and every screen that displays reference data (genres, varieties, ingredients, tags, allergens) needed a re-fetch side-effect wired to language changes. The backend uses two separate locale mechanisms (`req.lang` from middleware for recipes; `?lang=` query param for reference endpoints), so both the `Accept-Language` header and the query param had to be sent simultaneously. Also fixed several incidental i18n gaps (hardcoded strings in `IngredientRow`, stale TR locale key). Resolved by PR [#547](https://github.com/bounswe/bounswe2026group10/pull/547).
+
+3. **[#397 / #400 — Fix filter propagation across search navigation levels](https://github.com/bounswe/bounswe2026group10/issues/397)**
+   Filters applied in SearchScreen were silently dropped when the user navigated into a Dish Variety, showing all recipes for that variety regardless of what was selected. The fix required passing the active filter state down the navigation stack, intersecting the variety's recipe list with a filtered discovery API call, and replacing the bento grid with a chip-based variety list whenever any filter is active — so only varieties with at least one matching recipe are visible. Each chip needed independent removal without reopening the modal. Resolved by PR [#516](https://github.com/bounswe/bounswe2026group10/pull/516).
+
+#### Non-Code-Related
+
+1. **[#475 — Create and decide on the structure of "Final Demo Plan"](https://github.com/bounswe/bounswe2026group10/issues/475)**
+   Participated in planning the final demo: feature ordering, scenario coverage, and dry-run feedback. Helped identify which mobile flows (draft save, language switch, filter persistence, edit from library) should be demoed live and in what order to best showcase the platform's capabilities.
+
+2. **[#434 — Create Example Acceptance Tests](https://github.com/bounswe/bounswe2026group10/issues/434)**
+   Contributed to drafting acceptance scenarios for the mobile flows — in particular the draft lifecycle (AT covering create → save → resume → publish) and the language-switch scenario (AT covering locale-aware content reload).
+
+3. **[#431 — Requirements Review — analyze current system vs. original requirements](https://github.com/bounswe/bounswe2026group10/issues/431)**
+   Reviewed the implemented mobile app against the SRS; confirmed coverage of the recipe creation wizard, draft management, search and filtering, library, and language switching, and identified remaining gaps (edit-from-library, allergen filter source mismatch) that were subsequently resolved in this milestone.
+
+---
+
+### 4. Pull Requests
+
+| PR | Title | Type |
+|----|-------|------|
+| [#447](https://github.com/bounswe/bounswe2026group10/pull/447) | Fix JWT session state desync after token refresh failure | Fix |
+| [#448](https://github.com/bounswe/bounswe2026group10/pull/448) | Fix case-insensitive search for Turkish characters | Fix |
+| [#449](https://github.com/bounswe/bounswe2026group10/pull/449) | Fix parse modal flicker on Android | Fix |
+| [#516](https://github.com/bounswe/bounswe2026group10/pull/516) | Fix filter propagation across search navigation levels | Fix |
+| [#547](https://github.com/bounswe/bounswe2026group10/pull/547) | Add language-aware API calls and i18n fixes | Feature |
+| [#554](https://github.com/bounswe/bounswe2026group10/pull/554) | Resolve merge conflicts and fix draft save flow (#429) | Fix |
+| [#555](https://github.com/bounswe/bounswe2026group10/pull/555) | Fetch allergens from dynamic backend list in search filter | Fix |
+| [#556](https://github.com/bounswe/bounswe2026group10/pull/556) | Implement persistent recipe draft saving (#429) | Feature |
+| [#577](https://github.com/bounswe/bounswe2026group10/pull/577) | Remove empty image placeholders and refactor search card styles | Fix |
+| [#584](https://github.com/bounswe/bounswe2026group10/pull/584) | Center variety card text and wrap recipe detail badges | Fix |
+| [#590](https://github.com/bounswe/bounswe2026group10/pull/590) | Add edit recipe action to Library screen | Feature |
+
+---
+
+### 5. Conflict Resolution
+
+The most significant conflict of the milestone was between `mobile/feature_recipe-drafts` and `main` after the allergen detection PR ([#527](https://github.com/bounswe/bounswe2026group10/pull/527)) restructured the creation wizard while the draft branch was in progress. Three files conflicted (`CreateStack.tsx`, `MyLibraryScreen.tsx`, `buildRecipePayload.ts`); the resolution required taking main's wizard structure and carefully re-applying the draft logic on top, which in turn exposed three context-scoping bugs that were fixed in the same PRs ([#554](https://github.com/bounswe/bounswe2026group10/pull/554), [#556](https://github.com/bounswe/bounswe2026group10/pull/556)). The filter-propagation PR ([#516](https://github.com/bounswe/bounswe2026group10/pull/516)) also required a rebase after cultural-tag integration landed on main mid-development. All other PRs were narrowly scoped and merged without conflict.
+
+---
+
+### 6. AI Transparency & Documentation
+
+**Claude Code (Anthropic) — Primary AI Assistant**
+
+Used throughout the milestone for code generation, debugging, and architecture decisions. Key usage areas:
+
+- **Persistent Draft Saving (PRs #554, #556):** Reasoned through the `POST`-then-`PATCH` save strategy to avoid duplicate recipes; designed the `mapBackendToDraft` field mapping for pre-filling the wizard; diagnosed the nested `RecipeFormProvider` scoping bug where `MyLibraryScreen` and the wizard screens were reading from separate context instances.
+
+- **Language Switcher (PR #547):** Designed the dual-mechanism approach (query param for reference endpoints, `Accept-Language` header for recipe endpoints); reasoned through which screen-level `useEffect` dependencies would trigger re-fetches on language change without causing infinite loops; identified the stale TR locale key during code review.
+
+- **Filter Propagation (PR #516):** Designed the intersection approach (filtered discovery call ∩ variety recipe list) and the conditional chip/bento-grid rendering; reasoned through navigation param passing in React Navigation v7 to carry filter state across stack levels.
+
+- **Edit from Library (PR #590):** Designed the pre-population logic mapping a backend recipe response back to `RecipeFormContext` state; identified the publish-step `CONFLICT` bug (the endpoint was being called even for already-published recipes) and suggested the `wasPublished` flag solution.
+
+- **Allergen Filter Fix (PR #555):** Traced the mismatched ID source (dietary-tags allergen category vs. allergens table) and drafted the `getAllergens()` helper with the `[]` error fallback consistent with other API helpers.
+
+- **JWT Desync Fix (PR #447):** Reasoned through the token refresh race condition in `AuthContext`; designed the startup guard that distinguishes a genuine revocation (redirect to login) from a transient network error (restore session silently).
+
+- **Turkish Character Search (PR #448):** Designed the `utils/string.ts` locale-aware helper module and the `ı→i` normalization strategy to handle the Turkish dotless-ı case without breaking English queries.
+
+Prompts: [Prompt log (GitHub Wiki)](https://github.com/bounswe/bounswe2026group10/wiki/Prompts-for-Y%C3%BCksel-Ege-Boyac%C4%B1)
+
+---
+
+### 7. Individual Testing Efforts
+
+- **Persistent draft saving** — Verified the full create-as-draft → resume → publish loop across all four wizard steps; confirmed Publish from Review updates the existing record without creating a duplicate; verified Save Draft on the Allergens step saves and navigates home (previously fired an alert only); ran `npm test` in `mobile/` (35 suites, 410 tests all green, including added mocks for `RecipeFormContext` in `ProfileScreen` tests and `expo-av` in `CreateScreensDraft` tests). (PRs [#554](https://github.com/bounswe/bounswe2026group10/pull/554), [#556](https://github.com/bounswe/bounswe2026group10/pull/556))
+- **Language switcher** — Manually verified that genre cards, variety cards, filter modal tags, ingredient/tool search results, and recipe titles switch between EN and TR on language toggle; confirmed that switching back to EN reloads all content correctly; checked the Substitute button and its alert dialog display in both locales. (PR [#547](https://github.com/bounswe/bounswe2026group10/pull/547))
+- **Filter propagation** — Tested each filter type (allergen, dietary, cultural tag, location) individually and in combinations; verified that drilling into a variety shows only recipes matching the filter; confirmed individual chip removal and "clear all" restore the bento grid and full recipe lists; verified `culturalTagIds` is forwarded correctly to the variety detail filter call. (PR [#516](https://github.com/bounswe/bounswe2026group10/pull/516))
+- **Edit from Library** — Verified the wizard opens pre-filled for both published and draft recipes; confirmed editing a published recipe and publishing does not produce a `CONFLICT` error; verified changes are reflected on the recipe detail page after re-publish. (PR [#590](https://github.com/bounswe/bounswe2026group10/pull/590))
+- **Allergen filter** — Verified the FilterModal allergen list matches the backend `/allergens` endpoint; confirmed that selected allergen IDs correctly exclude recipes containing those allergens in discovery results. (PR [#555](https://github.com/bounswe/bounswe2026group10/pull/555))
+- **Parse modal flicker** — Tested on an Android device: confirmed the modal no longer flickers when the keyboard appears or while typing; verified no regression on iOS. (PR [#449](https://github.com/bounswe/bounswe2026group10/pull/449))
+- **JWT desync** — Verified that an expired access token is refreshed silently and the subsequent action succeeds; confirmed that reopening the app offline restores the session; confirmed that a server-side revocation redirects to the login screen. (PR [#447](https://github.com/bounswe/bounswe2026group10/pull/447))
+- **Turkish character search** — Verified "ist" matches "İstanbul" entries; verified "ı"-prefixed ingredient names appear in autocomplete; confirmed English searches are unaffected (e.g. "comm" still matches "Community"). (PR [#448](https://github.com/bounswe/bounswe2026group10/pull/448))
+- **Card layout fixes** — Verified genre name centering on Home screen on both iPhone SE (small) and standard sizes; verified long dish-variety badge labels wrap correctly in Recipe Detail without overflow. (PRs [#577](https://github.com/bounswe/bounswe2026group10/pull/577), [#584](https://github.com/bounswe/bounswe2026group10/pull/584))
+
+---
+
+### 8. Additional Information
+
+The draft-saving feature (PRs [#554](https://github.com/bounswe/bounswe2026group10/pull/554), [#556](https://github.com/bounswe/bounswe2026group10/pull/556)) required two PRs because the first was a conflict-resolution PR that unblocked CI before the full feature landed. The split was deliberate: resolving conflicts and fixing the context-scoping bugs in one PR made the second PR (the clean feature itself) reviewable in isolation.
+
+The Turkish character search fix (PR [#448](https://github.com/bounswe/bounswe2026group10/pull/448)) began as an investigation of a reported APK-specific display issue that turned out to be unrelated to the codebase, but during that investigation a genuine search accuracy bug was identified and fixed — the `utils/string.ts` helpers now serve as the canonical locale-aware comparison layer for all client-side search in the mobile app.
 
 ---
 

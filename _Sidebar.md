@@ -74,8 +74,10 @@
 ## MVP Demo Plan
 - [[MVP Demo Plan]]
 
-## Final Demo Plan
+## Final Demo 
 - [[Final Demo Plan]]
+- [[Final Demo Notes]]
+- [[Final Demo Reflections]]
 
 ## Scenarios
 - [[Scenario 1]]

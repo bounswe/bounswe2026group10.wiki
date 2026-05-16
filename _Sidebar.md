@@ -132,3 +132,4 @@
 - [[Prompts for Ökkeş Berkay Acer]]
 - [[Prompts for Yunus Yücesoy]]
 - [[Prompts for Baran Korkmaz]]
+- [[Prompts for Hikmet Can Köseoğlu]]

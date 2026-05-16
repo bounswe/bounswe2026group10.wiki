@@ -362,11 +362,22 @@ curl -X GET "http://localhost:3000/discovery/recipes?search=mercimek&country=Tur
 
 #### Artifacts
 
-- **Link to Frontend Code:** [Link]
+- **Link to Frontend Code:** https://github.com/bounswe/bounswe2026group10/tree/main/frontend
 - **Screenshots:**
-  - [Link] & [Description]
-  - [Link] & [Description]
-
+  - [Hero page](https://github.com/user-attachments/assets/1e54ed22-44a4-498f-b539-fb7ab8fcc4da)
+  - [Registration page](https://github.com/user-attachments/assets/e9dd0a95-edfc-45e5-b668-87ce11f3ebaf)
+  - [Home page](https://github.com/user-attachments/assets/665e4774-6d02-4233-8c20-66ff3fcb6551)
+  - [Discovery Screen, allows browsing by genres, varities and recipes](https://github.com/user-attachments/assets/81318feb-bace-4323-9a4f-96a7f1e5346b)
+  - [Discovery Screen, allows filtering by allergen, region, cultural tag and dietary preferences. Searching by name is possible with the search bar](https://github.com/user-attachments/assets/b617a125-a198-4530-8f0a-c0976caffa4d)
+  - [Recipe Creation Screen First Step (free-text and voice parse recipe & story)](https://github.com/user-attachments/assets/2413adf5-29a0-4f9f-af02-8464f340567f)
+  - [Recipe Creation Screen First Step (cultural tag, genre, variety, serving size and region)](https://github.com/user-attachments/assets/2dff0d22-2c07-47e0-8b43-5dffa80bcb48)
+  - [Recipe Creation Screen First Step (recipe type, dietary preference, image&video upload)](https://github.com/user-attachments/assets/9e080a84-7eeb-400f-8e07-2055fd94b6f5)
+  - [Recipe Creation Screen Second Step (ingredients and tools selection)](https://github.com/user-attachments/assets/8b91bfc6-7867-472f-a621-513d076e5b17)
+  - [Recipe Creation Third Step (Automatic Allergen Detection)](https://github.com/user-attachments/assets/38a70102-0571-461b-bdd3-f954abf534f9)
+  - [Recipe Creation Fourth Step (video annotation)](https://github.com/user-attachments/assets/b19e33c8-f20d-4ba9-a5be-863c87f7d989)
+  - [Recipe Creation Recipe Overview Screen](https://github.com/user-attachments/assets/124ef169-e902-48b8-a6a8-8f81e0830204)
+  - [Library Screen, allowing users to see published and draft recipes](https://github.com/user-attachments/assets/48c17272-cf9e-4061-a293-6d6e6cdf463a)
+  - [Profile Screen, allowing users to see stats](https://github.com/user-attachments/assets/676bbadb-4a29-4c46-95b6-71e1e783363b)
 ---
 
 ### 4.5 Utilized Standards

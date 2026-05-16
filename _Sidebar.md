@@ -9,7 +9,6 @@
 - [[Ökkeş Berkay Acer]]
 - [[Ahmet Baha Bayrakçıoğlu]]
 - [[Yüksel Ege Boyacı]]
-- [[İbrahim Berkay Ceylan]]
 - [[Furkan Çoban]]
 - [[Baran Korkmaz]]
 - [[Hikmet Can Köseoğlu]]

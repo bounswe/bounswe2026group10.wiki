@@ -127,9 +127,9 @@
 - [[Final Milestone Deliverables]]
 
 ## Prompts
+- [[Prompts for Ökkeş Berkay Acer]]
 - [[Prompts for Ahmet Baha Bayrakçıoğlu]]
 - [[Prompts for Furkan Çoban]]
-- [[Prompts for Ökkeş Berkay Acer]]
-- [[Prompts for Yunus Yücesoy]]
 - [[Prompts for Baran Korkmaz]]
 - [[Prompts for Hikmet Can Köseoğlu]]
+- [[Prompts for Yunus Yücesoy]]

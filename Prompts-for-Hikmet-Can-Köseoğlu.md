@@ -1,7 +1,5 @@
 # Prompt Log — Hikmet Can Köseoğlu
-**Project:** Roots & Recipes (bounswe2026group10 — CMPE354)
-**Tool:** Claude Code (Anthropic)
-**Scope:** Final Milestone (2026-04-10 onward)
+**Tool:** Claude Code 
 
 ---
 

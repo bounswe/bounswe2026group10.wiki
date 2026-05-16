@@ -476,11 +476,11 @@ curl -X GET "http://localhost:3000/discovery/recipes?search=mercimek&country=Tur
 
 #### Notes Taken During the Demo
 
-[link to wiki page containing notes]
+[Final Demo Notes](https://github.com/bounswe/bounswe2026group10/wiki/Final-Demo-Notes)
 
 #### Reflections
 
-[link to wiki page containing reflections]
+[Final Demo Reflections](https://github.com/bounswe/bounswe2026group10/wiki/Final-Demo-Reflections)
 
 ---
 

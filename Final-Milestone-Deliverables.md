@@ -42,7 +42,7 @@
 
 [\[Deployed Web App Link\]](https://rootsrecipes.social/)
 
-- **Mobile Release:** LİNK EKLENECEK!!!!!!!!!!!!
+- **Mobile Release:**
 
 [\[Mobile Release Link\]](https://github.com/bounswe/bounswe2026group10/releases/latest)
 

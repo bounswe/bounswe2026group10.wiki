@@ -130,6 +130,7 @@
 ## Prompts
 - [[Prompts for Ökkeş Berkay Acer]]
 - [[Prompts for Ahmet Baha Bayrakçıoğlu]]
+- [[Prompts for Yüksel Ege Boyacı]
 - [[Prompts for Furkan Çoban]]
 - [[Prompts for Baran Korkmaz]]
 - [[Prompts for Hikmet Can Köseoğlu]]

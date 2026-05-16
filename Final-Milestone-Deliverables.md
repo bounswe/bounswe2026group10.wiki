@@ -1261,7 +1261,7 @@ Acted as the primary maintainer for the `main` branch during the final milestone
 ## 6. Final Software Release & Setup
 
 - **Release Tag:** `final-milestone`
-- **Live Deployment:** [URL]
-- **README Instructions:** [Link to README.md]
-- **Docker Setup:** [Link to docker-compose.yml]
-- **Mobile APK:** [Link to release asset]
+- **Live Deployment:** [URL](https://rootsrecipes.social)
+- **README Instructions:** [Link to README.md](https://github.com/bounswe/bounswe2026group10/blob/main/README.md)
+- **Docker Setup:** [Link to docker-compose.yml](https://github.com/bounswe/bounswe2026group10/blob/main/docker-compose.yml)
+- **Mobile APK:** [Link to release asset](https://github.com/bounswe/bounswe2026group10/releases/tag/final-milestone)
